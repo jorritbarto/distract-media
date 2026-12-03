@@ -24,7 +24,8 @@ sys.path.insert(0, HERE)
 import engine as E  # noqa: E402
 
 OUT = E.OUT
-HOLD, LEAD, UNDER, SRV = 0.5, 0.15, 8.0, 24000
+HOLD, LEAD, UNDER, SRV = 0.0, 0.15, 8.0, 24000  # no silent opening: TikTok viewers swipe within ~1.3 s (Dec 2026 data)
+FIRST_LEAD = 0.05  # voice starts almost immediately in the first scene
 CACHE = os.path.expanduser("~/.cache/kokoro")
 MODEL_URLS = {
     "kokoro-v1.0.int8.onnx": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
@@ -77,11 +78,11 @@ def fit(text, font, big, small, maxw=940):
     return small
 
 
-def hook_scene(sc, seg, vo_len):
+def hook_scene(sc, seg, vo_len, lead=LEAD):
     bg = E.NIGHT if sc.get("bg") == "night" else E.ACC
     top, pop1, pop2 = sc.get("top", ""), sc.get("pop1", ""), sc.get("pop2", "")
-    t1 = LEAD + (seg[1] if len(seg) > 1 else vo_len * 0.45)
-    t2 = LEAD + (seg[-1] if len(seg) > 2 else vo_len * 0.8)
+    t1 = lead + (seg[1] if len(seg) > 1 else vo_len * 0.45)
+    t2 = lead + (seg[-1] if len(seg) > 2 else vo_len * 0.8)
     s_top = fit(top, E.FONT_X, 84, 56) if top else 0
     s1 = fit(pop1, E.FONT_X, 150, 90) if pop1 else 0
     s2 = fit(pop2, E.FONT_X, 150, 90) if pop2 else 0
@@ -91,8 +92,7 @@ def hook_scene(sc, seg, vo_len):
         base = E.Image.new("RGBA", (E.W, E.H), bg + (255,))
         if top:
             l1 = E.text_img(top, s_top, (255, 255, 255), E.FONT_X)
-            q = E.ease_out(E.prog(t, 0.1, 0.35))
-            E.paste_alpha(base, l1, ((E.W - l1.width) / 2, 640 + (1 - q) * 30), q)
+            E.paste_alpha(base, l1, ((E.W - l1.width) / 2, 640), 1.0)  # on screen from frame 0
         if pop1:
             E.pop_text(base, pop1, s1, (255, 255, 255), E.FONT_X, t, t1, 800)
         if pop2:
@@ -155,6 +155,7 @@ def main(spec_path):
     slug, scenes = spec["slug"], spec["scenes"]
     assert re.fullmatch(r"[a-z0-9-]+", slug), "slug must be lowercase-hyphens"
     assert scenes[-1]["type"] == "end", "last scene must be the end card"
+    assert scenes[0]["type"] == "hook" and scenes[0].get("top"), "first scene must be a hook with a top line (text + voice from frame 0)"
     k = models()
     items = []  # (name, fn, D, vo_path)
     for i, sc in enumerate(scenes):
@@ -167,11 +168,10 @@ def main(spec_path):
             vo = OUT + name + ".wav"
             L = say(k, sc["vo"], vo)
             seg = segments(vo)
-            fn = {"hook": lambda: hook_scene(sc, seg, L), "brand": lambda: brand_scene(seg, L),
+            lead = FIRST_LEAD if i == 0 else LEAD
+            fn = {"hook": lambda: hook_scene(sc, seg, L, lead), "brand": lambda: brand_scene(seg, L),
                   "feature": lambda: feature_scene(sc, seg, L)}[sc["type"]]()
-            D = round(LEAD + L + 0.35, 2)
-        if i == 0:
-            fn, D = poster_hold(fn, D - 0.3), round(D + HOLD, 2)
+            D = round(lead + L + 0.35, 2)
         items.append((name, fn, D, vo))
     total = sum(D for _, _, D, _ in items)
     print("total", round(total, 2), flush=True)
@@ -184,7 +184,7 @@ def main(spec_path):
         a, sr = sf.read(vo, dtype="float32")
         if sr != SRV:
             raise SystemExit("unexpected sample rate")
-        j = int((t + LEAD + (HOLD if idx == 0 else 0)) * SRV)
+        j = int((t + (FIRST_LEAD if idx == 0 else LEAD)) * SRV)
         track[j:j + len(a)] += a
         t += D
     vo_all = OUT + slug + "_vo.wav"
@@ -198,7 +198,7 @@ def main(spec_path):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", vid], check=True)
     vol = 10 ** (((lufs(vo_all)[0] - UNDER) - lufs(music)[0]) / 20)
     final = os.path.join(ROOT, "public", "videos", slug + ".mp4")
-    fc = (f"[1:a]aresample=44100,asplit=2[vo][sc];[2:a]adelay={int(HOLD*1000)}|{int(HOLD*1000)},volume={vol:.4f}[m];"
+    fc = (f"[1:a]aresample=44100,asplit=2[vo][sc];[2:a]volume={vol:.4f}[m];"
           f"[m][sc]sidechaincompress=threshold=0.03:ratio=3:attack=30:release=500[md];"
           f"[vo][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", vo_all, "-i", music, "-filter_complex", fc,
