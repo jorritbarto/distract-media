@@ -26,5 +26,6 @@ Voice tips: write numbers and times as words ("eleven forty-seven", "thirty word
 3. feature-demo: a short hook first, then "Meet Distract!" (brand) and 2 features
 4. pov: "POV: ..." text hook in pop1/pop2, relatable moment
 5. question: hook asks the viewer a question ("How many hours did you scroll today?"), answer with insights
+6. your-own-reason (strongest angle, Jorrit 3 Dec): the urge hits -> before the app opens you have to type a sentence you wrote yourself, e.g. the real reason you blocked it ("I'm taking a break because it ruins my mood"). Screen: 5-unlock.png
 
 `state/history.json` lists every video made (date, slug, format, hook, hashtags, platforms).
