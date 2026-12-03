@@ -1,5 +1,80 @@
 [
- {"date": "2026-11-23", "slug": "promo-v2", "format": "night-hook", "hook": "23:47. You were going to sleep an hour ago.", "hashtags": ["#doomscrolling", "#screentime", "#appblocker", "#phonebeforebed"], "platforms": ["tiktok"], "note": "posted by Jorrit, 0 views first 24h"},
- {"date": "2026-12-01", "slug": "promo-v5-techpop", "format": "feature-demo", "hook": "Meet Distract!", "hashtags": [], "platforms": ["tiktok"], "note": "posted twice by Jorrit without description"},
- {"date": "2026-12-02", "slug": "2026-12-02-ignore-limit", "format": "screen-time-vs-distract", "hook": "Screen Time limit reached. Ignore limit. Again.", "hashtags": ["#screentime", "#appblocker", "#doomscrolling", "#phonehabits"], "platforms": ["tiktok", "instagram"], "note": "Buffer drafts created 2 Dec"}
+ {
+  "date": "2026-11-23",
+  "slug": "promo-v2",
+  "format": "night-hook",
+  "hook": "23:47. You were going to sleep an hour ago.",
+  "hashtags": [
+   "#doomscrolling",
+   "#screentime",
+   "#appblocker",
+   "#phonebeforebed"
+  ],
+  "platforms": [
+   "tiktok"
+  ],
+  "note": "posted by Jorrit, 0 views first 24h"
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "promo-v5-techpop",
+  "format": "feature-demo",
+  "hook": "Meet Distract!",
+  "hashtags": [],
+  "platforms": [
+   "tiktok"
+  ],
+  "note": "posted twice by Jorrit without description"
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "2026-12-02-ignore-limit",
+  "format": "screen-time-vs-distract",
+  "hook": "Screen Time limit reached. Ignore limit. Again.",
+  "hashtags": [
+   "#screentime",
+   "#appblocker",
+   "#doomscrolling",
+   "#phonehabits"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram"
+  ],
+  "note": "Buffer drafts created 2 Dec"
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "2026-12-03-question-pickups",
+  "format": "question",
+  "hook": "How many times did you open Instagram today? Be honest. More than 20?",
+  "hashtags": [
+   "#phoneaddiction",
+   "#screentime",
+   "#iphoneapps",
+   "#stopscrolling"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram"
+  ],
+  "note": "made in chat on request, Buffer drafts"
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "2026-12-03-one-am",
+  "format": "night-hook",
+  "hook": "1:00 AM. Just one more reel. Again.",
+  "hashtags": [
+   "#nightroutine",
+   "#doomscrolling",
+   "#appblocker",
+   "#focusapp"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram"
+  ],
+  "note": "made in chat on request, Buffer drafts"
+ }
 ]

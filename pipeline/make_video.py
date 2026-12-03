@@ -75,7 +75,17 @@ def fit(text, font, big, small, maxw=940):
     for size in range(big, small - 1, -2):
         if E.ImageFont.truetype(font, size).getlength(text) <= maxw:
             return size
-    return small
+    raise SystemExit(f"TEXT TOO LONG for one line: {text!r} (shorten it)")
+
+
+def fit_wrapped(text, font, big=96, small=60, maxw=940, max_lines=3):
+    """Largest size where the text wraps into <= max_lines lines that all fit."""
+    for size in range(big, small - 1, -2):
+        lines = E.wrap(text, size, font, maxw)
+        f = E.ImageFont.truetype(font, size)
+        if len(lines) <= max_lines and all(f.getlength(l) <= maxw for l in lines):
+            return size, lines
+    raise SystemExit(f"TEXT TOO LONG: {text!r} (max {max_lines} lines, shorten it)")
 
 
 def hook_scene(sc, seg, vo_len, lead=LEAD):
@@ -83,16 +93,20 @@ def hook_scene(sc, seg, vo_len, lead=LEAD):
     top, pop1, pop2 = sc.get("top", ""), sc.get("pop1", ""), sc.get("pop2", "")
     t1 = lead + (seg[1] if len(seg) > 1 else vo_len * 0.45)
     t2 = lead + (seg[-1] if len(seg) > 2 else vo_len * 0.8)
-    s_top = fit(top, E.FONT_X, 84, 56) if top else 0
-    s1 = fit(pop1, E.FONT_X, 150, 90) if pop1 else 0
-    s2 = fit(pop2, E.FONT_X, 150, 90) if pop2 else 0
+    s_top, top_lines = fit_wrapped(top, E.FONT_X) if top else (0, [])
+    s1 = fit(pop1, E.FONT_X, 150, 84) if pop1 else 0
+    s2 = fit(pop2, E.FONT_X, 150, 84) if pop2 else 0
     pop2_color = E.NIGHT if bg == E.ACC else E.ACC
 
     def f(t, D):
         base = E.Image.new("RGBA", (E.W, E.H), bg + (255,))
-        if top:
-            l1 = E.text_img(top, s_top, (255, 255, 255), E.FONT_X)
-            E.paste_alpha(base, l1, ((E.W - l1.width) / 2, 640), 1.0)  # on screen from frame 0
+        if top:  # on screen from frame 0, block ends just above pop1
+            lh = int(s_top * 1.12)
+            y = 770 - lh * len(top_lines)
+            for ln in top_lines:
+                l1 = E.text_img(ln, s_top, (255, 255, 255), E.FONT_X)
+                E.paste_alpha(base, l1, ((E.W - l1.width) / 2, y), 1.0)
+                y += lh
         if pop1:
             E.pop_text(base, pop1, s1, (255, 255, 255), E.FONT_X, t, t1, 800)
         if pop2:
@@ -127,9 +141,9 @@ def feature_scene(sc, seg, vo_len):
     if sc["screen"] not in SCREENS:
         raise SystemExit(f"unknown screen {sc['screen']}; choose from {SCREENS}")
     st2 = LEAD + (seg[1] if len(seg) > 1 else vo_len * 0.45)
-    lines = [(title, fit(title, E.FONT_X, 92, 66), E.INK, E.FONT_X)]
+    lines = [(title, fit(title, E.FONT_X, 92, 62), E.INK, E.FONT_X)]
     if sub:
-        lines.append((sub, fit(sub, E.FONT_B, 80, 60), E.ACC, E.FONT_B))
+        lines.append((sub, fit(sub, E.FONT_B, 80, 56), E.ACC, E.FONT_B))
     return E.feature(lines, sc["screen"], zoom_to=1.08, zoom_pt=(660, 1000), starts=[0.15, max(0.9, st2)][: len(lines)])
 
 
@@ -208,7 +222,7 @@ def main(spec_path):
     # QC: loudness, duration, one still per scene
     I, peak = lufs(final)
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", final], capture_output=True, text=True).stdout)
-    stills, t = [], 0.0
+    stills, t = [items[0][1](0.0, items[0][2]).convert("RGB").resize((270, 480))], 0.0
     for name, fn, D, _ in items:
         stills.append(fn(min(D - 0.4, max(D * 0.8, 0.0)), D).convert("RGB").resize((270, 480)))
         t += D
