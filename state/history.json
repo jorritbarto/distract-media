@@ -94,5 +94,71 @@
    "instagram"
   ],
   "note": "Buffer drafts (daily run), due 21:30"
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "2026-12-05-evening-work-block",
+  "format": "evening-work-block",
+  "hook": "8 PM. You open Teams on autopilot. App blocked. Evening saved.",
+  "clips": [
+   "create_schedule_per_day-light",
+   "schedules_overview-light"
+  ],
+  "hashtags": [
+   "#productivityapp",
+   "#appblocker",
+   "#worklifebalance",
+   "#iphoneapps"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "note": "made in chat, Buffer drafts for 5 Dec 17:30"
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "2026-12-06-instagram-during-work",
+  "format": "work-hours-group",
+  "hook": "Instagram during work. Again? Not without a reason.",
+  "clips": [
+   "custom_reason-dark",
+   "unlock_give_up-dark"
+  ],
+  "hashtags": [
+   "#focusapp",
+   "#screentime",
+   "#stopscrolling",
+   "#digitalwellbeing"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "note": "made in chat, Buffer drafts for 6 Dec 17:30"
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "2026-12-07-screen-time-going-down",
+  "format": "question",
+  "hook": "Is your screen time actually going down? Or does it just feel like it?",
+  "clips": [
+   "insights_group_compare-light",
+   "block_now-light"
+  ],
+  "hashtags": [
+   "#screentime",
+   "#phonehabits",
+   "#digitalminimalism",
+   "#iphoneapps"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "note": "made in chat, Buffer drafts for 7 Dec 17:30"
  }
 ]
