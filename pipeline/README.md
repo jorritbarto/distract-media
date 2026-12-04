@@ -6,7 +6,9 @@ Needs: ffmpeg, python3 with numpy scipy soundfile pillow kokoro-onnx (pip instal
 The Kokoro model downloads itself from GitHub on first use. QC montage + report land in $DM_OUT (default /tmp/dm_out).
 
 Scene types: hook (bg accent or night; top / pop1 / pop2), brand ("Meet Distract!"), feature (title, subtitle, screen), end (fixed:
-"Get Distract now! Download it free, on the App Store!"). Opening rule (3 Dec 2026, from TikTok data: viewers swiped after ~1.3 s on videos with a silent opening): NO silent or empty start. The first scene must be a hook with a `top` line: that text is on screen from frame 0 and the voice starts at 0.05 s. Put the most gripping words in `top`.
+"Get Distract now! Download it free, on the App Store!"). Video hosting (4 Dec 2026): do NOT rely on Netlify (free plan credits; builds are skipped). After pushing, use the jsDelivr URL pinned to the commit: https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@<commit-sha>/public/videos/<slug>.mp4 (get the sha with `git rev-parse HEAD` after the push).
+
+Opening rule (3 Dec 2026, from TikTok data: viewers swiped after ~1.3 s on videos with a silent opening): NO silent or empty start. The first scene must be a hook with a `top` line: that text is on screen from frame 0 and the voice starts at 0.05 s. Put the most gripping words in `top`.
 
 Voice tips: write numbers and times as words ("eleven forty-seven", "thirty words"); "iPhone" is converted automatically.
 

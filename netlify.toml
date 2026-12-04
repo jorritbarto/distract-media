@@ -1,5 +1,8 @@
 [build]
   publish = "public"
+  # Builds are skipped (exit 0) to save Netlify credits: videos are served via jsDelivr instead.
+  # The last deploy stays online, so older netlify.app video links keep working.
+  ignore = "exit 0"
 
 [[headers]]
   for = "/videos/*"
