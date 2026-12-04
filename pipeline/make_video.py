@@ -10,6 +10,9 @@ Spec:
     {"type": "hook", "vo": "...", "top": "Small line", "pop1": "Big line.", "pop2": "Punch.", "bg": "accent|night"},
     {"type": "brand", "vo": "Meet Distract! Screen Time and an app blocker, in one."},
     {"type": "feature", "vo": "...", "title": "Short title.", "subtitle": "Accent line.", "screen": "5-unlock.png"},
+    {"type": "clip", "vo": "...", "title": "Short title.", "subtitle": "Accent line.", "clip": "unlock_reason_sleep-light",
+     "start": 1.0, "focus": 0.3, "extra": 1.0},   # real app recording in the phone; start = seconds into the clip,
+                                                  # focus 0-1 = which part of the screen stays visible, extra = seconds added after the voice
     {"type": "end"}                            # always last: "Get Distract now! Download it free, on the App Store!"
   ]
 }
@@ -84,6 +87,14 @@ def fit_wrapped(text, font, big=96, small=60, maxw=940, max_lines=3):
         lines = E.wrap(text, size, font, maxw)
         f = E.ImageFont.truetype(font, size)
         if len(lines) <= max_lines and all(f.getlength(l) <= maxw for l in lines):
+            # balance the lines (avoid a lonely last word) by shrinking the wrap width while the line count stays
+            mw = maxw
+            while mw > 300:
+                trial = E.wrap(text, size, font, mw - 20)
+                if len(trial) != len(lines):
+                    break
+                mw -= 20
+                lines = trial
             return size, lines
     raise SystemExit(f"TEXT TOO LONG: {text!r} (max {max_lines} lines, shorten it)")
 
@@ -147,6 +158,93 @@ def feature_scene(sc, seg, vo_len):
     return E.feature(lines, sc["screen"], zoom_to=1.08, zoom_pt=(660, 1000), starts=[0.15, max(0.9, st2)][: len(lines)])
 
 
+
+# ---------- real app footage (simulator recordings in assets/clips) ----------
+CLIPS_DIR = os.path.join(ROOT, "assets", "clips")
+CLIPS = {c["clip"]: c for c in json.load(open(os.path.join(CLIPS_DIR, "clips.json")))}
+CW = 760  # clips are stored 760 px wide at 30 fps
+
+
+class ClipReader:
+    """Sequential frame reader; restarts the decoder if an earlier frame is requested."""
+
+    def __init__(self, name, start, speed):
+        self.path = os.path.join(CLIPS_DIR, name + ".mp4")
+        self.start, self.speed = start, speed
+        self.h = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=height",
+                                     "-of", "csv=p=0", self.path], capture_output=True, text=True).stdout)
+        self.proc, self.idx, self.last = None, -1, None
+
+    def _open(self):
+        if self.proc:
+            self.proc.kill()
+        self.proc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", str(self.start), "-i", self.path, "-vf",
+                                      f"setpts=PTS/{self.speed},fps={E.FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                                     stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+        self.idx, self.last = -1, None
+
+    def frame(self, i):
+        if self.proc is None or i < self.idx:
+            self._open()
+        n = CW * self.h * 3
+        while self.idx < i:
+            buf = self.proc.stdout.read(n)
+            if len(buf) < n:  # clip ended: hold the last frame
+                break
+            self.last = E.Image.frombytes("RGB", (CW, self.h), buf)
+            self.idx += 1
+        return self.last
+
+
+def phone_shell(h, width=CW):
+    """Phone frame canvas with an empty screen; returns (canvas, screen offset, screen mask)."""
+    r, bez, pad = int(width * 0.135), 14, 70
+    pw, ph = width + 2 * bez, h + 2 * bez
+    canvas = E.Image.new("RGBA", (pw + 2 * pad, ph + 2 * pad), (0, 0, 0, 0))
+    sh = E.Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    E.ImageDraw.Draw(sh).rounded_rectangle((pad, pad + 24, pad + pw, pad + ph + 24), r + bez, fill=(60, 35, 20, 70))
+    canvas.alpha_composite(sh.filter(E.ImageFilter.GaussianBlur(28)))
+    E.ImageDraw.Draw(canvas).rounded_rectangle((pad, pad, pad + pw, pad + ph), r + bez, fill=(28, 26, 26, 255))
+    mask = E.Image.new("L", (width, h), 0)
+    E.ImageDraw.Draw(mask).rounded_rectangle((0, 0, width - 1, h - 1), r, fill=255)
+    return canvas, (pad + bez, pad + bez), mask
+
+
+def clip_scene(sc, seg, vo_len, D):
+    name = sc["clip"]
+    if name not in CLIPS:
+        raise SystemExit(f"unknown clip {name}; choose from {sorted(CLIPS)}")
+    info = CLIPS[name]
+    start = float(sc.get("start", 0.0))
+    avail = max(0.5, info["duration"] - start)
+    speed = float(sc.get("speed", 1.0))
+    if sc.get("fit", True) and avail / speed > D:
+        speed = min(2.0, avail / D)  # play a bit faster so the whole action fits (max 2x)
+    reader = ClipReader(name, start, speed)
+    shell, (ox, oy), mask = phone_shell(reader.h)
+    focus = float(sc.get("focus", 0.3))  # 0 = top of screen, 1 = bottom; keeps that part visible
+    top = 660 - max(0, min(reader.h - 1150, focus * reader.h - 560))
+    title, sub = sc["title"], sc.get("subtitle", "")
+    st2 = LEAD + (seg[1] if len(seg) > 1 else vo_len * 0.45)
+    lines = [(title, fit(title, E.FONT_X, 92, 62), E.INK, E.FONT_X)]
+    if sub:
+        lines.append((sub, fit(sub, E.FONT_B, 80, 56), E.ACC, E.FONT_B))
+    starts = [0.15, max(0.9, st2)][: len(lines)]
+
+    def f(t, D_):
+        base = E.Image.new("RGBA", (E.W, E.H), E.BG + (255,))
+        ph = shell.copy()
+        fr = reader.frame(int(round(t * E.FPS)))
+        if fr is not None:
+            ph.paste(fr, (ox, oy), mask)
+        E.place_phone(base, ph, t, top=top, enter=0.05)
+        if top < 660:
+            base.alpha_composite(E.BAND)
+        E.headline(base, t, lines, starts=starts)
+        return base
+    return f
+
+
 def poster_hold(fn, poster_t):
     def f(t, D):
         if t < 1.0 / E.FPS:
@@ -183,9 +281,10 @@ def main(spec_path):
             L = say(k, sc["vo"], vo)
             seg = segments(vo)
             lead = FIRST_LEAD if i == 0 else LEAD
+            D = round(lead + L + 0.35 + float(sc.get("extra", 0.0)), 2)
             fn = {"hook": lambda: hook_scene(sc, seg, L, lead), "brand": lambda: brand_scene(seg, L),
-                  "feature": lambda: feature_scene(sc, seg, L)}[sc["type"]]()
-            D = round(lead + L + 0.35, 2)
+                  "feature": lambda: feature_scene(sc, seg, L),
+                  "clip": lambda: clip_scene(sc, seg, L, D)}[sc["type"]]()
         items.append((name, fn, D, vo))
     total = sum(D for _, _, D, _ in items)
     print("total", round(total, 2), flush=True)

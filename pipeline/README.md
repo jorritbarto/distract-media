@@ -29,3 +29,24 @@ Voice tips: write numbers and times as words ("eleven forty-seven", "thirty word
 6. your-own-reason (strongest angle, Jorrit 3 Dec): the urge hits -> before the app opens you have to type a sentence you wrote yourself, e.g. the real reason you blocked it ("I'm taking a break because it ruins my mood"). Screen: 5-unlock.png
 
 `state/history.json` lists every video made (date, slug, format, hook, hashtags, platforms).
+
+## Real app clips (assets/clips, simulator recordings 4 Dec 2026)
+Use them in a `clip` scene: the recording plays inside the phone frame. Each flow exists as `<flow>-light` and `<flow>-dark`.
+Mix: at least 1 clip scene per video (real footage looks more trustworthy than screenshots). Keep light/dark consistent within a video.
+`start` skips the slow beginning of a clip; long clips are sped up automatically (max 2x) to fit the voice line; `focus` 0.6-0.8 shows the lower half (keyboard area, timers).
+
+- onboarding (~13 s): First launch: welcome, Private by design, the four tour pages, Screen Time access, the first schedule with Create schedule, You're all set, then Today.
+- create_schedule_simple (~19 s): Schedules, + then New schedule: typing Social, Weekdays, the time wheels set to 21:00 and 07:00, apps chosen, Save; the new card appears.
+- create_schedule_per_day (~20 s): New schedule Work: end set to 18:00, Different times per day switched on, Friday's end turned to 17:00, apps chosen, Save.
+- pick_difficulty (~10 s): The Social editor: Unlock difficulty stepping through Easy, Medium, Hard and Custom, the hint line changing under it.
+- custom_reason (~22 s): The Focus editor on Custom: typing your own unlock reason word by word, the word counter filling up.
+- unlock_reason_sleep (~15 s): Social is blocking: the card opens Unlock, the reason about sleeping before midnight is typed, Continue, 15 minutes, Social is open with the countdown ring.
+- unlock_reason_focus (~14 s): Social is blocking: typing the thesis reason to unlock, Continue, 15 minutes, Social is open.
+- unlock_reason_break (~17 s): Social is blocking: typing the social media break promise to unlock, Continue, 15 minutes, Social is open.
+- unlock_give_up (~10 s): The unlock screen: the reason is typed halfway, a pause, then Cancel; Social stays blocked.
+- turn_off_schedule (~23 s): The Social switch asks for the reason: it is typed, Turn off, and Social moves to Off.
+- block_now (~9 s): Schedules, + then Block now: Social for 1 hour, Start block; the Blocking now card with the time left appears on top.
+- schedules_overview (~11 s): The Schedules tab at night: a Block now session and Social and Work under Blocking now, Focus and Gaming under Scheduled, scrolled slowly down and up.
+- insights_day_week (~10 s): Insights on Day, then Week: the week's screen time against last week, the tiles, top apps, scrolled slowly.
+- insights_group_compare (~14 s): Insights scoped to Social via the scope pill: this week against last week, pickups, Social's apps, then the Unlocks card.
+- privacy (~5 s): Onboarding's Private by design: no account, stays on your iPhone, no ads or tracking, private by Apple; Continue.

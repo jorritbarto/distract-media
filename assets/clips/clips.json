@@ -1,0 +1,212 @@
+[
+ {
+  "clip": "onboarding-light",
+  "flow": "onboarding",
+  "appearance": "light",
+  "duration": 12.53,
+  "description": "First launch: welcome, Private by design, the four tour pages, Screen Time access, the first schedule with Create schedule, You're all set, then Today."
+ },
+ {
+  "clip": "onboarding-dark",
+  "flow": "onboarding",
+  "appearance": "dark",
+  "duration": 11.93,
+  "description": "First launch: welcome, Private by design, the four tour pages, Screen Time access, the first schedule with Create schedule, You're all set, then Today."
+ },
+ {
+  "clip": "create_schedule_simple-light",
+  "flow": "create_schedule_simple",
+  "appearance": "light",
+  "duration": 18.77,
+  "description": "Schedules, + then New schedule: typing Social, Weekdays, the time wheels set to 21:00 and 07:00, apps chosen, Save; the new card appears."
+ },
+ {
+  "clip": "create_schedule_simple-dark",
+  "flow": "create_schedule_simple",
+  "appearance": "dark",
+  "duration": 18.47,
+  "description": "Schedules, + then New schedule: typing Social, Weekdays, the time wheels set to 21:00 and 07:00, apps chosen, Save; the new card appears."
+ },
+ {
+  "clip": "create_schedule_per_day-light",
+  "flow": "create_schedule_per_day",
+  "appearance": "light",
+  "duration": 19.97,
+  "description": "New schedule Work: end set to 18:00, Different times per day switched on, Friday's end turned to 17:00, apps chosen, Save."
+ },
+ {
+  "clip": "create_schedule_per_day-dark",
+  "flow": "create_schedule_per_day",
+  "appearance": "dark",
+  "duration": 19.8,
+  "description": "New schedule Work: end set to 18:00, Different times per day switched on, Friday's end turned to 17:00, apps chosen, Save."
+ },
+ {
+  "clip": "pick_difficulty-light",
+  "flow": "pick_difficulty",
+  "appearance": "light",
+  "duration": 8.8,
+  "description": "The Social editor: Unlock difficulty stepping through Easy, Medium, Hard and Custom, the hint line changing under it."
+ },
+ {
+  "clip": "pick_difficulty-dark",
+  "flow": "pick_difficulty",
+  "appearance": "dark",
+  "duration": 9.57,
+  "description": "The Social editor: Unlock difficulty stepping through Easy, Medium, Hard and Custom, the hint line changing under it."
+ },
+ {
+  "clip": "custom_reason-light",
+  "flow": "custom_reason",
+  "appearance": "light",
+  "duration": 22.23,
+  "description": "The Focus editor on Custom: typing your own unlock reason word by word, the word counter filling up."
+ },
+ {
+  "clip": "custom_reason-dark",
+  "flow": "custom_reason",
+  "appearance": "dark",
+  "duration": 22.37,
+  "description": "The Focus editor on Custom: typing your own unlock reason word by word, the word counter filling up."
+ },
+ {
+  "clip": "unlock_reason_sleep-light",
+  "flow": "unlock_reason_sleep",
+  "appearance": "light",
+  "duration": 14.57,
+  "description": "Social is blocking: the card opens Unlock, the reason about sleeping before midnight is typed, Continue, 15 minutes, Social is open with the countdown ring."
+ },
+ {
+  "clip": "unlock_reason_sleep-dark",
+  "flow": "unlock_reason_sleep",
+  "appearance": "dark",
+  "duration": 15.27,
+  "description": "Social is blocking: the card opens Unlock, the reason about sleeping before midnight is typed, Continue, 15 minutes, Social is open with the countdown ring."
+ },
+ {
+  "clip": "unlock_reason_focus-light",
+  "flow": "unlock_reason_focus",
+  "appearance": "light",
+  "duration": 13.37,
+  "description": "Social is blocking: typing the thesis reason to unlock, Continue, 15 minutes, Social is open."
+ },
+ {
+  "clip": "unlock_reason_focus-dark",
+  "flow": "unlock_reason_focus",
+  "appearance": "dark",
+  "duration": 14.03,
+  "description": "Social is blocking: typing the thesis reason to unlock, Continue, 15 minutes, Social is open."
+ },
+ {
+  "clip": "unlock_reason_break-light",
+  "flow": "unlock_reason_break",
+  "appearance": "light",
+  "duration": 15.83,
+  "description": "Social is blocking: typing the social media break promise to unlock, Continue, 15 minutes, Social is open."
+ },
+ {
+  "clip": "unlock_reason_break-dark",
+  "flow": "unlock_reason_break",
+  "appearance": "dark",
+  "duration": 17.23,
+  "description": "Social is blocking: typing the social media break promise to unlock, Continue, 15 minutes, Social is open."
+ },
+ {
+  "clip": "unlock_give_up-light",
+  "flow": "unlock_give_up",
+  "appearance": "light",
+  "duration": 9.23,
+  "description": "The unlock screen: the reason is typed halfway, a pause, then Cancel; Social stays blocked."
+ },
+ {
+  "clip": "unlock_give_up-dark",
+  "flow": "unlock_give_up",
+  "appearance": "dark",
+  "duration": 10.23,
+  "description": "The unlock screen: the reason is typed halfway, a pause, then Cancel; Social stays blocked."
+ },
+ {
+  "clip": "turn_off_schedule-light",
+  "flow": "turn_off_schedule",
+  "appearance": "light",
+  "duration": 22.93,
+  "description": "The Social switch asks for the reason: it is typed, Turn off, and Social moves to Off."
+ },
+ {
+  "clip": "turn_off_schedule-dark",
+  "flow": "turn_off_schedule",
+  "appearance": "dark",
+  "duration": 22.23,
+  "description": "The Social switch asks for the reason: it is typed, Turn off, and Social moves to Off."
+ },
+ {
+  "clip": "block_now-light",
+  "flow": "block_now",
+  "appearance": "light",
+  "duration": 8.77,
+  "description": "Schedules, + then Block now: Social for 1 hour, Start block; the Blocking now card with the time left appears on top."
+ },
+ {
+  "clip": "block_now-dark",
+  "flow": "block_now",
+  "appearance": "dark",
+  "duration": 8.7,
+  "description": "Schedules, + then Block now: Social for 1 hour, Start block; the Blocking now card with the time left appears on top."
+ },
+ {
+  "clip": "schedules_overview-light",
+  "flow": "schedules_overview",
+  "appearance": "light",
+  "duration": 10.9,
+  "description": "The Schedules tab at night: a Block now session and Social and Work under Blocking now, Focus and Gaming under Scheduled, scrolled slowly down and up."
+ },
+ {
+  "clip": "schedules_overview-dark",
+  "flow": "schedules_overview",
+  "appearance": "dark",
+  "duration": 10.87,
+  "description": "The Schedules tab at night: a Block now session and Social and Work under Blocking now, Focus and Gaming under Scheduled, scrolled slowly down and up."
+ },
+ {
+  "clip": "insights_day_week-light",
+  "flow": "insights_day_week",
+  "appearance": "light",
+  "duration": 9.67,
+  "description": "Insights on Day, then Week: the week's screen time against last week, the tiles, top apps, scrolled slowly."
+ },
+ {
+  "clip": "insights_day_week-dark",
+  "flow": "insights_day_week",
+  "appearance": "dark",
+  "duration": 9.6,
+  "description": "Insights on Day, then Week: the week's screen time against last week, the tiles, top apps, scrolled slowly."
+ },
+ {
+  "clip": "insights_group_compare-light",
+  "flow": "insights_group_compare",
+  "appearance": "light",
+  "duration": 13.8,
+  "description": "Insights scoped to Social via the scope pill: this week against last week, pickups, Social's apps, then the Unlocks card."
+ },
+ {
+  "clip": "insights_group_compare-dark",
+  "flow": "insights_group_compare",
+  "appearance": "dark",
+  "duration": 11.97,
+  "description": "Insights scoped to Social via the scope pill: this week against last week, pickups, Social's apps, then the Unlocks card."
+ },
+ {
+  "clip": "privacy-light",
+  "flow": "privacy",
+  "appearance": "light",
+  "duration": 4.53,
+  "description": "Onboarding's Private by design: no account, stays on your iPhone, no ads or tracking, private by Apple; Continue."
+ },
+ {
+  "clip": "privacy-dark",
+  "flow": "privacy",
+  "appearance": "dark",
+  "duration": 4.67,
+  "description": "Onboarding's Private by design: no account, stays on your iPhone, no ads or tracking, private by Apple; Continue."
+ }
+]
