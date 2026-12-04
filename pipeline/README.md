@@ -30,6 +30,10 @@ Voice tips: write numbers and times as words ("eleven forty-seven", "thirty word
 
 `state/history.json` lists every video made (date, slug, format, hook, hashtags, platforms).
 
+7. evening-work-block (Jorrit's own setup): 8pm, you open Teams/Slack/work mail on autopilot... "App blocked." So no message from a colleague in another time zone ruins your evening. Distract part: a "Work" schedule that blocks work apps on weekday evenings and weekends (clips: create_schedule_per_day, schedules_overview).
+8. work-hours-group (Jorrit's own setup): one group with all your distracting apps, blocked during working hours; the only way in is typing your own reason (e.g. why you don't want Instagram during work), so you usually just don't (clips: create_schedule_simple, custom_reason, unlock_reason_focus, unlock_give_up).
+9. still-exploring (tone): Jorrit sharing how he currently tackles his phone, as someone still learning what works best, not a pitch. Allowed message: free time is fine, some "free brain rot" to relax, as long as it has a limit. Do NOT claim Distract has a daily time cap/timer per app unless it is listed as a feature in this README.
+
 ## Real app clips (assets/clips, simulator recordings 4 Dec 2026)
 Use them in a `clip` scene: the recording plays inside the phone frame. Each flow exists as `<flow>-light` and `<flow>-dark`.
 Mix: at least 1 clip scene per video (real footage looks more trustworthy than screenshots). Keep light/dark consistent within a video.
