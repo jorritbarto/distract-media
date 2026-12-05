@@ -183,5 +183,28 @@
    "youtube"
   ],
   "note": "Buffer drafts (daily run), due 4 Dec 21:30"
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "2026-12-05-pov-goodnight",
+  "format": "pov",
+  "hook": "POV: you said goodnight to your phone. Then picked it up again. \"One second.\"",
+  "clips": [
+   "schedules_overview-dark",
+   "unlock_reason_sleep-dark"
+  ],
+  "hashtags": [
+   "#nightroutine",
+   "#doomscrolling",
+   "#appblocker",
+   "#screentime",
+   "#phonehabits"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "note": "Buffer drafts (daily run), due 5 Dec 21:30"
  }
 ]
