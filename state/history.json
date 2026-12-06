@@ -206,5 +206,28 @@
    "youtube"
   ],
   "note": "Buffer drafts (daily run), due 5 Dec 21:30"
+ },
+ {
+  "date": "2026-12-06",
+  "slug": "2026-12-06-alarm-in-five-hours",
+  "format": "night-hook",
+  "hook": "2:14 AM. Alarm in five hours. Still scrolling. Sound familiar?",
+  "clips": [
+   "create_schedule_simple-dark",
+   "unlock_give_up-dark"
+  ],
+  "hashtags": [
+   "#nightroutine",
+   "#stopscrolling",
+   "#appblocker",
+   "#phonehabits",
+   "#iphoneapps"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "note": "Buffer drafts (daily run), due 6 Dec 21:30"
  }
 ]
