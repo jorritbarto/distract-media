@@ -1,27 +1,374 @@
 [
- {"name": "Lindsey Isla", "platform": "youtube", "channel": "", "subscribers": "8.99k", "found": "2026-11-30", "status": "found (launch kit mail drafted 30 Nov, not sent yet)"},
- {"name": "Sean McRae", "platform": "youtube", "channel": "", "subscribers": "24.8k", "found": "2026-11-30", "status": "found (launch kit mail drafted 30 Nov, not sent yet)"},
- {"name": "Jose Briones", "platform": "youtube", "channel": "", "subscribers": "43.7k", "found": "2026-11-30", "status": "found (launch kit mail drafted 30 Nov, not sent yet)"},
- {"name": "Michael (@HiMyNameIsMichael)", "platform": "youtube", "channel": "https://www.youtube.com/@HiMyNameIsMichael", "subscribers": "unverified (not shown on any fetched page)", "recent_video": {"title": "A Video to Save You from Doomscrolling", "url": "https://www.youtube.com/watch?v=ih1Fk5EFcSU", "published": "2026-11-14"}, "contact_route": "email in About", "found": "2026-12-03", "status": "draft ready"},
- {"name": "kate (@etakviii)", "platform": "youtube", "channel": "https://www.youtube.com/channel/UCeA8FIegHGf8YO2ZNuLe6kg", "subscribers": "unverified (not shown on any fetched page)", "recent_video": {"title": "How to Stop Doomscrolling Before It Ruins Your Life", "url": "https://www.youtube.com/watch?v=cWh8X_CJ9lI", "published": "2026-10-11", "note": "older than 30 days; no newer relevant video found"}, "contact_route": "email in video description (business inquiries)", "found": "2026-12-03", "status": "draft ready"},
- {"name": "Nik Sol", "platform": "youtube", "channel": "https://www.youtube.com/channel/UCs3gfeaaaqEIMqf7MbRVLiw", "subscribers": "~6.8k (watch page, Apr 2026)", "recent_video": {"title": "My Minimalist Phone Setup That Kills Distractions (Just Copy It)", "url": "https://www.youtube.com/watch?v=Drj-XBDnwVc", "published": "2026-04-05"}, "contact_route": "email in video description", "found": "2026-12-03", "status": "draft ready", "note": "video older than 30 days"},
- {"name": "Robert Creating", "platform": "youtube", "channel": "https://www.youtube.com/channel/UCBOPiSs5Ae_Pws-AImpvxPw", "subscribers": "48.7k (vling.net)", "recent_video": {"title": "8 Digital Minimalism Habits That Actually Reduce Screen Time", "url": "https://www.youtube.com/watch?v=azb7J6TPTW4", "published": "2026-04-14"}, "contact_route": "email in video description", "found": "2026-12-03", "status": "draft ready", "note": "video older than 30 days"},
- {"name": "Spencer's Adventures (Spencer Campbell)", "platform": "youtube", "channel": "https://www.youtube.com/@spencers-adventures", "subscribers": "unverified", "recent_video": {"title": "My Top 5 Digital Minimalist Habits for 2026", "url": "https://www.youtube.com/watch?v=kBeXQLlprvo", "published": "2026-05-21"}, "contact_route": "email in About + video description", "found": "2026-12-03", "status": "draft ready", "note": "video older than 30 days; audience overlaps with Jose Briones"},
- {"name": "iamvanessae (Vanessa)", "platform": "youtube", "channel": "https://www.youtube.com/@iamvanessae", "subscribers": "unverified", "recent_video": {"title": "12 Habits to Use Your Phone Less & Live More Intentionally", "url": "https://www.youtube.com/watch?v=CaRUk4zHIYQ", "published": "2026-05-13"}, "contact_route": "email in About", "found": "2026-12-03", "status": "draft ready", "note": "video older than 30 days"},
- {"name": "preshlistana (Presh)", "platform": "youtube", "channel": "https://www.youtube.com/@preshlistana", "subscribers": "unverified", "recent_video": {"title": "How to Reduce Screen Time Without Deleting Apps", "url": "https://www.youtube.com/watch?v=3k8y3y8hfLU", "published": "2026-02-25"}, "contact_route": "email in video description", "found": "2026-12-03", "status": "draft ready", "note": "video older than 30 days; audience partly parents"},
- {"name": "Ace It with Emma (Emma Cho)", "platform": "youtube", "channel": "https://www.youtube.com/@aceitwithemma", "subscribers": "unverified (small, 27 videos)", "recent_video": {"title": "How to LOCK IN for 2027 level up your life (for STUDENTS)", "url": "https://www.youtube.com/watch?v=Wg5OL7n8TPE", "published": "unverified (likely recent)"}, "contact_route": "email in About", "found": "2026-12-03", "status": "draft ready"},
- {"name": "Charlie DT", "platform": "youtube", "channel": "https://www.youtube.com/@charlie-dt", "subscribers": "9.8k (sponsorradar)", "recent_video": {"title": "tech that keeps me off my phone & productive (2026)", "url": "https://www.youtube.com/watch?v=gBnrEjmpkNY", "published": "unverified (2026)"}, "contact_route": "email in About", "found": "2026-12-03", "status": "draft ready"},
- {"name": "Margaret Adenipekun", "platform": "youtube", "channel": "https://www.youtube.com/@margaretadenipekun", "subscribers": "unverified", "recent_video": {"title": "How to LOCK IN when EXAMS are close", "url": "https://www.youtube.com/watch?v=rBMG6zfgHmU", "published": "unverified"}, "contact_route": "email in About", "found": "2026-12-03", "status": "draft ready", "note": "video content not verified beyond title"},
- {"name": "Macy (@notmung)", "platform": "youtube", "channel": "https://www.youtube.com/channel/UCMkvhcX-JlWGb9bY3upFW9g", "subscribers": "unverified", "recent_video": {"title": "i deleted social media for 30 days: everything i did instead of scrolling on my phone", "url": "https://www.youtube.com/watch?v=B3izHo07c3o", "published": "2026-04-23"}, "contact_route": "email in About + video description", "found": "2026-12-03", "status": "draft ready", "note": "video older than 30 days"},
- {"name": "Don't be a Lemon (Elle)", "platform": "youtube", "channel": "https://www.youtube.com/@dbalemon", "subscribers": "unverified (~20k per a Q&A title)", "recent_video": {"title": "I Quit Social Media for 30 Days. Here's What I Didn't Expect.", "url": "https://www.youtube.com/watch?v=0DcIDXG0URc", "published": "2026-02-25"}, "contact_route": "email in video description", "found": "2026-12-03", "status": "draft ready", "note": "video older than 30 days"},
- {"name": "Jignesh Chhatpar", "platform": "youtube", "channel": "https://www.youtube.com/@jigneshchhatpar", "subscribers": "unverified", "recent_video": {"title": "I quit short-form content consumption for 3 months, and you can do it too!", "url": "https://www.youtube.com/watch?v=VXRtmgiuKNU", "published": "2026-07-13"}, "contact_route": "email in About", "found": "2026-12-03", "status": "draft ready", "note": "video older than 30 days"},
- {"name": "The Digital Detox Coach (Colin Corby)", "platform": "youtube", "channel": "https://www.youtube.com/@thedigitaldetoxcoach", "subscribers": "unverified (possibly <5k)", "recent_video": {"title": "not verified", "url": "", "published": "unverified"}, "contact_route": "Linktree contact button", "found": "2026-12-03", "status": "draft ready", "note": "no specific recent video verified; draft addressed to Jorrit"},
- {"name": "Stephen Dada", "platform": "youtube", "channel": "https://www.youtube.com/@Stephen_Dada", "subscribers": "unverified", "recent_video": {"title": "How I Set Up My iPhone So It Doesn't Ruin My Life", "url": "https://www.youtube.com/watch?v=oQOGTCRVKOI", "published": "2026-10-25"}, "contact_route": "email in About + video description", "found": "2026-12-03", "status": "draft ready"},
- {"name": "Jessy C.", "platform": "youtube", "channel": "https://www.youtube.com/@jessyyyc", "subscribers": "unverified", "recent_video": {"title": "stop wasting your life on your phone (do this instead!!!)", "url": "https://www.youtube.com/watch?v=HPBakfVuzss", "published": "2026-08-09"}, "contact_route": "email in About + video description", "found": "2026-12-03", "status": "draft ready", "note": "video older than 30 days"},
- {"name": "Family Tech (Sarah)", "platform": "youtube", "channel": "https://www.youtube.com/@FamilyTech", "subscribers": "unverified", "recent_video": {"title": "I Tested 7 Devices That Lock You Out of Your Phone", "url": "https://www.youtube.com/watch?v=e9S0_IfybQM", "published": "2026-04-02"}, "contact_route": "contact form", "found": "2026-12-03", "status": "draft ready", "note": "may be a small business; draft addressed to Jorrit"},
- {"name": "Do More, Stress Less (Alexis Haselberger)", "platform": "youtube", "channel": "https://www.youtube.com/@DoMoreStressLess", "subscribers": "unverified", "recent_video": {"title": "This one setting reduced my screen time by 20% (no willpower required)", "url": "https://www.youtube.com/watch?v=rR0hJyHFji8", "published": "2026-03-24"}, "contact_route": "email on website contact page", "found": "2026-12-03", "status": "draft ready", "note": "video older than 30 days"},
- {"name": "Aarush", "platform": "youtube", "channel": "https://www.youtube.com/channel/UChqKjbQxHyaqS1KUqMshCCQ", "subscribers": "unverified", "recent_video": {"title": "My Minimal iPhone Setup That Eliminates Distractions", "url": "https://www.youtube.com/watch?v=S6XSUN3PQT0", "published": "2026-05-09"}, "contact_route": "email in video description", "found": "2026-12-03", "status": "draft ready", "note": "video older than 30 days"},
- {"name": "susie (cozygirlsuz)", "platform": "youtube", "channel": "https://www.youtube.com/channel/UCExomKuAeJwodUD7dYJNg4Q", "subscribers": "unverified", "recent_video": {"title": "I turned my iPhone into a dumb phone", "url": "https://www.youtube.com/watch?v=zUQ0J77NL_Y", "published": "2026-02-13"}, "contact_route": "email in video description", "found": "2026-12-03", "status": "draft ready", "note": "video older than 30 days"},
- {"name": "Steph | budget-friendly life", "platform": "youtube", "channel": "https://www.youtube.com/channel/UCwpkqvCMnNHz1HDLFkwRK8g", "subscribers": "unverified", "recent_video": {"title": "one month with a dumb phone - here's how it's going!", "url": "https://www.youtube.com/watch?v=99f1XxJQa1o", "published": "2026-05-29"}, "contact_route": "email in video description", "found": "2026-12-03", "status": "draft ready", "note": "uses a flip phone herself"},
- {"name": "Shameless Nerd (Reid?)", "platform": "youtube", "channel": "https://www.youtube.com/@shamelessnerd", "subscribers": "unverified", "recent_video": {"title": "Can You Really Live in 2026 Without a Smartphone?", "url": "https://www.youtube.com/watch?v=4vAvswFZAqk", "published": "2025-10-13"}, "contact_route": "email in video description", "found": "2026-12-03", "status": "draft ready", "note": "first name inferred from email; video old"}
+ {
+  "name": "Lindsey Isla",
+  "platform": "youtube",
+  "channel": "",
+  "subscribers": "8.99k",
+  "found": "2026-11-30",
+  "status": "found (launch kit mail drafted 30 Nov, not sent yet)"
+ },
+ {
+  "name": "Sean McRae",
+  "platform": "youtube",
+  "channel": "",
+  "subscribers": "24.8k",
+  "found": "2026-11-30",
+  "status": "found (launch kit mail drafted 30 Nov, not sent yet)"
+ },
+ {
+  "name": "Jose Briones",
+  "platform": "youtube",
+  "channel": "",
+  "subscribers": "43.7k",
+  "found": "2026-11-30",
+  "status": "found (launch kit mail drafted 30 Nov, not sent yet)"
+ },
+ {
+  "name": "Michael (@HiMyNameIsMichael)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@HiMyNameIsMichael",
+  "subscribers": "unverified (not shown on any fetched page)",
+  "recent_video": {
+   "title": "A Video to Save You from Doomscrolling",
+   "url": "https://www.youtube.com/watch?v=ih1Fk5EFcSU",
+   "published": "2026-11-14"
+  },
+  "contact_route": "email in About",
+  "found": "2026-12-03",
+  "status": "draft ready"
+ },
+ {
+  "name": "kate (@etakviii)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/channel/UCeA8FIegHGf8YO2ZNuLe6kg",
+  "subscribers": "unverified (not shown on any fetched page)",
+  "recent_video": {
+   "title": "How to Stop Doomscrolling Before It Ruins Your Life",
+   "url": "https://www.youtube.com/watch?v=cWh8X_CJ9lI",
+   "published": "2026-10-11",
+   "note": "older than 30 days; no newer relevant video found"
+  },
+  "contact_route": "email in video description (business inquiries)",
+  "found": "2026-12-03",
+  "status": "draft ready"
+ },
+ {
+  "name": "Nik Sol",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/channel/UCs3gfeaaaqEIMqf7MbRVLiw",
+  "subscribers": "~6.8k (watch page, Apr 2026)",
+  "recent_video": {
+   "title": "My Minimalist Phone Setup That Kills Distractions (Just Copy It)",
+   "url": "https://www.youtube.com/watch?v=Drj-XBDnwVc",
+   "published": "2026-04-05"
+  },
+  "contact_route": "email in video description",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "video older than 30 days"
+ },
+ {
+  "name": "Robert Creating",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/channel/UCBOPiSs5Ae_Pws-AImpvxPw",
+  "subscribers": "48.7k (vling.net)",
+  "recent_video": {
+   "title": "8 Digital Minimalism Habits That Actually Reduce Screen Time",
+   "url": "https://www.youtube.com/watch?v=azb7J6TPTW4",
+   "published": "2026-04-14"
+  },
+  "contact_route": "email in video description",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "video older than 30 days"
+ },
+ {
+  "name": "Spencer's Adventures (Spencer Campbell)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@spencers-adventures",
+  "subscribers": "unverified",
+  "recent_video": {
+   "title": "My Top 5 Digital Minimalist Habits for 2026",
+   "url": "https://www.youtube.com/watch?v=kBeXQLlprvo",
+   "published": "2026-05-21"
+  },
+  "contact_route": "email in About + video description",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "video older than 30 days; audience overlaps with Jose Briones"
+ },
+ {
+  "name": "iamvanessae (Vanessa)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@iamvanessae",
+  "subscribers": "unverified",
+  "recent_video": {
+   "title": "12 Habits to Use Your Phone Less & Live More Intentionally",
+   "url": "https://www.youtube.com/watch?v=CaRUk4zHIYQ",
+   "published": "2026-05-13"
+  },
+  "contact_route": "email in About",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "video older than 30 days"
+ },
+ {
+  "name": "preshlistana (Presh)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@preshlistana",
+  "subscribers": "unverified",
+  "recent_video": {
+   "title": "How to Reduce Screen Time Without Deleting Apps",
+   "url": "https://www.youtube.com/watch?v=3k8y3y8hfLU",
+   "published": "2026-02-25"
+  },
+  "contact_route": "email in video description",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "video older than 30 days; audience partly parents"
+ },
+ {
+  "name": "Ace It with Emma (Emma Cho)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@aceitwithemma",
+  "subscribers": "unverified (small, 27 videos)",
+  "recent_video": {
+   "title": "How to LOCK IN for 2027 level up your life (for STUDENTS)",
+   "url": "https://www.youtube.com/watch?v=Wg5OL7n8TPE",
+   "published": "unverified (likely recent)"
+  },
+  "contact_route": "email in About",
+  "found": "2026-12-03",
+  "status": "draft ready"
+ },
+ {
+  "name": "Charlie DT",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@charlie-dt",
+  "subscribers": "9.8k (sponsorradar)",
+  "recent_video": {
+   "title": "tech that keeps me off my phone & productive (2026)",
+   "url": "https://www.youtube.com/watch?v=gBnrEjmpkNY",
+   "published": "unverified (2026)"
+  },
+  "contact_route": "email in About",
+  "found": "2026-12-03",
+  "status": "draft ready"
+ },
+ {
+  "name": "Margaret Adenipekun",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@margaretadenipekun",
+  "subscribers": "unverified",
+  "recent_video": {
+   "title": "How to LOCK IN when EXAMS are close",
+   "url": "https://www.youtube.com/watch?v=rBMG6zfgHmU",
+   "published": "unverified"
+  },
+  "contact_route": "email in About",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "video content not verified beyond title"
+ },
+ {
+  "name": "Macy (@notmung)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/channel/UCMkvhcX-JlWGb9bY3upFW9g",
+  "subscribers": "unverified",
+  "recent_video": {
+   "title": "i deleted social media for 30 days: everything i did instead of scrolling on my phone",
+   "url": "https://www.youtube.com/watch?v=B3izHo07c3o",
+   "published": "2026-04-23"
+  },
+  "contact_route": "email in About + video description",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "video older than 30 days"
+ },
+ {
+  "name": "Don't be a Lemon (Elle)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@dbalemon",
+  "subscribers": "unverified (~20k per a Q&A title)",
+  "recent_video": {
+   "title": "I Quit Social Media for 30 Days. Here's What I Didn't Expect.",
+   "url": "https://www.youtube.com/watch?v=0DcIDXG0URc",
+   "published": "2026-02-25"
+  },
+  "contact_route": "email in video description",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "video older than 30 days"
+ },
+ {
+  "name": "Jignesh Chhatpar",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@jigneshchhatpar",
+  "subscribers": "unverified",
+  "recent_video": {
+   "title": "I quit short-form content consumption for 3 months, and you can do it too!",
+   "url": "https://www.youtube.com/watch?v=VXRtmgiuKNU",
+   "published": "2026-07-13"
+  },
+  "contact_route": "email in About",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "video older than 30 days"
+ },
+ {
+  "name": "The Digital Detox Coach (Colin Corby)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@thedigitaldetoxcoach",
+  "subscribers": "unverified (possibly <5k)",
+  "recent_video": {
+   "title": "not verified",
+   "url": "",
+   "published": "unverified"
+  },
+  "contact_route": "Linktree contact button",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "no specific recent video verified; draft addressed to Jorrit"
+ },
+ {
+  "name": "Stephen Dada",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@Stephen_Dada",
+  "subscribers": "unverified",
+  "recent_video": {
+   "title": "How I Set Up My iPhone So It Doesn't Ruin My Life",
+   "url": "https://www.youtube.com/watch?v=oQOGTCRVKOI",
+   "published": "2026-10-25"
+  },
+  "contact_route": "email in About + video description",
+  "found": "2026-12-03",
+  "status": "draft ready"
+ },
+ {
+  "name": "Jessy C.",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@jessyyyc",
+  "subscribers": "unverified",
+  "recent_video": {
+   "title": "stop wasting your life on your phone (do this instead!!!)",
+   "url": "https://www.youtube.com/watch?v=HPBakfVuzss",
+   "published": "2026-08-09"
+  },
+  "contact_route": "email in About + video description",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "video older than 30 days"
+ },
+ {
+  "name": "Family Tech (Sarah)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@FamilyTech",
+  "subscribers": "unverified",
+  "recent_video": {
+   "title": "I Tested 7 Devices That Lock You Out of Your Phone",
+   "url": "https://www.youtube.com/watch?v=e9S0_IfybQM",
+   "published": "2026-04-02"
+  },
+  "contact_route": "contact form",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "may be a small business; draft addressed to Jorrit"
+ },
+ {
+  "name": "Do More, Stress Less (Alexis Haselberger)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@DoMoreStressLess",
+  "subscribers": "unverified",
+  "recent_video": {
+   "title": "This one setting reduced my screen time by 20% (no willpower required)",
+   "url": "https://www.youtube.com/watch?v=rR0hJyHFji8",
+   "published": "2026-03-24"
+  },
+  "contact_route": "email on website contact page",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "video older than 30 days"
+ },
+ {
+  "name": "Aarush",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/channel/UChqKjbQxHyaqS1KUqMshCCQ",
+  "subscribers": "unverified",
+  "recent_video": {
+   "title": "My Minimal iPhone Setup That Eliminates Distractions",
+   "url": "https://www.youtube.com/watch?v=S6XSUN3PQT0",
+   "published": "2026-05-09"
+  },
+  "contact_route": "email in video description",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "video older than 30 days"
+ },
+ {
+  "name": "susie (cozygirlsuz)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/channel/UCExomKuAeJwodUD7dYJNg4Q",
+  "subscribers": "unverified",
+  "recent_video": {
+   "title": "I turned my iPhone into a dumb phone",
+   "url": "https://www.youtube.com/watch?v=zUQ0J77NL_Y",
+   "published": "2026-02-13"
+  },
+  "contact_route": "email in video description",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "video older than 30 days"
+ },
+ {
+  "name": "Steph | budget-friendly life",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/channel/UCwpkqvCMnNHz1HDLFkwRK8g",
+  "subscribers": "unverified",
+  "recent_video": {
+   "title": "one month with a dumb phone - here's how it's going!",
+   "url": "https://www.youtube.com/watch?v=99f1XxJQa1o",
+   "published": "2026-05-29"
+  },
+  "contact_route": "email in video description",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "uses a flip phone herself"
+ },
+ {
+  "name": "Shameless Nerd (Reid?)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@shamelessnerd",
+  "subscribers": "unverified",
+  "recent_video": {
+   "title": "Can You Really Live in 2026 Without a Smartphone?",
+   "url": "https://www.youtube.com/watch?v=4vAvswFZAqk",
+   "published": "2025-10-13"
+  },
+  "contact_route": "email in video description",
+  "found": "2026-12-03",
+  "status": "draft ready",
+  "note": "first name inferred from email; video old"
+ },
+ {
+  "name": "Victor Dia",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/channel/UChIWjpwYgU-iNxBydz42t2Q",
+  "channel_id": "UChIWjpwYgU-iNxBydz42t2Q",
+  "handle": "@victordia099",
+  "subscribers": "51.3k (sponsorradar, updated 2026-11-24)",
+  "recent_video": {
+   "title": "i stopped doomscrolling and started gaming on the xbox ROG Ally",
+   "url": "https://www.youtube.com/watch?v=F0aRBWcn36g",
+   "published": "2026-11-10"
+  },
+  "also_referenced": {
+   "title": "The Minimalist iPhone Setup that I CAN'T Live without",
+   "url": "https://www.youtube.com/watch?v=G09Rh1Aaogo",
+   "published": "2026-08-25"
+  },
+  "contact_route": "email in video description (business inquiries)",
+  "found": "2026-12-07",
+  "status": "draft ready",
+  "note": "tech/lifestyle reviewer with many sponsors, not a pure screen-time channel; recent video is mainly a ROG Ally review with one doomscrolling chapter; content of that chapter not verified beyond its title"
+ }
 ]
