@@ -321,5 +321,28 @@
    "youtube"
   ],
   "note": "Buffer drafts (daily run), due 10 Dec 21:30"
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "2026-12-11-pov-brushing-teeth",
+  "format": "pov",
+  "hook": "POV: you check Instagram while brushing your teeth. 20 minutes later... Still brushing.",
+  "clips": [
+   "create_schedule_simple-dark",
+   "unlock_reason_break-dark"
+  ],
+  "hashtags": [
+   "#nightroutine",
+   "#appblocker",
+   "#phonehabits",
+   "#digitalminimalism",
+   "#screentime"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "note": "Buffer drafts (daily run), due 11 Dec 21:30"
  }
 ]
