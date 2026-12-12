@@ -344,5 +344,28 @@
    "youtube"
   ],
   "note": "Buffer drafts (daily run), due 11 Dec 21:30"
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "2026-12-12-switch-off-bedtime-block",
+  "format": "night-hook",
+  "hook": "11:40 PM. You're about to switch off your own bedtime block. Just tonight. Again.",
+  "clips": [
+   "turn_off_schedule-dark",
+   "insights_group_compare-dark"
+  ],
+  "hashtags": [
+   "#nightroutine",
+   "#appblocker",
+   "#stopscrolling",
+   "#digitalwellbeing",
+   "#iphoneapps"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "note": "Buffer drafts (daily run), due 12 Dec 21:30"
  }
 ]
