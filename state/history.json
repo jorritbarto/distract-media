@@ -367,5 +367,28 @@
    "youtube"
   ],
   "note": "Buffer drafts (daily run), due 12 Dec 21:30"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "2026-12-13-forgot-why",
+  "format": "your-own-reason",
+  "hook": "You blocked TikTok for a reason. 10 minutes later... You forgot why.",
+  "clips": [
+   "custom_reason-dark",
+   "unlock_reason_focus-dark"
+  ],
+  "hashtags": [
+   "#appblocker",
+   "#screentime",
+   "#focusapp",
+   "#productivityapp",
+   "#doomscrolling"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "note": "Buffer drafts (daily run), due 13 Dec 21:30"
  }
 ]
