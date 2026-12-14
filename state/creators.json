@@ -370,5 +370,22 @@
   "found": "2026-12-07",
   "status": "draft ready",
   "note": "tech/lifestyle reviewer with many sponsors, not a pure screen-time channel; recent video is mainly a ROG Ally review with one doomscrolling chapter; content of that chapter not verified beyond its title"
+ },
+ {
+  "name": "Kealan",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@kealan_",
+  "channel_id": "unverified",
+  "handle": "@kealan_",
+  "subscribers": "105k (sponsorradar, updated 2026-12-06)",
+  "recent_video": {
+   "title": "The Reality of Cutting Cheap Dopamine",
+   "url": "https://www.youtube.com/watch?v=UUnS521Vvp8",
+   "published": "2026-10-17"
+  },
+  "contact_route": "email in About (business inquiries, via sponsorradar copy of channel bio)",
+  "found": "2026-12-14",
+  "status": "draft ready",
+  "note": "slightly above 100k; relevant video 58 days old (newest upload 2026-12-06 is a Christmas video); YouTube page could not be fetched, so video content verified only by title; also has 'How To Slow Life Down' (2026-08-02)"
  }
 ]
