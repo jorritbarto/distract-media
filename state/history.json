@@ -414,5 +414,28 @@
       "youtube"
     ],
     "note": "Buffer drafts (daily run), due 14 Dec 21:30"
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "2026-12-15-missed-the-movie",
+    "format": "night-hook",
+    "hook": "You just missed half the movie. On your phone. Again.",
+    "clips": [
+      "create_schedule_simple-dark",
+      "pick_difficulty-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#screentime",
+      "#phonehabits",
+      "#digitalwellbeing"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-15T18:30:00+01:00",
+    "note": "Buffer scheduled"
   }
 ]
