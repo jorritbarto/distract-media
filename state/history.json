@@ -460,5 +460,27 @@
     ],
     "post_time": "2026-12-15T21:30:00+01:00",
     "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "2026-12-16-pov-alarm-goes-off",
+    "format": "pov",
+    "hook": "POV: your alarm goes off. Instagram first. Twenty minutes later... Still in bed.",
+    "clips": [
+      "schedules_overview-light",
+      "unlock_reason_break-light"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#screentime",
+      "#stopscrolling",
+      "#digitalwellbeing"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-16T08:30:00+01:00",
+    "note": "Buffer scheduled"
   }
 ]
