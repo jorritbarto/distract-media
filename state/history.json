@@ -482,5 +482,28 @@
     ],
     "post_time": "2026-12-16T08:30:00+01:00",
     "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "2026-12-16-ignore-limit-deal-off",
+    "format": "screen-time-vs-distract",
+    "hook": "30 minutes of Instagram. That was the deal. One tap later... Deal's off.",
+    "clips": [
+      "custom_reason-dark",
+      "unlock_give_up-dark"
+    ],
+    "hashtags": [
+      "#screentime",
+      "#doomscrolling",
+      "#focusapp",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-16T18:30:00+01:00",
+    "note": "Buffer scheduled"
   }
 ]
