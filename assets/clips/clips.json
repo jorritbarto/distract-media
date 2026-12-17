@@ -87,28 +87,28 @@
   "clip": "custom_reason-light",
   "flow": "custom_reason",
   "appearance": "light",
-  "duration": 12.57,
+  "duration": 12.67,
   "description": "0-2 s Focus card opens the editor; 2-4 s Unlock early, Custom; 5 s Your reason with the keyboard up; 5.5-10 s \"I blocked these apps because my mornings are for work\" typed letter by letter, the counter reaching 10 words; 10-13 s Save reason lit, the text held in full."
  },
  {
   "clip": "custom_reason-dark",
   "flow": "custom_reason",
   "appearance": "dark",
-  "duration": 12.97,
+  "duration": 13.0,
   "description": "0-2 s Focus card opens the editor; 2-4 s Unlock early, Custom; 5 s Your reason with the keyboard up; 5.5-10 s \"I blocked these apps because my mornings are for work\" typed letter by letter, the counter reaching 10 words; 10-13 s Save reason lit, the text held in full."
  },
  {
   "clip": "pick_difficulty-light",
   "flow": "pick_difficulty",
   "appearance": "light",
-  "duration": 11.9,
+  "duration": 11.8,
   "description": "0 s Schedules; 1.5 s Social's editor, the Unlock early sheet; 4-9 s Easy, Medium, Hard picked in turn; 10 s Custom opens Your reason with the keyboard."
  },
  {
   "clip": "pick_difficulty-dark",
   "flow": "pick_difficulty",
   "appearance": "dark",
-  "duration": 12.13,
+  "duration": 12.2,
   "description": "0 s Schedules; 1.5 s Social's editor, the Unlock early sheet; 4-9 s Easy, Medium, Hard picked in turn; 10 s Custom opens Your reason with the keyboard."
  },
  {
