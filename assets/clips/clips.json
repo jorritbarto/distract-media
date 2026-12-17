@@ -3,210 +3,224 @@
   "clip": "onboarding-light",
   "flow": "onboarding",
   "appearance": "light",
-  "duration": 12.53,
-  "description": "First launch: welcome, Private by design, the four tour pages, Screen Time access, the first schedule with Create schedule, You're all set, then Today."
+  "duration": 15.7,
+  "description": "First launch: 0-2 s hold the ring; 3 s Connect Screen Time with Private by design; 5 s your last week (about 18h, 39 days a year), Let's change that; 6.5-8 s pick the apps; 10 s When to block (hard block Mon to Fri 09:00 to 17:00, 15 min a day after); 11.5 s Unlocking early, Medium; 13 s All set, Open Distract; 15 s Schedules with the new Focus card."
  },
  {
   "clip": "onboarding-dark",
   "flow": "onboarding",
   "appearance": "dark",
-  "duration": 11.93,
-  "description": "First launch: welcome, Private by design, the four tour pages, Screen Time access, the first schedule with Create schedule, You're all set, then Today."
+  "duration": 15.43,
+  "description": "First launch: 0-2 s hold the ring; 3 s Connect Screen Time with Private by design; 5 s your last week (about 18h, 39 days a year), Let's change that; 6.5-8 s pick the apps; 10 s When to block (hard block Mon to Fri 09:00 to 17:00, 15 min a day after); 11.5 s Unlocking early, Medium; 13 s All set, Open Distract; 15 s Schedules with the new Focus card."
  },
  {
-  "clip": "create_schedule_simple-light",
-  "flow": "create_schedule_simple",
+  "clip": "create_schedule-light",
+  "flow": "create_schedule",
   "appearance": "light",
-  "duration": 18.77,
-  "description": "Schedules, + then New schedule: typing Social, Weekdays, the time wheels set to 21:00 and 07:00, apps chosen, Save; the new card appears."
+  "duration": 24.63,
+  "description": "A new schedule (starts in its editor): 1-8 s renamed to Social; 9 s 3 apps chosen; 11-13 s Hard block Mon to Fri 09:00 to 17:00, Done; 16-19 s Daily limit switched on, 15 min, Done; 22 s Save; 24 s the Social card with its week chart."
  },
  {
-  "clip": "create_schedule_simple-dark",
-  "flow": "create_schedule_simple",
+  "clip": "create_schedule-dark",
+  "flow": "create_schedule",
   "appearance": "dark",
-  "duration": 18.47,
-  "description": "Schedules, + then New schedule: typing Social, Weekdays, the time wheels set to 21:00 and 07:00, apps chosen, Save; the new card appears."
+  "duration": 24.7,
+  "description": "A new schedule (starts in its editor): 1-8 s renamed to Social; 9 s 3 apps chosen; 11-13 s Hard block Mon to Fri 09:00 to 17:00, Done; 16-19 s Daily limit switched on, 15 min, Done; 22 s Save; 24 s the Social card with its week chart."
  },
  {
-  "clip": "create_schedule_per_day-light",
-  "flow": "create_schedule_per_day",
+  "clip": "daily_limit-light",
+  "flow": "daily_limit",
   "appearance": "light",
-  "duration": 19.97,
-  "description": "New schedule Work: end set to 18:00, Different times per day switched on, Friday's end turned to 17:00, apps chosen, Save."
+  "duration": 15.0,
+  "description": "0 s Schedules; 1.5 s Work's editor; 3 s the Daily limit sheet, 4.5 s switched on with its days; 6-12 s 15 min, 30 min, 1 hour; 13.5 s Done, the editor shows Mon to Fri 60 min a day."
  },
  {
-  "clip": "create_schedule_per_day-dark",
-  "flow": "create_schedule_per_day",
+  "clip": "daily_limit-dark",
+  "flow": "daily_limit",
   "appearance": "dark",
-  "duration": 19.8,
-  "description": "New schedule Work: end set to 18:00, Different times per day switched on, Friday's end turned to 17:00, apps chosen, Save."
+  "duration": 15.2,
+  "description": "0 s Schedules; 1.5 s Work's editor; 3 s the Daily limit sheet, 4.5 s switched on with its days; 6-12 s 15 min, 30 min, 1 hour; 13.5 s Done, the editor shows Mon to Fri 60 min a day."
  },
  {
-  "clip": "pick_difficulty-light",
-  "flow": "pick_difficulty",
+  "clip": "per_day_times-light",
+  "flow": "per_day_times",
   "appearance": "light",
-  "duration": 8.8,
-  "description": "The Social editor: Unlock difficulty stepping through Easy, Medium, Hard and Custom, the hint line changing under it."
+  "duration": 12.47,
+  "description": "0 s Schedules; 2.5 s Focus's editor, the Hard block sheet; 5 s Different times per day on, a row per day 09:00 to 12:00; 7-9 s Friday's end wheeled to 13:00; 11 s Done, back in the editor."
  },
  {
-  "clip": "pick_difficulty-dark",
-  "flow": "pick_difficulty",
+  "clip": "per_day_times-dark",
+  "flow": "per_day_times",
   "appearance": "dark",
-  "duration": 9.57,
-  "description": "The Social editor: Unlock difficulty stepping through Easy, Medium, Hard and Custom, the hint line changing under it."
- },
- {
-  "clip": "custom_reason-light",
-  "flow": "custom_reason",
-  "appearance": "light",
-  "duration": 22.23,
-  "description": "The Focus editor on Custom: typing your own unlock reason word by word, the word counter filling up."
- },
- {
-  "clip": "custom_reason-dark",
-  "flow": "custom_reason",
-  "appearance": "dark",
-  "duration": 12.83,
-  "description": "Focus's editor, Unlock early, Custom: your own reason typed letter by letter in Your reason, the word count reaching 10 and Save reason lighting up."
- },
- {
-  "clip": "unlock_reason_sleep-light",
-  "flow": "unlock_reason_sleep",
-  "appearance": "light",
-  "duration": 14.57,
-  "description": "Social is blocking: the card opens Unlock, the reason about sleeping before midnight is typed, Continue, 15 minutes, Social is open with the countdown ring."
- },
- {
-  "clip": "unlock_reason_sleep-dark",
-  "flow": "unlock_reason_sleep",
-  "appearance": "dark",
-  "duration": 14.5,
-  "description": "Social is blocking (09:41): the locked switch opens the unlock sheet, the reason about sleeping before midnight is typed letter by letter and stays in full on screen, Continue, 15m, Social is open with the countdown."
- },
- {
-  "clip": "unlock_reason_focus-light",
-  "flow": "unlock_reason_focus",
-  "appearance": "light",
-  "duration": 13.37,
-  "description": "Social is blocking: typing the thesis reason to unlock, Continue, 15 minutes, Social is open."
- },
- {
-  "clip": "unlock_reason_focus-dark",
-  "flow": "unlock_reason_focus",
-  "appearance": "dark",
-  "duration": 14.93,
-  "description": "Social is blocking: the thesis reason typed letter by letter, held in full, Continue, 15m, Social is open."
- },
- {
-  "clip": "unlock_reason_break-light",
-  "flow": "unlock_reason_break",
-  "appearance": "light",
-  "duration": 15.83,
-  "description": "Social is blocking: typing the social media break promise to unlock, Continue, 15 minutes, Social is open."
- },
- {
-  "clip": "unlock_reason_break-dark",
-  "flow": "unlock_reason_break",
-  "appearance": "dark",
-  "duration": 16.77,
-  "description": "Social is blocking: the social media break promise typed letter by letter, held in full, Continue, 15m, Social is open."
- },
- {
-  "clip": "unlock_give_up-light",
-  "flow": "unlock_give_up",
-  "appearance": "light",
-  "duration": 9.23,
-  "description": "The unlock screen: the reason is typed halfway, a pause, then Cancel; Social stays blocked."
- },
- {
-  "clip": "unlock_give_up-dark",
-  "flow": "unlock_give_up",
-  "appearance": "dark",
-  "duration": 8.47,
-  "description": "Unlocking Social: the reason typed halfway (I blocked Instagram because I want), a pause, Cancel; Social stays blocked."
- },
- {
-  "clip": "turn_off_schedule-light",
-  "flow": "turn_off_schedule",
-  "appearance": "light",
-  "duration": 22.93,
-  "description": "The Social switch asks for the reason: it is typed, Turn off, and Social moves to Off."
- },
- {
-  "clip": "turn_off_schedule-dark",
-  "flow": "turn_off_schedule",
-  "appearance": "dark",
-  "duration": 20.0,
-  "description": "Social's long-press menu, Turn off: the reason typed letter by letter, Turn off, Social moves to Off; scrolled down to it."
- },
- {
-  "clip": "block_now-light",
-  "flow": "block_now",
-  "appearance": "light",
-  "duration": 8.77,
-  "description": "Schedules, + then Block now: Social for 1 hour, Start block; the Blocking now card with the time left appears on top."
- },
- {
-  "clip": "block_now-dark",
-  "flow": "block_now",
-  "appearance": "dark",
-  "duration": 8.7,
-  "description": "Schedules, + then Block now: Social for 1 hour, Start block; the Blocking now card with the time left appears on top."
+  "duration": 12.67,
+  "description": "0 s Schedules; 2.5 s Focus's editor, the Hard block sheet; 5 s Different times per day on, a row per day 09:00 to 12:00; 7-9 s Friday's end wheeled to 13:00; 11 s Done, back in the editor."
  },
  {
   "clip": "schedules_overview-light",
   "flow": "schedules_overview",
   "appearance": "light",
-  "duration": 10.9,
-  "description": "The Schedules tab at night: a Block now session and Social and Work under Blocking now, Focus and Gaming under Scheduled, scrolled slowly down and up."
+  "duration": 11.67,
+  "description": "The Schedules tab at 09:41: Social under Active now (Blocked until 18:00, then daily limit of 15 min), Work under Scheduled (Friday from 12:00); 2-6 s scrolled down to Work's Block now; 7-11 s back up."
  },
  {
   "clip": "schedules_overview-dark",
   "flow": "schedules_overview",
   "appearance": "dark",
-  "duration": 10.87,
-  "description": "The Schedules tab at night: a Block now session and Social and Work under Blocking now, Focus and Gaming under Scheduled, scrolled slowly down and up."
+  "duration": 11.3,
+  "description": "The Schedules tab at 09:41: Social under Active now (Blocked until 18:00, then daily limit of 15 min), Work under Scheduled (Friday from 12:00); 2-6 s scrolled down to Work's Block now; 7-11 s back up."
+ },
+ {
+  "clip": "block_now-light",
+  "flow": "block_now",
+  "appearance": "light",
+  "duration": 14.4,
+  "description": "0-3 s Schedules, scrolled to Work; 3.5 s Work's Block now opens the sheet; 5 s 30 min, Block now until 10:11; 8.5 s Work moves under Active now (Blocked now until 10:11) and the docked bar shows 29:59 left; 11-14 s scrolled back up."
+ },
+ {
+  "clip": "block_now-dark",
+  "flow": "block_now",
+  "appearance": "dark",
+  "duration": 14.37,
+  "description": "0-3 s Schedules, scrolled to Work; 3.5 s Work's Block now opens the sheet; 5 s 30 min, Block now until 10:11; 8.5 s Work moves under Active now (Blocked now until 10:11) and the docked bar shows 29:59 left; 11-14 s scrolled back up."
+ },
+ {
+  "clip": "custom_reason-light",
+  "flow": "custom_reason",
+  "appearance": "light",
+  "duration": 12.57,
+  "description": "0-2 s Focus card opens the editor; 2-4 s Unlock early, Custom; 5 s Your reason with the keyboard up; 5.5-10 s \"I blocked these apps because my mornings are for work\" typed letter by letter, the counter reaching 10 words; 10-13 s Save reason lit, the text held in full."
+ },
+ {
+  "clip": "custom_reason-dark",
+  "flow": "custom_reason",
+  "appearance": "dark",
+  "duration": 12.97,
+  "description": "0-2 s Focus card opens the editor; 2-4 s Unlock early, Custom; 5 s Your reason with the keyboard up; 5.5-10 s \"I blocked these apps because my mornings are for work\" typed letter by letter, the counter reaching 10 words; 10-13 s Save reason lit, the text held in full."
+ },
+ {
+  "clip": "pick_difficulty-light",
+  "flow": "pick_difficulty",
+  "appearance": "light",
+  "duration": 11.9,
+  "description": "0 s Schedules; 1.5 s Social's editor, the Unlock early sheet; 4-9 s Easy, Medium, Hard picked in turn; 10 s Custom opens Your reason with the keyboard."
+ },
+ {
+  "clip": "pick_difficulty-dark",
+  "flow": "pick_difficulty",
+  "appearance": "dark",
+  "duration": 12.13,
+  "description": "0 s Schedules; 1.5 s Social's editor, the Unlock early sheet; 4-9 s Easy, Medium, Hard picked in turn; 10 s Custom opens Your reason with the keyboard."
+ },
+ {
+  "clip": "unlock_reason_sleep-light",
+  "flow": "unlock_reason_sleep",
+  "appearance": "light",
+  "duration": 14.3,
+  "description": "0-1 s Schedules at 09:41, Social blocking; 1.5 s the locked switch opens Unlock; 2.5-8 s \"I blocked Instagram because I want to sleep before midnight\" typed letter by letter; 8-11 s the full reason held, Continue lit; 11 s Open for how long?; 12.5 s 15m, Social is open with the 15:00 countdown to the end."
+ },
+ {
+  "clip": "unlock_reason_sleep-dark",
+  "flow": "unlock_reason_sleep",
+  "appearance": "dark",
+  "duration": 14.53,
+  "description": "0-1 s Schedules at 09:41, Social blocking; 1.5 s the locked switch opens Unlock; 2.5-8 s \"I blocked Instagram because I want to sleep before midnight\" typed letter by letter; 8-11 s the full reason held, Continue lit; 11 s Open for how long?; 12.5 s 15m, Social is open with the 15:00 countdown to the end."
+ },
+ {
+  "clip": "unlock_reason_focus-light",
+  "flow": "unlock_reason_focus",
+  "appearance": "light",
+  "duration": 13.77,
+  "description": "Same as sleep with \"I blocked TikTok because this time is for my thesis\": typing 2.5-8 s, held to 11 s, then 15m and Social is open."
+ },
+ {
+  "clip": "unlock_reason_focus-dark",
+  "flow": "unlock_reason_focus",
+  "appearance": "dark",
+  "duration": 15.03,
+  "description": "Same as sleep with \"I blocked TikTok because this time is for my thesis\": typing 2.5-8 s, held to 11 s, then 15m and Social is open."
+ },
+ {
+  "clip": "unlock_reason_break-light",
+  "flow": "unlock_reason_break",
+  "appearance": "light",
+  "duration": 15.1,
+  "description": "Same with \"I am on a social media break this month and I want to keep my promise\": typing 2.5-9.5 s, held to 13 s, then 15m and Social is open."
+ },
+ {
+  "clip": "unlock_reason_break-dark",
+  "flow": "unlock_reason_break",
+  "appearance": "dark",
+  "duration": 16.87,
+  "description": "Same with \"I am on a social media break this month and I want to keep my promise\": typing 2.5-9.5 s, held to 13 s, then 15m and Social is open."
+ },
+ {
+  "clip": "unlock_give_up-light",
+  "flow": "unlock_give_up",
+  "appearance": "light",
+  "duration": 10.6,
+  "description": "0-1 s Schedules; 2 s Unlock opens; 2.5-5.5 s \"I blocked Instagram because I want\" typed letter by letter; 5.5-7.5 s a pause; 7.5 s Cancel, back on Schedules with Social still blocked."
+ },
+ {
+  "clip": "unlock_give_up-dark",
+  "flow": "unlock_give_up",
+  "appearance": "dark",
+  "duration": 10.03,
+  "description": "0-1 s Schedules; 2 s Unlock opens; 2.5-5.5 s \"I blocked Instagram because I want\" typed letter by letter; 5.5-7.5 s a pause; 7.5 s Cancel, back on Schedules with Social still blocked."
+ },
+ {
+  "clip": "turn_off_schedule-light",
+  "flow": "turn_off_schedule",
+  "appearance": "light",
+  "duration": 19.57,
+  "description": "0-2 s Schedules; 2 s long press on Social, the menu; 4 s Turn off opens Turn off Social; 6-11 s \"I blocked TikTok because this time is for my thesis\" typed letter by letter; 11-13 s held, Turn off; 14-20 s Social moves to Off, scrolled down to it."
+ },
+ {
+  "clip": "turn_off_schedule-dark",
+  "flow": "turn_off_schedule",
+  "appearance": "dark",
+  "duration": 20.4,
+  "description": "0-2 s Schedules; 2 s long press on Social, the menu; 4 s Turn off opens Turn off Social; 6-11 s \"I blocked TikTok because this time is for my thesis\" typed letter by letter; 11-13 s held, Turn off; 14-20 s Social moves to Off, scrolled down to it."
  },
  {
   "clip": "insights_day_week-light",
   "flow": "insights_day_week",
   "appearance": "light",
-  "duration": 9.67,
-  "description": "Insights on Day, then Week: the week's screen time against last week, the tiles, top apps, scrolled slowly."
+  "duration": 10.83,
+  "description": "0 s Insights on Day (3h 52m today, 21m less than yesterday); 2 s Week: 8h 15m, 2h 15m less than last week, 49 pickups and 2h 4m a day; 6-10 s scrolled to the top apps and Your schedules."
  },
  {
   "clip": "insights_day_week-dark",
   "flow": "insights_day_week",
   "appearance": "dark",
-  "duration": 9.6,
-  "description": "Insights on Day, then Week: the week's screen time against last week, the tiles, top apps, scrolled slowly."
+  "duration": 10.53,
+  "description": "0 s Insights on Day (3h 52m today, 21m less than yesterday); 2 s Week: 8h 15m, 2h 15m less than last week, 49 pickups and 2h 4m a day; 6-10 s scrolled to the top apps and Your schedules."
  },
  {
-  "clip": "insights_group_compare-light",
-  "flow": "insights_group_compare",
+  "clip": "insights_group-light",
+  "flow": "insights_group",
   "appearance": "light",
-  "duration": 13.8,
-  "description": "Insights scoped to Social via the scope pill: this week against last week, pickups, Social's apps, then the Unlocks card."
+  "duration": 10.13,
+  "description": "0 s Insights on Week, all apps 8h 15m; 2 s the Social chip: 3h 52m, 1h 13m less than last week; 5-10 s scrolled: 21 pickups and 58m a day, Social's top apps (Instagram, TikTok, YouTube)."
  },
  {
-  "clip": "insights_group_compare-dark",
-  "flow": "insights_group_compare",
+  "clip": "insights_group-dark",
+  "flow": "insights_group",
   "appearance": "dark",
-  "duration": 11.97,
-  "description": "Insights scoped to Social via the scope pill: this week against last week, pickups, Social's apps, then the Unlocks card."
+  "duration": 10.9,
+  "description": "0 s Insights on Week, all apps 8h 15m; 2 s the Social chip: 3h 52m, 1h 13m less than last week; 5-10 s scrolled: 21 pickups and 58m a day, Social's top apps (Instagram, TikTok, YouTube)."
  },
  {
-  "clip": "privacy-light",
-  "flow": "privacy",
+  "clip": "limit_reached-light",
+  "flow": "limit_reached",
   "appearance": "light",
-  "duration": 4.53,
-  "description": "Onboarding's Private by design: no account, stays on your iPhone, no ads or tracking, private by Apple; Continue."
+  "duration": 6.73,
+  "description": "19:00: Social and Work both blocking, Social's card says Daily limit used up, blocked until end of day; 3 s the locked switch opens Unlock, \"Your 15 minutes are used up\", a 30-word text to type."
  },
  {
-  "clip": "privacy-dark",
-  "flow": "privacy",
+  "clip": "limit_reached-dark",
+  "flow": "limit_reached",
   "appearance": "dark",
-  "duration": 4.67,
-  "description": "Onboarding's Private by design: no account, stays on your iPhone, no ads or tracking, private by Apple; Continue."
+  "duration": 6.17,
+  "description": "19:00: Social and Work both blocking, Social's card says Daily limit used up, blocked until end of day; 3 s the locked switch opens Unlock, \"Your 15 minutes are used up\", a 30-word text to type."
  }
 ]

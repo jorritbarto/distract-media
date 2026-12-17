@@ -9,7 +9,7 @@ Spec:
   "scenes": [                                  # 3-5 scenes, ~15-25 s total
     {"type": "hook", "vo": "...", "top": "Small line", "pop1": "Big line.", "pop2": "Punch.", "bg": "accent|night"},
     {"type": "brand", "vo": "Meet Distract! Screen Time and an app blocker, in one."},
-    {"type": "feature", "vo": "...", "title": "Short title.", "subtitle": "Accent line.", "screen": "5-unlock.png"},
+    {"type": "feature", "vo": "...", "title": "Short title.", "subtitle": "Accent line.", "screen": "3-unlock.png"},
     {"type": "clip", "vo": "...", "title": "Short title.", "subtitle": "Accent line.", "clip": "unlock_reason_sleep-light",
      "start": 1.0, "focus": 0.3, "extra": 1.0},   # real app recording in the phone; start = seconds into the clip,
                                                   # focus 0-1 = which part of the screen stays visible, extra = seconds added after the voice
