@@ -595,5 +595,27 @@
   ],
   "post_time": "2026-12-17T21:30:00+01:00",
   "note": "Buffer scheduled"
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "2026-12-17-supposed-to-be-studying",
+  "format": "silent-reason",
+  "beat": "08-boom-bap",
+  "hook": "2 pm. Supposed to be studying. I wanted TikTok.",
+  "clips": [
+   "unlock_reason_focus-dark"
+  ],
+  "hashtags": [
+   "#appblocker",
+   "#phonehabits",
+   "#stopscrolling",
+   "#focusapp"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram"
+  ],
+  "post_time": "2026-12-17T22:30:00+01:00",
+  "note": "Buffer shareNow, first silent test post (asked by Jorrit)"
  }
 ]
