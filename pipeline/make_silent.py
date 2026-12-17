@@ -1,5 +1,5 @@
 """Silent-format videos: no voice-over. Big text on a dark screen, a real app clip zoomed in close,
-typing sounds taken from what happens on screen, and a quiet lo-fi bed. 7-12 s, made to loop.
+typing sounds taken from what happens on screen, and one of Jorrit's three chosen beats (pipeline/beats.py). 7-12 s, made to loop.
 
 usage: python3 pipeline/make_silent.py spec.json
 Output: public/videos/<slug>.mp4 and a QC strip in $DM_OUT (default /tmp/dm_out).
@@ -13,6 +13,7 @@ Spec:
   "crop": [248, 1054],                  # top and bottom of the clip (in clip pixels, clip is 760 wide) to show
   "still": false,                       # true: hold the frame at "start" for end-start seconds (no motion)
   "typing": [300, 520],                 # optional: rows of the clip where typed text appears; clicks follow changes there
+  "beat": "08-boom-bap",                # optional: 01-late-night-lofi, 08-boom-bap or 09-bright-pop; left out = picked from the slug
   "voice": "assets/voice/hook-01.m4a",  # optional: a recorded spoken line, plays from 0 with the music lowered under it
   "texts": [                            # shown one at a time above the clip; first one starts at 0
     {"t": 0.0, "text": "1 am. I wanted Instagram.\nDistract made me type this first:"},
@@ -38,6 +39,9 @@ NIGHT, WHITE, ACC, MUTED = (24, 20, 18), (250, 246, 241), (240, 152, 120), (150,
 CLIP_W, BOX_X, BOX_W, BOX_TOP, BOX_MAXH = 760, 50, 980, 560, 1040
 TEXT_TOP, TEXT_BOTTOM = 170, 520
 RNG = np.random.default_rng(7)
+sys.path.insert(0, HERE)
+import beats  # noqa: E402
+CHOSEN_BEATS = ["01-late-night-lofi", "08-boom-bap", "09-bright-pop"]  # Jorrit's pick, 17 Dec 2026
 
 
 def run(cmd):
@@ -122,83 +126,6 @@ def click():
     return (tick * 0.55 + thock * 0.5) * RNG.uniform(0.7, 1.0)
 
 
-def lofi(dur, seed=0):
-    """Lo-fi beat at 84 bpm: electric-piano chords, bass, kick, rim, swung hats and a small bell melody.
-    The melody and chord order depend on `seed` (the slug), so videos don't all sound the same."""
-    rng = np.random.default_rng(seed)
-    n = int(dur * SR)
-    out = np.zeros(n + SR)
-    beat = 60 / 84
-    progs = [[[57, 60, 64, 67], [53, 57, 60, 64], [48, 55, 59, 64], [55, 59, 62, 65]],   # Am7 Fmaj7 Cmaj7 G6
-             [[50, 53, 57, 60], [55, 59, 62, 65], [48, 52, 55, 59], [57, 60, 64, 67]],   # Dm7 G6 Cmaj7 Am7
-             [[53, 57, 60, 64], [52, 55, 59, 62], [50, 53, 57, 60], [55, 59, 62, 65]]]   # Fmaj7 Em7 Dm7 G6
-    chords = progs[seed % len(progs)]
-    penta = [69, 72, 74, 76, 79, 81, 84]
-    motif = [int(rng.integers(0, len(penta))) if rng.random() < 0.62 else None for _ in range(8)]
-    if motif[0] is None:
-        motif[0] = 2
-
-    def put(x, t, g):
-        st = int(t * SR)
-        if st < n:
-            x = x[: len(out) - st]
-            out[st: st + len(x)] += x * g
-
-    def hz(m):
-        return 440 * 2 ** ((m - 69) / 12)
-
-    def ep(m, L):
-        t = np.arange(int(L * SR)) / SR
-        return (np.sin(2 * np.pi * hz(m) * t) + 0.3 * np.sin(4 * np.pi * hz(m) * t) * np.exp(-t * 3)) * np.exp(-t * 1.6) * (1 - np.exp(-t * 80))
-
-    def bell(m):
-        t = np.arange(int(0.9 * SR)) / SR
-        return (np.sin(2 * np.pi * hz(m) * t) + 0.4 * np.sin(2 * np.pi * hz(m) * 3.01 * t) * np.exp(-t * 9)) * np.exp(-t * 4.5)
-
-    def kick():
-        t = np.arange(int(0.28 * SR)) / SR
-        return np.sin(2 * np.pi * (46 + 70 * np.exp(-t * 28)) * t) * np.exp(-t * 13)
-
-    def rim():
-        t = np.arange(int(0.12 * SR)) / SR
-        return bp(rng.standard_normal(len(t)), 900, 3800) * np.exp(-t * 38)
-
-    def hat():
-        t = np.arange(int(0.05 * SR)) / SR
-        return bp(rng.standard_normal(len(t)), 6000, 11000) * np.exp(-t * 95)
-
-    bar = beat * 4
-    for b_i in range(int(dur / bar) + 1):
-        t0 = b_i * bar
-        ch = chords[b_i % 4]
-        for k, st in enumerate((0.0, 1.5 * beat, 2.5 * beat)):           # chord stabs, slightly strummed
-            for j, m in enumerate(ch):
-                put(ep(m, 1.4), t0 + st + j * 0.018, 0.085 if k == 0 else 0.055)
-        root = ch[0] - 24 if ch[0] - 24 >= 28 else ch[0] - 12
-        for st, L in ((0.0, 1.4), (1.5 * beat, 0.5), (2.5 * beat, 1.0)):   # bass
-            t = np.arange(int(L * SR)) / SR
-            put(np.sin(2 * np.pi * hz(root) * t) * np.exp(-t * 2.2) * (1 - np.exp(-t * 90)), t0 + st, 0.30)
-        for st in (0.0, 2.5 * beat):
-            put(kick(), t0 + st, 0.55)
-        for st in (beat, 3 * beat):
-            put(rim(), t0 + st, 0.30)
-        for e in range(8):                                               # swung eighth-note hats
-            put(hat(), t0 + e * beat / 2 + (0.07 * beat if e % 2 else 0), 0.10 if e % 2 else 0.06)
-        if b_i >= 1 or dur < 2 * bar:                                    # melody enters after the first bar
-            for e, idx in enumerate(motif):
-                if idx is not None:
-                    tm = t0 + e * beat / 2 + (0.07 * beat if e % 2 else 0)
-                    put(bell(penta[idx]), tm, 0.085)
-                    put(bell(penta[idx]), tm + 0.75 * beat, 0.03)       # echo
-    out = out[:n]
-    out = lp(out, 5200)
-    out += lp(rng.standard_normal(n), 3000) * 0.004
-    fade = int(0.35 * SR)
-    out[:fade] *= np.linspace(0.3, 1, fade)
-    out[-fade:] *= np.linspace(1, 0, fade)
-    return out / max(1e-9, np.abs(out).max()) * 0.8
-
-
 def main(spec_path):
     sp = json.load(open(spec_path))
     slug, speed = sp["slug"], float(sp.get("speed", 1.0))
@@ -227,7 +154,11 @@ def main(spec_path):
 
     # audio: clicks where the typed text changes + lo-fi bed
     import zlib
-    audio = lofi(dur, zlib.crc32(slug.encode())) * 0.42
+    seed = zlib.crc32(slug.encode())
+    beat = sp.get("beat") or CHOSEN_BEATS[seed % len(CHOSEN_BEATS)]
+    if beat not in beats.BEATS:
+        raise SystemExit(f"unknown beat {beat}; choose from {CHOSEN_BEATS}")
+    audio = beats.render(beat, dur, seed) * 0.42
     if sp.get("voice"):  # a recorded line (wav/m4a/mp3), starts at 0; the music ducks under it
         vp = sp["voice"] if os.path.isabs(sp["voice"]) else os.path.join(ROOT, sp["voice"])
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", vp, "-ac", "1", "-ar", str(SR), "-af",
@@ -283,7 +214,7 @@ def main(spec_path):
     os.replace(part, out)
     qc = OUT + slug + "_qc.jpg"
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-vf", f"fps=5/{dur:.3f},scale=270:-1,tile=5x1", "-frames:v", "1", qc])
-    report = {"slug": slug, "duration": round(dur, 2), "clicks": len(clicks), "video": out, "qc": qc}
+    report = {"slug": slug, "beat": beat, "duration": round(dur, 2), "clicks": len(clicks), "video": out, "qc": qc}
     json.dump(report, open(OUT + slug + "_report.json", "w"))
     print(json.dumps(report))
 

@@ -59,7 +59,7 @@ Mix: at least 1 clip scene per video (real footage looks more trustworthy than s
 
 ## Silent format (experiment since 18 Dec 2026): `pipeline/make_silent.py`
 No voice-over. Big text on a dark screen, one real clip zoomed in close, key clicks that follow the typing on
-screen, a quiet lo-fi bed. 6-13 s, made to loop. Usage and spec: see the top of `pipeline/make_silent.py`.
+screen, and a beat. 6-13 s, made to loop. Usage and spec: see the top of `pipeline/make_silent.py`.
 Why: the voiced videos read as ads (AI voice, same music, spoken call to action) and get swiped; this one should look native.
 
 Sub-formats (history.json "format" value):
@@ -72,6 +72,10 @@ Rules: dark clips only. Before writing the spec, extract one frame of the clip (
 `crop` (which rows to show) and `typing` (rows where the typed text appears). For the 4 Dec unlock clips: crop [248, 1054], typing [590, 710].
 Texts: first one at t 0, max 3 lines, written like a person, not an ad. No "Meet Distract", no spoken or written "download now".
 After rendering, look at the QC strip: text readable, the right part of the screen visible, nothing cut off.
+
+Music: Jorrit chose three beats on 17 Dec 2026 (01-late-night-lofi, 08-boom-bap, 09-bright-pop, in pipeline/beats.py). Set `beat` in the spec
+and rotate: not the beat of the previous silent entry in history.json (store the beat in the history entry). Match it to the mood:
+lo-fi for night and bed moments, boom-bap for work and study, bright-pop for light or funny ones.
 
 ## Experiment log: `state/experiments.md`
 One table, newest week on top: per format (voiced vs each silent sub-format) the number of posts, average views and average watch
