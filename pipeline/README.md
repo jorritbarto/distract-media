@@ -45,12 +45,12 @@ Mix: at least 1 clip scene per video (real footage looks more trustworthy than s
 - create_schedule_simple (~19 s): Schedules, + then New schedule: typing Social, Weekdays, the time wheels set to 21:00 and 07:00, apps chosen, Save; the new card appears.
 - create_schedule_per_day (~20 s): New schedule Work: end set to 18:00, Different times per day switched on, Friday's end turned to 17:00, apps chosen, Save.
 - pick_difficulty (~10 s): The Social editor: Unlock difficulty stepping through Easy, Medium, Hard and Custom, the hint line changing under it.
-- custom_reason (~22 s): The Focus editor on Custom: typing your own unlock reason word by word, the word counter filling up.
-- unlock_reason_sleep (~15 s): Social is blocking: the card opens Unlock, the reason about sleeping before midnight is typed, Continue, 15 minutes, Social is open with the countdown ring.
-- unlock_reason_focus (~14 s): Social is blocking: typing the thesis reason to unlock, Continue, 15 minutes, Social is open.
-- unlock_reason_break (~17 s): Social is blocking: typing the social media break promise to unlock, Continue, 15 minutes, Social is open.
-- unlock_give_up (~10 s): The unlock screen: the reason is typed halfway, a pause, then Cancel; Social stays blocked.
-- turn_off_schedule (~23 s): The Social switch asks for the reason: it is typed, Turn off, and Social moves to Off.
+- custom_reason (~13 s, dark 1.4): 0-2 s Focus card opens the editor, 2-4 s Unlock early, Custom; 5 s Your reason with the keyboard up; 5.5-10 s the reason typed letter by letter ("I blocked these apps because my mornings are for work"), the counter reaching 10 words; 10-13 s Save reason lit, the text held in full.
+- unlock_reason_sleep (~14.5 s, dark 1.4): 0-1 s Schedules at 09:41, Social blocking; 1.5 s the locked switch opens Unlock; 2.5-7.5 s "I blocked Instagram because I want to sleep before midnight" typed letter by letter; 7.5-10.5 s the full reason held, Continue lit; 11 s Open for how long?; 12.5 s 15m, Social is open with the 15:00 countdown to the end.
+- unlock_reason_focus (~15 s, dark 1.4): same as sleep with "I blocked TikTok because this time is for my thesis": typing 2.5-8 s, held to 11 s, then 15m and Social is open.
+- unlock_reason_break (~17 s, dark 1.4): same with "I am on a social media break this month and I want to keep my promise": typing 2.5-9.5 s, held to 13 s, then 15m and Social is open.
+- unlock_give_up (~8.5 s, dark 1.4): 0-1 s Schedules; 2 s Unlock opens; 2.5-5.5 s "I blocked Instagram because I want" typed letter by letter; 5.5-7 s a pause; 7.5 s Cancel, back on Schedules with Social still blocked.
+- turn_off_schedule (~20 s, dark 1.4): 0-2 s Schedules; 2 s long press on Social, the menu; 4 s Turn off opens Turn off Social; 6-11 s "I blocked TikTok because this time is for my thesis" typed letter by letter; 11-13 s held, Turn off; 14-20 s Social moves to Off, scrolled down to it.
 - block_now (~9 s): Schedules, + then Block now: Social for 1 hour, Start block; the Blocking now card with the time left appears on top.
 - schedules_overview (~11 s): The Schedules tab at night: a Block now session and Social and Work under Blocking now, Focus and Gaming under Scheduled, scrolled slowly down and up.
 - insights_day_week (~10 s): Insights on Day, then Week: the week's screen time against last week, the tiles, top apps, scrolled slowly.
@@ -69,7 +69,7 @@ Sub-formats (history.json "format" value):
 - silent-other: any other single idea in this style (one clip, one thought).
 
 Rules: dark clips only. Before writing the spec, extract one frame of the clip (ffmpeg -ss <t> -frames:v 1) and LOOK at it to choose
-`crop` (which rows to show) and `typing` (rows where the typed text appears). For the 4 Dec unlock clips: crop [248, 1054], typing [590, 710].
+`crop` (which rows to show) and `typing` (rows where the typed text appears). For the 1.4 unlock clips (17 Dec; unlock_reason_sleep/focus/break, unlock_give_up, turn_off_schedule): crop [258, 1060] (the Social header down to the Continue or Turn off button), typing [600, 705] (the field with the typed text). custom_reason (Your reason): crop [290, 960] (title down to Save reason), typing [560, 650].
 Texts: first one at t 0, max 3 lines, written like a person, not an ad. No "Meet Distract", no spoken or written "download now".
 After rendering, look at the QC strip: text readable, the right part of the screen visible, nothing cut off.
 

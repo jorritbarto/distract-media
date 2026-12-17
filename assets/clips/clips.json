@@ -66,8 +66,8 @@
   "clip": "custom_reason-dark",
   "flow": "custom_reason",
   "appearance": "dark",
-  "duration": 22.37,
-  "description": "The Focus editor on Custom: typing your own unlock reason word by word, the word counter filling up."
+  "duration": 12.83,
+  "description": "Focus's editor, Unlock early, Custom: your own reason typed letter by letter in Your reason, the word count reaching 10 and Save reason lighting up."
  },
  {
   "clip": "unlock_reason_sleep-light",
@@ -80,8 +80,8 @@
   "clip": "unlock_reason_sleep-dark",
   "flow": "unlock_reason_sleep",
   "appearance": "dark",
-  "duration": 15.27,
-  "description": "Social is blocking: the card opens Unlock, the reason about sleeping before midnight is typed, Continue, 15 minutes, Social is open with the countdown ring."
+  "duration": 14.5,
+  "description": "Social is blocking (09:41): the locked switch opens the unlock sheet, the reason about sleeping before midnight is typed letter by letter and stays in full on screen, Continue, 15m, Social is open with the countdown."
  },
  {
   "clip": "unlock_reason_focus-light",
@@ -94,8 +94,8 @@
   "clip": "unlock_reason_focus-dark",
   "flow": "unlock_reason_focus",
   "appearance": "dark",
-  "duration": 14.03,
-  "description": "Social is blocking: typing the thesis reason to unlock, Continue, 15 minutes, Social is open."
+  "duration": 14.93,
+  "description": "Social is blocking: the thesis reason typed letter by letter, held in full, Continue, 15m, Social is open."
  },
  {
   "clip": "unlock_reason_break-light",
@@ -108,8 +108,8 @@
   "clip": "unlock_reason_break-dark",
   "flow": "unlock_reason_break",
   "appearance": "dark",
-  "duration": 17.23,
-  "description": "Social is blocking: typing the social media break promise to unlock, Continue, 15 minutes, Social is open."
+  "duration": 16.77,
+  "description": "Social is blocking: the social media break promise typed letter by letter, held in full, Continue, 15m, Social is open."
  },
  {
   "clip": "unlock_give_up-light",
@@ -122,8 +122,8 @@
   "clip": "unlock_give_up-dark",
   "flow": "unlock_give_up",
   "appearance": "dark",
-  "duration": 10.23,
-  "description": "The unlock screen: the reason is typed halfway, a pause, then Cancel; Social stays blocked."
+  "duration": 8.47,
+  "description": "Unlocking Social: the reason typed halfway (I blocked Instagram because I want), a pause, Cancel; Social stays blocked."
  },
  {
   "clip": "turn_off_schedule-light",
@@ -136,8 +136,8 @@
   "clip": "turn_off_schedule-dark",
   "flow": "turn_off_schedule",
   "appearance": "dark",
-  "duration": 22.23,
-  "description": "The Social switch asks for the reason: it is typed, Turn off, and Social moves to Off."
+  "duration": 20.0,
+  "description": "Social's long-press menu, Turn off: the reason typed letter by letter, Turn off, Social moves to Off; scrolled down to it."
  },
  {
   "clip": "block_now-light",
