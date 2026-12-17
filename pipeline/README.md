@@ -71,6 +71,7 @@ Sub-formats (history.json "format" value):
 Rules: dark clips only. Before writing the spec, extract one frame of the clip (ffmpeg -ss <t> -frames:v 1) and LOOK at it to choose
 `crop` (which rows to show) and `typing` (rows where the typed text appears). For the 1.4 unlock clips (17 Dec; unlock_reason_sleep/focus/break, unlock_give_up, turn_off_schedule): crop [258, 1060] (the Social header down to the Continue or Turn off button), typing [600, 705] (the field with the typed text). custom_reason (Your reason): crop [290, 960] (title down to Save reason), typing [560, 650].
 Texts: first one at t 0, max 3 lines, written like a person, not an ad. No "Meet Distract", no spoken or written "download now".
+The text must match what the clip shows: in the 1.4 clips Social is "Blocked until 18:00" (a daytime block), so use work, study or afternoon moments for the hook. For a night hook ("1 am"), crop out the header with the time (start the crop at row 330), and only with the sleep reason.
 After rendering, look at the QC strip: text readable, the right part of the screen visible, nothing cut off.
 
 Music: Jorrit chose three beats on 17 Dec 2026 (01-late-night-lofi, 08-boom-bap, 09-bright-pop, in pipeline/beats.py). Set `beat` in the spec
