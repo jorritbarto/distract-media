@@ -56,3 +56,23 @@ Mix: at least 1 clip scene per video (real footage looks more trustworthy than s
 - insights_day_week (~10 s): Insights on Day, then Week: the week's screen time against last week, the tiles, top apps, scrolled slowly.
 - insights_group_compare (~14 s): Insights scoped to Social via the scope pill: this week against last week, pickups, Social's apps, then the Unlocks card.
 - privacy (~5 s): Onboarding's Private by design: no account, stays on your iPhone, no ads or tracking, private by Apple; Continue.
+
+## Silent format (experiment since 18 Dec 2026): `pipeline/make_silent.py`
+No voice-over. Big text on a dark screen, one real clip zoomed in close, key clicks that follow the typing on
+screen, a quiet lo-fi bed. 6-13 s, made to loop. Usage and spec: see the top of `pipeline/make_silent.py`.
+Why: the voiced videos read as ads (AI voice, same music, spoken call to action) and get swiped; this one should look native.
+
+Sub-formats (history.json "format" value):
+- silent-reason: "I had to type this first" - a typing clip (unlock_reason_sleep/focus/break, custom_reason, turn_off_schedule), ends on a question.
+- silent-give-up: the reason is typed halfway, then Cancel (unlock_give_up).
+- silent-number: one still screen with a number (insights), 2-3 short texts. Only numbers that are on the screen, or plain arithmetic on them (3h 44m a day = 56 days a year). Never present demo numbers as a user's result.
+- silent-other: any other single idea in this style (one clip, one thought).
+
+Rules: dark clips only. Before writing the spec, extract one frame of the clip (ffmpeg -ss <t> -frames:v 1) and LOOK at it to choose
+`crop` (which rows to show) and `typing` (rows where the typed text appears). For the 4 Dec unlock clips: crop [248, 1054], typing [590, 710].
+Texts: first one at t 0, max 3 lines, written like a person, not an ad. No "Meet Distract", no spoken or written "download now".
+After rendering, look at the QC strip: text readable, the right part of the screen visible, nothing cut off.
+
+## Experiment log: `state/experiments.md`
+One table, newest week on top: per format (voiced vs each silent sub-format) the number of posts, average views and average watch
+time per platform over the last 7 days, and one line "what to try next". The 21:30 run updates it.
