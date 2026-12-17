@@ -13,6 +13,7 @@ Spec:
   "crop": [248, 1054],                  # top and bottom of the clip (in clip pixels, clip is 760 wide) to show
   "still": false,                       # true: hold the frame at "start" for end-start seconds (no motion)
   "typing": [300, 520],                 # optional: rows of the clip where typed text appears; clicks follow changes there
+  "voice": "assets/voice/hook-01.m4a",  # optional: a recorded spoken line, plays from 0 with the music lowered under it
   "texts": [                            # shown one at a time above the clip; first one starts at 0
     {"t": 0.0, "text": "1 am. I wanted Instagram.\nDistract made me type this first:"},
     {"t": 7.5, "text": "Still worth it?"}
@@ -121,35 +122,81 @@ def click():
     return (tick * 0.55 + thock * 0.5) * RNG.uniform(0.7, 1.0)
 
 
-def lofi(dur):
-    """Quiet bed: soft electric-piano chords at 72 bpm, a muffled kick, a little vinyl noise."""
+def lofi(dur, seed=0):
+    """Lo-fi beat at 84 bpm: electric-piano chords, bass, kick, rim, swung hats and a small bell melody.
+    The melody and chord order depend on `seed` (the slug), so videos don't all sound the same."""
+    rng = np.random.default_rng(seed)
     n = int(dur * SR)
-    out = np.zeros(n)
-    beat = 60 / 72
-    chords = [[57, 60, 64, 67], [53, 57, 60, 64], [55, 59, 62, 65], [52, 55, 59, 62]]  # Am7 Fmaj7 G6 Em7
-    t_all = np.arange(n) / SR
-    for bar in range(int(dur / (beat * 4)) + 1):
-        notes, s = chords[bar % 4], int(bar * beat * 4 * SR)
-        for j, m in enumerate(notes):
-            L = int(beat * 4 * SR)
-            t = np.arange(L) / SR
-            f = 440 * 2 ** ((m - 69) / 12)
-            tone = (np.sin(2 * np.pi * f * t) + 0.25 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 0.9) * (1 - np.exp(-t * 60))
-            st = s + int(j * 0.035 * SR)
-            seg = tone[: max(0, n - st)]
-            out[st: st + len(seg)] += seg * 0.16
-        for k in (0, 2):
-            st = s + int(k * beat * SR)
-            t = np.arange(int(0.25 * SR)) / SR
-            kick = np.sin(2 * np.pi * (48 + 60 * np.exp(-t * 30)) * t) * np.exp(-t * 16)
-            seg = kick[: max(0, n - st)]
-            out[st: st + len(seg)] += seg * 0.32
-    out = lp(out, 1500) * (1 + 0.05 * np.sin(2 * np.pi * 0.6 * t_all))
-    out += lp(RNG.standard_normal(n), 3500) * 0.006
-    fade = int(0.4 * SR)
-    out[:fade] *= np.linspace(0, 1, fade)
+    out = np.zeros(n + SR)
+    beat = 60 / 84
+    progs = [[[57, 60, 64, 67], [53, 57, 60, 64], [48, 55, 59, 64], [55, 59, 62, 65]],   # Am7 Fmaj7 Cmaj7 G6
+             [[50, 53, 57, 60], [55, 59, 62, 65], [48, 52, 55, 59], [57, 60, 64, 67]],   # Dm7 G6 Cmaj7 Am7
+             [[53, 57, 60, 64], [52, 55, 59, 62], [50, 53, 57, 60], [55, 59, 62, 65]]]   # Fmaj7 Em7 Dm7 G6
+    chords = progs[seed % len(progs)]
+    penta = [69, 72, 74, 76, 79, 81, 84]
+    motif = [int(rng.integers(0, len(penta))) if rng.random() < 0.62 else None for _ in range(8)]
+    if motif[0] is None:
+        motif[0] = 2
+
+    def put(x, t, g):
+        st = int(t * SR)
+        if st < n:
+            x = x[: len(out) - st]
+            out[st: st + len(x)] += x * g
+
+    def hz(m):
+        return 440 * 2 ** ((m - 69) / 12)
+
+    def ep(m, L):
+        t = np.arange(int(L * SR)) / SR
+        return (np.sin(2 * np.pi * hz(m) * t) + 0.3 * np.sin(4 * np.pi * hz(m) * t) * np.exp(-t * 3)) * np.exp(-t * 1.6) * (1 - np.exp(-t * 80))
+
+    def bell(m):
+        t = np.arange(int(0.9 * SR)) / SR
+        return (np.sin(2 * np.pi * hz(m) * t) + 0.4 * np.sin(2 * np.pi * hz(m) * 3.01 * t) * np.exp(-t * 9)) * np.exp(-t * 4.5)
+
+    def kick():
+        t = np.arange(int(0.28 * SR)) / SR
+        return np.sin(2 * np.pi * (46 + 70 * np.exp(-t * 28)) * t) * np.exp(-t * 13)
+
+    def rim():
+        t = np.arange(int(0.12 * SR)) / SR
+        return bp(rng.standard_normal(len(t)), 900, 3800) * np.exp(-t * 38)
+
+    def hat():
+        t = np.arange(int(0.05 * SR)) / SR
+        return bp(rng.standard_normal(len(t)), 6000, 11000) * np.exp(-t * 95)
+
+    bar = beat * 4
+    for b_i in range(int(dur / bar) + 1):
+        t0 = b_i * bar
+        ch = chords[b_i % 4]
+        for k, st in enumerate((0.0, 1.5 * beat, 2.5 * beat)):           # chord stabs, slightly strummed
+            for j, m in enumerate(ch):
+                put(ep(m, 1.4), t0 + st + j * 0.018, 0.085 if k == 0 else 0.055)
+        root = ch[0] - 24 if ch[0] - 24 >= 28 else ch[0] - 12
+        for st, L in ((0.0, 1.4), (1.5 * beat, 0.5), (2.5 * beat, 1.0)):   # bass
+            t = np.arange(int(L * SR)) / SR
+            put(np.sin(2 * np.pi * hz(root) * t) * np.exp(-t * 2.2) * (1 - np.exp(-t * 90)), t0 + st, 0.30)
+        for st in (0.0, 2.5 * beat):
+            put(kick(), t0 + st, 0.55)
+        for st in (beat, 3 * beat):
+            put(rim(), t0 + st, 0.30)
+        for e in range(8):                                               # swung eighth-note hats
+            put(hat(), t0 + e * beat / 2 + (0.07 * beat if e % 2 else 0), 0.10 if e % 2 else 0.06)
+        if b_i >= 1 or dur < 2 * bar:                                    # melody enters after the first bar
+            for e, idx in enumerate(motif):
+                if idx is not None:
+                    tm = t0 + e * beat / 2 + (0.07 * beat if e % 2 else 0)
+                    put(bell(penta[idx]), tm, 0.085)
+                    put(bell(penta[idx]), tm + 0.75 * beat, 0.03)       # echo
+    out = out[:n]
+    out = lp(out, 5200)
+    out += lp(rng.standard_normal(n), 3000) * 0.004
+    fade = int(0.35 * SR)
+    out[:fade] *= np.linspace(0.3, 1, fade)
     out[-fade:] *= np.linspace(1, 0, fade)
-    return out
+    return out / max(1e-9, np.abs(out).max()) * 0.8
 
 
 def main(spec_path):
@@ -179,7 +226,20 @@ def main(spec_path):
     mask_png(tmp + "mask.png", BOX_W, bh)
 
     # audio: clicks where the typed text changes + lo-fi bed
-    audio = lofi(dur) * 0.55
+    import zlib
+    audio = lofi(dur, zlib.crc32(slug.encode())) * 0.42
+    if sp.get("voice"):  # a recorded line (wav/m4a/mp3), starts at 0; the music ducks under it
+        vp = sp["voice"] if os.path.isabs(sp["voice"]) else os.path.join(ROOT, sp["voice"])
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", vp, "-ac", "1", "-ar", str(SR), "-af",
+             "highpass=f=80,loudnorm=I=-16:TP=-2", tmp + "voice.wav"])
+        v, _ = sf.read(tmp + "voice.wav")
+        v = v[: len(audio)]
+        env = np.ones(len(audio))
+        env[: len(v)] = 0.35
+        r = int(0.4 * SR)
+        env[len(v): len(v) + r] = np.linspace(0.35, 1, r)[: max(0, len(audio) - len(v))]
+        audio = audio * env
+        audio[: len(v)] += v * 0.9
     clicks = []
     if sp.get("typing"):
         clicks = [t / speed for t in typing_times(clip, start, end, sp["typing"])]
