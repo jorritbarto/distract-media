@@ -91,20 +91,26 @@ def mask_png(path, w, h, r=44):
 
 
 def typing_times(clip, start, end, rows):
-    """Seconds (clip time) where the typed text changes: one click per change."""
+    """Seconds (clip time) where new typed characters appear: one click per step of new text.
+    Counts the bright (text) pixels in the typing rows; a click only when the count rises above everything seen in the
+    last 1.5 s, so a blinking cursor, the placeholder and screen changes stay silent."""
     y0, y1 = rows
-    w, h = 190, max(8, (y1 - y0) // 4)
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", str(start), "-t", str(end - start), "-i", clip, "-vf",
-                          f"crop={CLIP_W}:{y1 - y0}:0:{y0},scale={w}:{h},format=gray", "-r", str(FPS), "-f", "rawvideo", "-"],
+                          f"crop={CLIP_W}:{y1 - y0}:0:{y0},format=rgb24", "-r", str(FPS), "-f", "rawvideo", "-"],
                          capture_output=True, check=True).stdout
-    fr = np.frombuffer(raw, np.uint8).reshape(-1, h, w).astype(np.int16)
-    d = np.abs(np.diff(fr, axis=0)).mean(axis=(1, 2))
-    times, last = [], -1.0
-    for i, v in enumerate(d):
-        t = (i + 1) / FPS
-        if 0.02 < v < 6.0 and t - last >= 0.07:  # small change = a character; big change = a screen transition
-            times.append(t)
-            last = t
+    fr = np.frombuffer(raw, np.uint8).reshape(-1, y1 - y0, CLIP_W, 3)
+    cnt = (fr.min(axis=3) > 150).sum(axis=(1, 2)).astype(int)  # white text only: the coral cursor and border don't count
+    times, win0 = [], 0
+    for i in range(1, len(cnt)):
+        d = cnt[i] - cnt[i - 1]
+        if abs(d) > 500:            # screen change or the text box growing a line: start measuring again
+            win0 = i
+            continue
+        recent = cnt[max(win0, i - 45): i]
+        if len(recent) >= 3 and cnt[i] > recent.max() + 12:
+            if not times or i / FPS - times[-1] >= 0.08:
+                keys = int(min(4, max(1, round((cnt[i] - recent.max()) / 70))))  # several letters appeared at once: a short run of keys
+                times += [i / FPS + k * 0.065 for k in range(keys)]
     return times
 
 
