@@ -80,6 +80,8 @@ Music: Jorrit chose three beats on 17 Dec 2026 (01-late-night-lofi, 08-boom-bap,
 and rotate: not the beat of the previous silent entry in history.json (store the beat in the history entry). Match it to the mood:
 lo-fi for night and bed moments, boom-bap for work and study, bright-pop for light or funny ones.
 
+**Safe zone (17 Dec 2026).** TikTok crops about 90 px off each side on tall phones and covers the top (search bar), the right edge (like and comment buttons) and the bottom (caption). make_silent.py keeps text, clip and brand line inside x 120..900, y 260..1570; do not widen these. With the clip 780 px wide, the crop can be at most 838 rows tall (e.g. [258, 1060] fits).
+
 ## Experiment log: `state/experiments.md`
 One table, newest week on top: per format (voiced vs each silent sub-format) the number of posts, average views and average watch
 time per platform over the last 7 days, and one line "what to try next". The 21:30 run updates it.

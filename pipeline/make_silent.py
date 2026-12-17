@@ -36,8 +36,12 @@ FONT_X = os.path.join(ROOT, "assets", "fonts", "InterDisplay-ExtraBold.otf")
 FONT_S = os.path.join(ROOT, "assets", "fonts", "InterDisplay-SemiBold.otf")
 W, H, FPS, SR = 1080, 1920, 30, 44100
 NIGHT, WHITE, ACC, MUTED = (24, 20, 18), (250, 246, 241), (240, 152, 120), (150, 138, 130)
-CLIP_W, BOX_X, BOX_W, BOX_TOP, BOX_MAXH = 760, 50, 980, 560, 1040
-TEXT_TOP, TEXT_BOTTOM = 170, 520
+# Safe zone (Jorrit, 17 Dec 2026): TikTok crops about 90 px off each side on tall phones, puts its
+# search bar over the top ~240 px, the like/comment buttons over x > ~870 and the caption below y ~1600.
+# Everything stays inside x 120..900, y 260..1570.
+CLIP_W, BOX_X, BOX_W, BOX_TOP, BOX_MAXH = 760, 120, 780, 590, 860
+TEXT_TOP, TEXT_BOTTOM, TEXT_MAXW = 260, 560, 760
+CX = BOX_X + BOX_W / 2
 RNG = np.random.default_rng(7)
 sys.path.insert(0, HERE)
 import beats  # noqa: E402
@@ -52,9 +56,9 @@ def text_png(text, path):
     lines = text.split("\n")
     if len(lines) > 3:
         raise SystemExit(f"TEXT TOO LONG (max 3 lines): {text!r}")
-    for size in range(84, 50, -2):
+    for size in range(72, 44, -2):
         f = ImageFont.truetype(FONT_X, size)
-        if all(f.getlength(l) <= W - 120 for l in lines) and len(lines) * size * 1.16 <= TEXT_BOTTOM - TEXT_TOP:
+        if all(f.getlength(l) <= TEXT_MAXW for l in lines) and len(lines) * size * 1.16 <= TEXT_BOTTOM - TEXT_TOP:
             break
     else:
         raise SystemExit(f"TEXT TOO LONG: {text!r} (shorten a line)")
@@ -64,7 +68,7 @@ def text_png(text, path):
     y = TEXT_BOTTOM - 20 - lh * len(lines)
     for i, l in enumerate(lines):
         color = ACC if (i == len(lines) - 1 and len(lines) > 1) else WHITE
-        d.text(((W - f.getlength(l)) / 2, y), l, font=f, fill=color + (255,))
+        d.text((CX - f.getlength(l) / 2, y), l, font=f, fill=color + (255,))
         y += lh
     im.save(path)
 
@@ -78,7 +82,7 @@ def brand_png(path, y):
     f = ImageFont.truetype(FONT_S, 38)
     label = "Distract · free on the App Store"
     tw = f.getlength(label)
-    x = (W - (64 + 18 + tw)) / 2
+    x = CX - (64 + 18 + tw) / 2
     im.paste(icon, (int(x), y), mask)
     d.text((x + 82, y + 9), label, font=f, fill=MUTED + (255,))
     im.save(path)
@@ -155,7 +159,7 @@ def main(spec_path):
         raise SystemExit("the first text must start at t 0 (no empty opening)")
     for i, tx in enumerate(texts):
         text_png(tx["text"], f"{tmp}t{i}.png")
-    brand_png(tmp + "brand.png", BOX_TOP + bh + 44)
+    brand_png(tmp + "brand.png", BOX_TOP + bh + 36)
     mask_png(tmp + "mask.png", BOX_W, bh)
 
     # audio: clicks where the typed text changes + lo-fi bed
