@@ -684,5 +684,27 @@
   ],
   "post_time": "2026-12-18T21:30:00+01:00",
   "note": "Buffer scheduled"
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "2026-12-19-thesis-turn-off",
+  "format": "silent-other",
+  "beat": "01-late-night-lofi",
+  "hook": "Thesis due Friday. I tried to switch off my TikTok block.",
+  "clips": [
+   "turn_off_schedule-dark"
+  ],
+  "hashtags": [
+   "#appblocker",
+   "#focusapp",
+   "#screentime",
+   "#productivityapp"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram"
+  ],
+  "post_time": "2026-12-19T08:30:00+01:00",
+  "note": "Buffer scheduled"
  }
 ]
