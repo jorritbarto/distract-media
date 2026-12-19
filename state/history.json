@@ -728,5 +728,29 @@
   ],
   "post_time": "2026-12-19T18:30:00+01:00",
   "note": "Buffer scheduled"
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "2026-12-19-pov-book-still-closed",
+  "format": "pov",
+  "hook": "POV: you said you'd read tonight. One quick scroll. Book still closed.",
+  "clips": [
+   "create_schedule-dark",
+   "limit_reached-dark"
+  ],
+  "hashtags": [
+   "#appblocker",
+   "#screentime",
+   "#stopscrolling",
+   "#phonehabits",
+   "#digitalminimalism"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "post_time": "2026-12-19T21:30:00+01:00",
+  "note": "Buffer scheduled"
  }
 ]
