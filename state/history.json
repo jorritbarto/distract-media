@@ -774,5 +774,27 @@
   ],
   "post_time": "2026-12-20T08:30:00+01:00",
   "note": "Buffer scheduled"
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "2026-12-20-gone-by-lunch",
+  "format": "silent-other",
+  "beat": "09-bright-pop",
+  "hook": "6 pm. My 15 minutes of TikTok were gone before lunch. I opened it anyway.",
+  "clips": [
+   "limit_reached-dark"
+  ],
+  "hashtags": [
+   "#screentime",
+   "#appblocker",
+   "#phoneaddiction",
+   "#iphoneapps"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram"
+  ],
+  "post_time": "2026-12-20T18:30:00+01:00",
+  "note": "Buffer scheduled"
  }
 ]
