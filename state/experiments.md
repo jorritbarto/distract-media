@@ -3,6 +3,24 @@
 Started 17/18 Dec 2026. Since 17 Dec (Jorrit): the 08:30 and 18:30 videos use the silent format; the 21:30 video stays voiced.
 Question: does the silent format hold viewers longer and get more views than the voiced one?
 
+## Week up to 20 Dec 2026 (posts sent 14 to 20 Dec, Buffer metrics as of 20 Dec ~02:00 to 05:00)
+
+Today's two silent posts (20 Dec 08:30 silent-give-up, 18:30 silent-other) had no metrics yet; they are counted as posts but not in the averages.
+The 19 Dec evening posts (18:30 silent-reason, 21:30 voiced pov) were measured only 5 to 8 hours after posting, so their numbers will still grow.
+YouTube gives no watch time through Buffer. The 19 Dec 21:30 video has no sent YouTube post in Buffer.
+
+| Format | Posts (TikTok / IG / YT) | Avg views TikTok | Avg watch TikTok | Avg views IG | Avg watch IG | Avg views YT |
+|---|---|---|---|---|---|---|
+| voiced (all voiced formats) | 12 / 12 / 5 | 100.4 | 2.5 s | 31.8 | 2.8 s | 88.4 |
+| silent-reason | 3 / 3 / 0 | 150.3 | 2.2 s | 34.7 | 3.3 s | - |
+| silent-give-up | 2 / 2 / 0 | 201 (1 measured) | 2.3 s | 43 (1 measured) | 3.3 s | - |
+| silent-number | 0 | - | - | - | - | - |
+| silent-other | 2 / 2 / 0 | 211 (1 measured) | 3.0 s | 140 (1 measured) | 4.4 s | - |
+
+Notes: same window only (17 to 19 Dec, 5 voiced vs 5 silent): TikTok voiced 142 views / 2.75 s, silent 173 views / 2.41 s; Instagram voiced 23 views / 2.5 s, silent 57 views / 3.5 s. So silent wins clearly on Instagram (more views and about 1 s longer watch), is roughly level on TikTok views, and voiced story hooks still hold slightly longer on TikTok ("eyes burning" 3.43 s, "burnt dinner" 3.22 s). Best single post of the week: silent-other "thesis turn-off" (turn_off_schedule clip, trying to switch off your own block): TikTok 211 / 3.0 s, Instagram 140 / 4.4 s, the best Instagram result so far.
+
+What to try next: put one silent video in the 21:30 slot (needs Jorrit's OK, the run prompt keeps 21:30 voiced) to compare in the same slot, and do more "trying to cheat your own block" moments (turn_off_schedule, limit_reached) in the silent slots.
+
 ## Week up to 19 Dec 2026 (posts sent 13 to 19 Dec, Buffer metrics as of 19 Dec ~03:00)
 
 Today's two silent posts (19 Dec 08:30 silent-other, 18:30 silent-reason) had no metrics yet and are not counted.
