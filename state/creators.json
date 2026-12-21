@@ -387,5 +387,22 @@
   "found": "2026-12-14",
   "status": "draft ready",
   "note": "slightly above 100k; relevant video 58 days old (newest upload 2026-12-06 is a Christmas video); YouTube page could not be fetched, so video content verified only by title; also has 'How To Slow Life Down' (2026-08-02)"
+ },
+ {
+  "name": "FRANKII (Frankii Shirey)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@frankiishirey",
+  "channel_id": "unverified",
+  "handle": "@frankiishirey",
+  "subscribers": "83.8k (sponsorradar, updated 2026-07-24)",
+  "recent_video": {
+   "title": "How To Replace Doomscrolling With REAL LIFE ☆📱🌈🪴Let's Create A Dopamine Menu (& *ACTUALLY* Use It)",
+   "url": "https://www.youtube.com/watch?v=CWpbiNTM__c",
+   "published": "2026-07-19"
+  },
+  "contact_route": "email in About (business inquiries, via sponsorradar copy of channel bio)",
+  "found": "2026-12-21",
+  "status": "draft ready",
+  "note": "video ~155 days old (sponsorradar data stops at 2026-07-24, newer uploads unknown); YouTube could not be fetched this run (rate limit/bot check), so video content verified only by title; channel is mainly art/creative vlogs with a doomscrolling/dopamine angle; first name 'Frankii' taken from channel name"
  }
 ]
