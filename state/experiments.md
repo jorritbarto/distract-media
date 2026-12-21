@@ -3,6 +3,29 @@
 Started 17/18 Dec 2026. Since 17 Dec (Jorrit): the 08:30 and 18:30 videos use the silent format; the 21:30 video stays voiced.
 Question: does the silent format hold viewers longer and get more views than the voiced one?
 
+## Week up to 21 Dec 2026 (posts sent 15 to 21 Dec, Buffer metrics as of 21 Dec ~01:00 to 08:30)
+
+Today's three silent posts (21 Dec 08:30 silent-number C, 13:30 silent-other E, 18:30 silent-reason A) had no metrics yet: counted as posts, not in the averages (number of measured posts in brackets).
+Clip types before 21 Dec were not recorded; they are inferred from the main (payoff) clip of each video. No type D video in this window (tonight's 21:30 is the first).
+YouTube gives no watch time through Buffer. The 19 Dec 21:30 video still has no sent YouTube post.
+
+| Format / clip type | Posts (TikTok / IG / YT) | Avg views TikTok | Avg watch TikTok | Avg views IG | Avg watch IG | Avg views YT |
+|---|---|---|---|---|---|---|
+| voiced (all voiced formats) | 11 / 11 / 4 | 103.5 (11) | 2.45 s | 25.5 (11) | 2.64 s | 80.5 |
+| silent-reason | 4 / 4 / 0 | 150.3 (3) | 2.25 s | 36.7 (3) | 3.39 s | - |
+| silent-give-up | 2 / 2 / 0 | 227.0 (2) | 2.45 s | 55.0 (2) | 2.99 s | - |
+| silent-number | 1 / 1 / 0 | - (0) | - | - (0) | - | - |
+| silent-other | 3 / 3 / 0 | 137.5 (2) | 2.55 s | 76.0 (2) | 3.13 s | - |
+| A unlock / typing | 11 / 11 / 3 | 107.0 (10) | 2.41 s | 28.4 (10) | 2.93 s | 78.7 |
+| B cheating your own block | 8 / 8 / 1 | 156.1 (8) | 2.45 s | 46.1 (8) | 2.77 s | 86.0 |
+| C insights | 1 / 1 / 0 | - (0) | - | - (0) | - | - |
+| D schedules | 0 | - | - | - | - | - |
+| E block now | 1 / 1 / 0 | - (0) | - | - (0) | - | - |
+
+Notes: silent still beats voiced on Instagram (every silent sub-format 37-76 views vs 25.5 voiced, and longer watch). On TikTok silent-give-up leads (227 views, the 20 Dec "alarm at seven" got 253), while watch time is flat across everything (2.2-2.6 s). Type B clearly beats type A on views on both platforms (TikTok 156 vs 107, IG 46 vs 28), so the variety rule's lean to B is backed by the data. The two most recent voiced 21:30 posts (19 and 20 Dec) were weak on every platform (TikTok 56-72, IG 4-19, YT 38).
+
+What to try next: tonight's first type D (evening work block, voiced) gives the first schedules data point; tomorrow, read the C and E numbers from today and keep B in at least one slot a day.
+
 ## Week up to 20 Dec 2026 (posts sent 14 to 20 Dec, Buffer metrics as of 20 Dec ~02:00 to 05:00)
 
 Today's two silent posts (20 Dec 08:30 silent-give-up, 18:30 silent-other) had no metrics yet; they are counted as posts but not in the averages.

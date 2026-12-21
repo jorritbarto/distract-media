@@ -890,5 +890,32 @@
     ],
     "post_time": "2026-12-21T18:30:00+01:00",
     "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "2026-12-21-work-mail-on-the-couch",
+    "format": "evening-work-block",
+    "clip_type": "D",
+    "hook": "Monday, 9 PM. On the couch. Answering work mail. Again.",
+    "clips": [
+      "schedules_overview-dark"
+    ],
+    "screens": [
+      "4-hardblock-dark.png"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#productivityapp",
+      "#digitalwellbeing",
+      "#iphoneapps",
+      "#screentime"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-21T21:30:00+01:00",
+    "note": "Buffer scheduled"
   }
 ]
