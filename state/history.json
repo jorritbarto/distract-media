@@ -1,824 +1,847 @@
 [
- {
-  "date": "2026-11-23",
-  "slug": "promo-v2",
-  "format": "night-hook",
-  "hook": "23:47. You were going to sleep an hour ago.",
-  "hashtags": [
-   "#doomscrolling",
-   "#screentime",
-   "#appblocker",
-   "#phonebeforebed"
-  ],
-  "platforms": [
-   "tiktok"
-  ],
-  "note": "posted by Jorrit, 0 views first 24h"
- },
- {
-  "date": "2026-12-01",
-  "slug": "promo-v5-techpop",
-  "format": "feature-demo",
-  "hook": "Meet Distract!",
-  "hashtags": [],
-  "platforms": [
-   "tiktok"
-  ],
-  "note": "posted twice by Jorrit without description"
- },
- {
-  "date": "2026-12-02",
-  "slug": "2026-12-02-ignore-limit",
-  "format": "screen-time-vs-distract",
-  "hook": "Screen Time limit reached. Ignore limit. Again.",
-  "hashtags": [
-   "#screentime",
-   "#appblocker",
-   "#doomscrolling",
-   "#phonehabits"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "note": "Buffer drafts created 2 Dec"
- },
- {
-  "date": "2026-12-03",
-  "slug": "2026-12-03-question-pickups",
-  "format": "question",
-  "hook": "How many times did you open Instagram today? Be honest. More than 20?",
-  "hashtags": [
-   "#phoneaddiction",
-   "#screentime",
-   "#iphoneapps",
-   "#stopscrolling"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "note": "made in chat on request, Buffer drafts"
- },
- {
-  "date": "2026-12-03",
-  "slug": "2026-12-03-one-am",
-  "format": "night-hook",
-  "hook": "1:00 AM. Just one more reel. Again.",
-  "hashtags": [
-   "#nightroutine",
-   "#doomscrolling",
-   "#appblocker",
-   "#focusapp"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "note": "made in chat on request, Buffer drafts"
- },
- {
-  "date": "2026-12-03",
-  "slug": "2026-12-03-pov-check-the-time",
-  "format": "pov",
-  "hook": "POV: you unlocked your phone to check the time. Twenty reels later. Still no idea.",
-  "hashtags": [
-   "#screentime",
-   "#appblocker",
-   "#phonehabits",
-   "#digitalminimalism",
-   "#iphoneapps"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "note": "Buffer drafts (daily run), due 21:30"
- },
- {
-  "date": "2026-12-04",
-  "slug": "2026-12-05-evening-work-block",
-  "format": "evening-work-block",
-  "hook": "8 PM. You open Teams on autopilot. App blocked. Evening saved.",
-  "clips": [
-   "create_schedule_per_day-light",
-   "schedules_overview-light"
-  ],
-  "hashtags": [
-   "#productivityapp",
-   "#appblocker",
-   "#worklifebalance",
-   "#iphoneapps"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "note": "made in chat, Buffer drafts for 5 Dec 17:30"
- },
- {
-  "date": "2026-12-04",
-  "slug": "2026-12-06-instagram-during-work",
-  "format": "work-hours-group",
-  "hook": "Instagram during work. Again? Not without a reason.",
-  "clips": [
-   "custom_reason-dark",
-   "unlock_give_up-dark"
-  ],
-  "hashtags": [
-   "#focusapp",
-   "#screentime",
-   "#stopscrolling",
-   "#digitalwellbeing"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "note": "made in chat, Buffer drafts for 6 Dec 17:30"
- },
- {
-  "date": "2026-12-04",
-  "slug": "2026-12-07-screen-time-going-down",
-  "format": "question",
-  "hook": "Is your screen time actually going down? Or does it just feel like it?",
-  "clips": [
-   "insights_group_compare-light",
-   "block_now-light"
-  ],
-  "hashtags": [
-   "#screentime",
-   "#phonehabits",
-   "#digitalminimalism",
-   "#iphoneapps"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "note": "made in chat, Buffer drafts for 7 Dec 17:30"
- },
- {
-  "date": "2026-12-04",
-  "slug": "2026-12-04-break-promise",
-  "format": "your-own-reason",
-  "hook": "You promised yourself a break from social media. Ten minutes later... Back on it.",
-  "clips": [
-   "unlock_reason_break-dark",
-   "turn_off_schedule-dark"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#doomscrolling",
-   "#phoneaddiction",
-   "#digitalwellbeing",
-   "#iphoneapps"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "note": "Buffer drafts (daily run), due 4 Dec 21:30"
- },
- {
-  "date": "2026-12-05",
-  "slug": "2026-12-05-pov-goodnight",
-  "format": "pov",
-  "hook": "POV: you said goodnight to your phone. Then picked it up again. \"One second.\"",
-  "clips": [
-   "schedules_overview-dark",
-   "unlock_reason_sleep-dark"
-  ],
-  "hashtags": [
-   "#nightroutine",
-   "#doomscrolling",
-   "#appblocker",
-   "#screentime",
-   "#phonehabits"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "note": "Buffer drafts (daily run), due 5 Dec 21:30"
- },
- {
-  "date": "2026-12-06",
-  "slug": "2026-12-06-alarm-in-five-hours",
-  "format": "night-hook",
-  "hook": "2:14 AM. Alarm in five hours. Still scrolling. Sound familiar?",
-  "clips": [
-   "create_schedule_simple-dark",
-   "unlock_give_up-dark"
-  ],
-  "hashtags": [
-   "#nightroutine",
-   "#stopscrolling",
-   "#appblocker",
-   "#phonehabits",
-   "#iphoneapps"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "note": "Buffer drafts (daily run), due 6 Dec 21:30"
- },
- {
-  "date": "2026-12-07",
-  "slug": "2026-12-07-type-your-reason",
-  "format": "your-own-reason",
-  "hook": "11:58 PM. You open Instagram without thinking. Blocked. Type your reason.",
-  "clips": [
-   "custom_reason-dark",
-   "pick_difficulty-dark"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#screentime",
-   "#nightroutine",
-   "#digitalminimalism",
-   "#focusapp"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "note": "Buffer drafts (daily run), due 7 Dec 21:30"
- },
- {
-  "date": "2026-12-08",
-  "slug": "2026-12-08-pov-in-bed-early",
-  "format": "pov",
-  "hook": "POV: you're in bed early for once. Just five minutes... It's 1 AM.",
-  "clips": [
-   "block_now-dark",
-   "turn_off_schedule-dark"
-  ],
-  "hashtags": [
-   "#stopscrolling",
-   "#screentime",
-   "#appblocker",
-   "#digitalwellbeing",
-   "#iphoneapps"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "note": "Buffer drafts (daily run), due 8 Dec 21:30"
- },
- {
-  "date": "2026-12-09",
-  "slug": "2026-12-09-stop-at-midnight",
-  "format": "night-hook",
-  "hook": "12:52 AM. You said you'd stop at midnight. Still scrolling. Lights off. Thumb on.",
-  "clips": [
-   "schedules_overview-dark",
-   "unlock_reason_sleep-dark"
-  ],
-  "hashtags": [
-   "#doomscrolling",
-   "#nightroutine",
-   "#appblocker",
-   "#screentime",
-   "#phonehabits"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "note": "Buffer drafts (daily run), due 9 Dec 21:30"
- },
- {
-  "date": "2026-12-10",
-  "slug": "2026-12-10-thumb-before-you-decide",
-  "format": "your-own-reason",
-  "hook": "Your thumb opens Instagram before you even decide to. Blocked. Now say why.",
-  "clips": [
-   "unlock_give_up-dark",
-   "create_schedule_per_day-dark"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#stopscrolling",
-   "#phoneaddiction",
-   "#iphoneapps",
-   "#productivityapp"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "note": "Buffer drafts (daily run), due 10 Dec 21:30"
- },
- {
-  "date": "2026-12-11",
-  "slug": "2026-12-11-pov-brushing-teeth",
-  "format": "pov",
-  "hook": "POV: you check Instagram while brushing your teeth. 20 minutes later... Still brushing.",
-  "clips": [
-   "create_schedule_simple-dark",
-   "unlock_reason_break-dark"
-  ],
-  "hashtags": [
-   "#nightroutine",
-   "#appblocker",
-   "#phonehabits",
-   "#digitalminimalism",
-   "#screentime"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "note": "Buffer drafts (daily run), due 11 Dec 21:30"
- },
- {
-  "date": "2026-12-12",
-  "slug": "2026-12-12-switch-off-bedtime-block",
-  "format": "night-hook",
-  "hook": "11:40 PM. You're about to switch off your own bedtime block. Just tonight. Again.",
-  "clips": [
-   "turn_off_schedule-dark",
-   "insights_group_compare-dark"
-  ],
-  "hashtags": [
-   "#nightroutine",
-   "#appblocker",
-   "#stopscrolling",
-   "#digitalwellbeing",
-   "#iphoneapps"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "note": "Buffer drafts (daily run), due 12 Dec 21:30"
- },
- {
-  "date": "2026-12-13",
-  "slug": "2026-12-13-forgot-why",
-  "format": "your-own-reason",
-  "hook": "You blocked TikTok for a reason. 10 minutes later... You forgot why.",
-  "clips": [
-   "custom_reason-dark",
-   "unlock_reason_focus-dark"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#screentime",
-   "#focusapp",
-   "#productivityapp",
-   "#doomscrolling"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "note": "Buffer drafts (daily run), due 13 Dec 21:30"
- },
- {
-  "date": "2026-12-14",
-  "slug": "2026-12-14-pov-phone-face-down",
-  "format": "pov",
-  "hook": "POV: you put your phone face down to focus. 30 seconds later... Back in your hand.",
-  "clips": [
-   "block_now-dark",
-   "unlock_give_up-dark",
-   "insights_day_week-dark"
-  ],
-  "hashtags": [
-   "#focusapp",
-   "#stopscrolling",
-   "#phonehabits",
-   "#appblocker",
-   "#iphoneapps"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "note": "Buffer drafts (daily run), due 14 Dec 21:30"
- },
- {
-  "date": "2026-12-15",
-  "slug": "2026-12-15-missed-the-movie",
-  "format": "night-hook",
-  "hook": "You just missed half the movie. On your phone. Again.",
-  "clips": [
-   "create_schedule_simple-dark",
-   "pick_difficulty-dark"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#screentime",
-   "#phonehabits",
-   "#digitalwellbeing"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "post_time": "2026-12-15T18:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-15",
-  "slug": "2026-12-15-why-did-you-open-this",
-  "format": "your-own-reason",
-  "hook": "Why did you open this app just now? No idea? Exactly.",
-  "clips": [
-   "unlock_reason_sleep-dark",
-   "turn_off_schedule-dark"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#doomscrolling",
-   "#phonehabits",
-   "#digitalminimalism"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "post_time": "2026-12-15T21:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-16",
-  "slug": "2026-12-16-pov-alarm-goes-off",
-  "format": "pov",
-  "hook": "POV: your alarm goes off. Instagram first. Twenty minutes later... Still in bed.",
-  "clips": [
-   "schedules_overview-light",
-   "unlock_reason_break-light"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#screentime",
-   "#stopscrolling",
-   "#digitalwellbeing"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "post_time": "2026-12-16T08:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-16",
-  "slug": "2026-12-16-ignore-limit-deal-off",
-  "format": "screen-time-vs-distract",
-  "hook": "30 minutes of Instagram. That was the deal. One tap later... Deal's off.",
-  "clips": [
-   "custom_reason-dark",
-   "unlock_give_up-dark"
-  ],
-  "hashtags": [
-   "#screentime",
-   "#doomscrolling",
-   "#focusapp",
-   "#iphoneapps"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "post_time": "2026-12-16T18:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-16",
-  "slug": "2026-12-16-phone-on-your-face",
-  "format": "night-hook",
-  "hook": "You just dropped your phone on your face. Picked it up. Kept scrolling.",
-  "clips": [
-   "block_now-dark",
-   "pick_difficulty-dark"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#nightroutine",
-   "#doomscrolling",
-   "#iphoneapps"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "post_time": "2026-12-16T21:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-17",
-  "slug": "2026-12-17-reply-to-one-message",
-  "format": "your-own-reason",
-  "hook": "You picked up your phone to reply to one message. Did you reply? Of course not.",
-  "clips": [
-   "unlock_reason_focus-light",
-   "insights_day_week-light"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#phonehabits",
-   "#phoneaddiction",
-   "#stopscrolling"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "post_time": "2026-12-17T08:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-17",
-  "slug": "2026-12-17-pov-burnt-dinner",
-  "format": "pov",
-  "hook": "POV: dinner is in the oven. One quick scroll. Twenty reels later... It's burnt.",
-  "clips": [
-   "create_schedule_simple-light",
-   "turn_off_schedule-light"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#screentime",
-   "#stopscrolling",
-   "#iphoneapps"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "post_time": "2026-12-17T18:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-17",
-  "slug": "2026-12-17-one-percent-battery",
-  "format": "night-hook",
-  "hook": "1% battery. Past midnight. Time to sleep? You got the charger.",
-  "clips": [
-   "schedules_overview-dark",
-   "unlock_give_up-dark"
-  ],
-  "hashtags": [
-   "#screentime",
-   "#nightroutine",
-   "#doomscrolling",
-   "#digitalwellbeing"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "post_time": "2026-12-17T21:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-17",
-  "slug": "2026-12-17-supposed-to-be-studying",
-  "format": "silent-reason",
-  "beat": "08-boom-bap",
-  "hook": "2 pm. Supposed to be studying. I wanted TikTok.",
-  "clips": [
-   "unlock_reason_focus-dark"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#phonehabits",
-   "#stopscrolling",
-   "#focusapp"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "post_time": "2026-12-17T22:30:00+01:00",
-  "note": "Buffer shareNow, first silent test post (asked by Jorrit)"
- },
- {
-  "date": "2026-12-18",
-  "slug": "2026-12-18-lost-the-urge",
-  "format": "silent-give-up",
-  "beat": "09-bright-pop",
-  "hook": "Opened Instagram without thinking. It wanted my reason first:",
-  "clips": [
-   "unlock_give_up-dark"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#doomscrolling",
-   "#phoneaddiction",
-   "#digitalminimalism"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "post_time": "2026-12-18T08:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-18",
-  "slug": "2026-12-18-day-twelve-break",
-  "format": "silent-reason",
-  "beat": "08-boom-bap",
-  "hook": "Day 12 off social media. 4 pm. I opened Instagram. It asked for my promise:",
-  "clips": [
-   "unlock_reason_break-dark"
-  ],
-  "hashtags": [
-   "#screentime",
-   "#appblocker",
-   "#digitalminimalism",
-   "#stopscrolling"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "post_time": "2026-12-18T18:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-18",
-  "slug": "2026-12-18-eyes-burning",
-  "format": "your-own-reason",
-  "hook": "In bed. Phone in hand. Eyes burning. One more reel? Type why first.",
-  "clips": [
-   "unlock_reason_sleep-dark"
-  ],
-  "hashtags": [
-   "#nightroutine",
-   "#screentime",
-   "#doomscrolling",
-   "#appblocker",
-   "#iphoneapps"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "post_time": "2026-12-18T21:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-19",
-  "slug": "2026-12-19-thesis-turn-off",
-  "format": "silent-other",
-  "beat": "01-late-night-lofi",
-  "hook": "Thesis due Friday. I tried to switch off my TikTok block.",
-  "clips": [
-   "turn_off_schedule-dark"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#focusapp",
-   "#screentime",
-   "#productivityapp"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "post_time": "2026-12-19T08:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-19",
-  "slug": "2026-12-19-mornings-for-work",
-  "format": "silent-reason",
-  "beat": "08-boom-bap",
-  "hook": "9 am. Laptop open. My thumb was already on Instagram.",
-  "clips": [
-   "custom_reason-dark"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#phonehabits",
-   "#productivityapp",
-   "#digitalwellbeing"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "post_time": "2026-12-19T18:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-19",
-  "slug": "2026-12-19-pov-book-still-closed",
-  "format": "pov",
-  "hook": "POV: you said you'd read tonight. One quick scroll. Book still closed.",
-  "clips": [
-   "create_schedule-dark",
-   "limit_reached-dark"
-  ],
-  "hashtags": [
-   "#appblocker",
-   "#screentime",
-   "#stopscrolling",
-   "#phonehabits",
-   "#digitalminimalism"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "post_time": "2026-12-19T21:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-20",
-  "slug": "2026-12-20-alarm-at-seven",
-  "format": "silent-give-up",
-  "beat": "01-late-night-lofi",
-  "hook": "12:47 am. Alarm at 7. My thumb opened Instagram anyway.",
-  "clips": [
-   "unlock_give_up-dark"
-  ],
-  "hashtags": [
-   "#nightroutine",
-   "#doomscrolling",
-   "#appblocker",
-   "#phonehabits"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "post_time": "2026-12-20T08:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-20",
-  "slug": "2026-12-20-gone-by-lunch",
-  "format": "silent-other",
-  "beat": "09-bright-pop",
-  "hook": "6 pm. My 15 minutes of TikTok were gone before lunch. I opened it anyway.",
-  "clips": [
-   "limit_reached-dark"
-  ],
-  "hashtags": [
-   "#screentime",
-   "#appblocker",
-   "#phoneaddiction",
-   "#iphoneapps"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "post_time": "2026-12-20T18:30:00+01:00",
-  "note": "Buffer scheduled"
- },
- {
-  "date": "2026-12-20",
-  "slug": "2026-12-20-eleven-times-since-lunch",
-  "format": "work-hours-group",
-  "hook": "Deadline in 3 hours. You've opened TikTok 11 times. Since lunch.",
-  "clips": [
-   "onboarding-dark",
-   "unlock_reason_focus-dark"
-  ],
-  "hashtags": [
-   "#productivityapp",
-   "#focusapp",
-   "#appblocker",
-   "#screentime",
-   "#stopscrolling"
-  ],
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "post_time": "2026-12-20T21:30:00+01:00",
-  "note": "Buffer scheduled"
- }
+  {
+    "date": "2026-11-23",
+    "slug": "promo-v2",
+    "format": "night-hook",
+    "hook": "23:47. You were going to sleep an hour ago.",
+    "hashtags": [
+      "#doomscrolling",
+      "#screentime",
+      "#appblocker",
+      "#phonebeforebed"
+    ],
+    "platforms": [
+      "tiktok"
+    ],
+    "note": "posted by Jorrit, 0 views first 24h"
+  },
+  {
+    "date": "2026-12-01",
+    "slug": "promo-v5-techpop",
+    "format": "feature-demo",
+    "hook": "Meet Distract!",
+    "hashtags": [],
+    "platforms": [
+      "tiktok"
+    ],
+    "note": "posted twice by Jorrit without description"
+  },
+  {
+    "date": "2026-12-02",
+    "slug": "2026-12-02-ignore-limit",
+    "format": "screen-time-vs-distract",
+    "hook": "Screen Time limit reached. Ignore limit. Again.",
+    "hashtags": [
+      "#screentime",
+      "#appblocker",
+      "#doomscrolling",
+      "#phonehabits"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "note": "Buffer drafts created 2 Dec"
+  },
+  {
+    "date": "2026-12-03",
+    "slug": "2026-12-03-question-pickups",
+    "format": "question",
+    "hook": "How many times did you open Instagram today? Be honest. More than 20?",
+    "hashtags": [
+      "#phoneaddiction",
+      "#screentime",
+      "#iphoneapps",
+      "#stopscrolling"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "note": "made in chat on request, Buffer drafts"
+  },
+  {
+    "date": "2026-12-03",
+    "slug": "2026-12-03-one-am",
+    "format": "night-hook",
+    "hook": "1:00 AM. Just one more reel. Again.",
+    "hashtags": [
+      "#nightroutine",
+      "#doomscrolling",
+      "#appblocker",
+      "#focusapp"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "note": "made in chat on request, Buffer drafts"
+  },
+  {
+    "date": "2026-12-03",
+    "slug": "2026-12-03-pov-check-the-time",
+    "format": "pov",
+    "hook": "POV: you unlocked your phone to check the time. Twenty reels later. Still no idea.",
+    "hashtags": [
+      "#screentime",
+      "#appblocker",
+      "#phonehabits",
+      "#digitalminimalism",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "note": "Buffer drafts (daily run), due 21:30"
+  },
+  {
+    "date": "2026-12-04",
+    "slug": "2026-12-05-evening-work-block",
+    "format": "evening-work-block",
+    "hook": "8 PM. You open Teams on autopilot. App blocked. Evening saved.",
+    "clips": [
+      "create_schedule_per_day-light",
+      "schedules_overview-light"
+    ],
+    "hashtags": [
+      "#productivityapp",
+      "#appblocker",
+      "#worklifebalance",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "note": "made in chat, Buffer drafts for 5 Dec 17:30"
+  },
+  {
+    "date": "2026-12-04",
+    "slug": "2026-12-06-instagram-during-work",
+    "format": "work-hours-group",
+    "hook": "Instagram during work. Again? Not without a reason.",
+    "clips": [
+      "custom_reason-dark",
+      "unlock_give_up-dark"
+    ],
+    "hashtags": [
+      "#focusapp",
+      "#screentime",
+      "#stopscrolling",
+      "#digitalwellbeing"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "note": "made in chat, Buffer drafts for 6 Dec 17:30"
+  },
+  {
+    "date": "2026-12-04",
+    "slug": "2026-12-07-screen-time-going-down",
+    "format": "question",
+    "hook": "Is your screen time actually going down? Or does it just feel like it?",
+    "clips": [
+      "insights_group_compare-light",
+      "block_now-light"
+    ],
+    "hashtags": [
+      "#screentime",
+      "#phonehabits",
+      "#digitalminimalism",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "note": "made in chat, Buffer drafts for 7 Dec 17:30"
+  },
+  {
+    "date": "2026-12-04",
+    "slug": "2026-12-04-break-promise",
+    "format": "your-own-reason",
+    "hook": "You promised yourself a break from social media. Ten minutes later... Back on it.",
+    "clips": [
+      "unlock_reason_break-dark",
+      "turn_off_schedule-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#doomscrolling",
+      "#phoneaddiction",
+      "#digitalwellbeing",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "note": "Buffer drafts (daily run), due 4 Dec 21:30"
+  },
+  {
+    "date": "2026-12-05",
+    "slug": "2026-12-05-pov-goodnight",
+    "format": "pov",
+    "hook": "POV: you said goodnight to your phone. Then picked it up again. \"One second.\"",
+    "clips": [
+      "schedules_overview-dark",
+      "unlock_reason_sleep-dark"
+    ],
+    "hashtags": [
+      "#nightroutine",
+      "#doomscrolling",
+      "#appblocker",
+      "#screentime",
+      "#phonehabits"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "note": "Buffer drafts (daily run), due 5 Dec 21:30"
+  },
+  {
+    "date": "2026-12-06",
+    "slug": "2026-12-06-alarm-in-five-hours",
+    "format": "night-hook",
+    "hook": "2:14 AM. Alarm in five hours. Still scrolling. Sound familiar?",
+    "clips": [
+      "create_schedule_simple-dark",
+      "unlock_give_up-dark"
+    ],
+    "hashtags": [
+      "#nightroutine",
+      "#stopscrolling",
+      "#appblocker",
+      "#phonehabits",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "note": "Buffer drafts (daily run), due 6 Dec 21:30"
+  },
+  {
+    "date": "2026-12-07",
+    "slug": "2026-12-07-type-your-reason",
+    "format": "your-own-reason",
+    "hook": "11:58 PM. You open Instagram without thinking. Blocked. Type your reason.",
+    "clips": [
+      "custom_reason-dark",
+      "pick_difficulty-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#screentime",
+      "#nightroutine",
+      "#digitalminimalism",
+      "#focusapp"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "note": "Buffer drafts (daily run), due 7 Dec 21:30"
+  },
+  {
+    "date": "2026-12-08",
+    "slug": "2026-12-08-pov-in-bed-early",
+    "format": "pov",
+    "hook": "POV: you're in bed early for once. Just five minutes... It's 1 AM.",
+    "clips": [
+      "block_now-dark",
+      "turn_off_schedule-dark"
+    ],
+    "hashtags": [
+      "#stopscrolling",
+      "#screentime",
+      "#appblocker",
+      "#digitalwellbeing",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "note": "Buffer drafts (daily run), due 8 Dec 21:30"
+  },
+  {
+    "date": "2026-12-09",
+    "slug": "2026-12-09-stop-at-midnight",
+    "format": "night-hook",
+    "hook": "12:52 AM. You said you'd stop at midnight. Still scrolling. Lights off. Thumb on.",
+    "clips": [
+      "schedules_overview-dark",
+      "unlock_reason_sleep-dark"
+    ],
+    "hashtags": [
+      "#doomscrolling",
+      "#nightroutine",
+      "#appblocker",
+      "#screentime",
+      "#phonehabits"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "note": "Buffer drafts (daily run), due 9 Dec 21:30"
+  },
+  {
+    "date": "2026-12-10",
+    "slug": "2026-12-10-thumb-before-you-decide",
+    "format": "your-own-reason",
+    "hook": "Your thumb opens Instagram before you even decide to. Blocked. Now say why.",
+    "clips": [
+      "unlock_give_up-dark",
+      "create_schedule_per_day-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#stopscrolling",
+      "#phoneaddiction",
+      "#iphoneapps",
+      "#productivityapp"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "note": "Buffer drafts (daily run), due 10 Dec 21:30"
+  },
+  {
+    "date": "2026-12-11",
+    "slug": "2026-12-11-pov-brushing-teeth",
+    "format": "pov",
+    "hook": "POV: you check Instagram while brushing your teeth. 20 minutes later... Still brushing.",
+    "clips": [
+      "create_schedule_simple-dark",
+      "unlock_reason_break-dark"
+    ],
+    "hashtags": [
+      "#nightroutine",
+      "#appblocker",
+      "#phonehabits",
+      "#digitalminimalism",
+      "#screentime"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "note": "Buffer drafts (daily run), due 11 Dec 21:30"
+  },
+  {
+    "date": "2026-12-12",
+    "slug": "2026-12-12-switch-off-bedtime-block",
+    "format": "night-hook",
+    "hook": "11:40 PM. You're about to switch off your own bedtime block. Just tonight. Again.",
+    "clips": [
+      "turn_off_schedule-dark",
+      "insights_group_compare-dark"
+    ],
+    "hashtags": [
+      "#nightroutine",
+      "#appblocker",
+      "#stopscrolling",
+      "#digitalwellbeing",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "note": "Buffer drafts (daily run), due 12 Dec 21:30"
+  },
+  {
+    "date": "2026-12-13",
+    "slug": "2026-12-13-forgot-why",
+    "format": "your-own-reason",
+    "hook": "You blocked TikTok for a reason. 10 minutes later... You forgot why.",
+    "clips": [
+      "custom_reason-dark",
+      "unlock_reason_focus-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#screentime",
+      "#focusapp",
+      "#productivityapp",
+      "#doomscrolling"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "note": "Buffer drafts (daily run), due 13 Dec 21:30"
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "2026-12-14-pov-phone-face-down",
+    "format": "pov",
+    "hook": "POV: you put your phone face down to focus. 30 seconds later... Back in your hand.",
+    "clips": [
+      "block_now-dark",
+      "unlock_give_up-dark",
+      "insights_day_week-dark"
+    ],
+    "hashtags": [
+      "#focusapp",
+      "#stopscrolling",
+      "#phonehabits",
+      "#appblocker",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "note": "Buffer drafts (daily run), due 14 Dec 21:30"
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "2026-12-15-missed-the-movie",
+    "format": "night-hook",
+    "hook": "You just missed half the movie. On your phone. Again.",
+    "clips": [
+      "create_schedule_simple-dark",
+      "pick_difficulty-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#screentime",
+      "#phonehabits",
+      "#digitalwellbeing"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-15T18:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "2026-12-15-why-did-you-open-this",
+    "format": "your-own-reason",
+    "hook": "Why did you open this app just now? No idea? Exactly.",
+    "clips": [
+      "unlock_reason_sleep-dark",
+      "turn_off_schedule-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#doomscrolling",
+      "#phonehabits",
+      "#digitalminimalism"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-15T21:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "2026-12-16-pov-alarm-goes-off",
+    "format": "pov",
+    "hook": "POV: your alarm goes off. Instagram first. Twenty minutes later... Still in bed.",
+    "clips": [
+      "schedules_overview-light",
+      "unlock_reason_break-light"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#screentime",
+      "#stopscrolling",
+      "#digitalwellbeing"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-16T08:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "2026-12-16-ignore-limit-deal-off",
+    "format": "screen-time-vs-distract",
+    "hook": "30 minutes of Instagram. That was the deal. One tap later... Deal's off.",
+    "clips": [
+      "custom_reason-dark",
+      "unlock_give_up-dark"
+    ],
+    "hashtags": [
+      "#screentime",
+      "#doomscrolling",
+      "#focusapp",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-16T18:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "2026-12-16-phone-on-your-face",
+    "format": "night-hook",
+    "hook": "You just dropped your phone on your face. Picked it up. Kept scrolling.",
+    "clips": [
+      "block_now-dark",
+      "pick_difficulty-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#nightroutine",
+      "#doomscrolling",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-16T21:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "2026-12-17-reply-to-one-message",
+    "format": "your-own-reason",
+    "hook": "You picked up your phone to reply to one message. Did you reply? Of course not.",
+    "clips": [
+      "unlock_reason_focus-light",
+      "insights_day_week-light"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#phonehabits",
+      "#phoneaddiction",
+      "#stopscrolling"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-17T08:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "2026-12-17-pov-burnt-dinner",
+    "format": "pov",
+    "hook": "POV: dinner is in the oven. One quick scroll. Twenty reels later... It's burnt.",
+    "clips": [
+      "create_schedule_simple-light",
+      "turn_off_schedule-light"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#screentime",
+      "#stopscrolling",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-17T18:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "2026-12-17-one-percent-battery",
+    "format": "night-hook",
+    "hook": "1% battery. Past midnight. Time to sleep? You got the charger.",
+    "clips": [
+      "schedules_overview-dark",
+      "unlock_give_up-dark"
+    ],
+    "hashtags": [
+      "#screentime",
+      "#nightroutine",
+      "#doomscrolling",
+      "#digitalwellbeing"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-17T21:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "2026-12-17-supposed-to-be-studying",
+    "format": "silent-reason",
+    "beat": "08-boom-bap",
+    "hook": "2 pm. Supposed to be studying. I wanted TikTok.",
+    "clips": [
+      "unlock_reason_focus-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#phonehabits",
+      "#stopscrolling",
+      "#focusapp"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-17T22:30:00+01:00",
+    "note": "Buffer shareNow, first silent test post (asked by Jorrit)"
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "2026-12-18-lost-the-urge",
+    "format": "silent-give-up",
+    "beat": "09-bright-pop",
+    "hook": "Opened Instagram without thinking. It wanted my reason first:",
+    "clips": [
+      "unlock_give_up-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#doomscrolling",
+      "#phoneaddiction",
+      "#digitalminimalism"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-18T08:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "2026-12-18-day-twelve-break",
+    "format": "silent-reason",
+    "beat": "08-boom-bap",
+    "hook": "Day 12 off social media. 4 pm. I opened Instagram. It asked for my promise:",
+    "clips": [
+      "unlock_reason_break-dark"
+    ],
+    "hashtags": [
+      "#screentime",
+      "#appblocker",
+      "#digitalminimalism",
+      "#stopscrolling"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-18T18:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "2026-12-18-eyes-burning",
+    "format": "your-own-reason",
+    "hook": "In bed. Phone in hand. Eyes burning. One more reel? Type why first.",
+    "clips": [
+      "unlock_reason_sleep-dark"
+    ],
+    "hashtags": [
+      "#nightroutine",
+      "#screentime",
+      "#doomscrolling",
+      "#appblocker",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-18T21:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "2026-12-19-thesis-turn-off",
+    "format": "silent-other",
+    "beat": "01-late-night-lofi",
+    "hook": "Thesis due Friday. I tried to switch off my TikTok block.",
+    "clips": [
+      "turn_off_schedule-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#focusapp",
+      "#screentime",
+      "#productivityapp"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-19T08:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "2026-12-19-mornings-for-work",
+    "format": "silent-reason",
+    "beat": "08-boom-bap",
+    "hook": "9 am. Laptop open. My thumb was already on Instagram.",
+    "clips": [
+      "custom_reason-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#phonehabits",
+      "#productivityapp",
+      "#digitalwellbeing"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-19T18:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "2026-12-19-pov-book-still-closed",
+    "format": "pov",
+    "hook": "POV: you said you'd read tonight. One quick scroll. Book still closed.",
+    "clips": [
+      "create_schedule-dark",
+      "limit_reached-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#screentime",
+      "#stopscrolling",
+      "#phonehabits",
+      "#digitalminimalism"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-19T21:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "2026-12-20-alarm-at-seven",
+    "format": "silent-give-up",
+    "beat": "01-late-night-lofi",
+    "hook": "12:47 am. Alarm at 7. My thumb opened Instagram anyway.",
+    "clips": [
+      "unlock_give_up-dark"
+    ],
+    "hashtags": [
+      "#nightroutine",
+      "#doomscrolling",
+      "#appblocker",
+      "#phonehabits"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-20T08:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "2026-12-20-gone-by-lunch",
+    "format": "silent-other",
+    "beat": "09-bright-pop",
+    "hook": "6 pm. My 15 minutes of TikTok were gone before lunch. I opened it anyway.",
+    "clips": [
+      "limit_reached-dark"
+    ],
+    "hashtags": [
+      "#screentime",
+      "#appblocker",
+      "#phoneaddiction",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-20T18:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "2026-12-20-eleven-times-since-lunch",
+    "format": "work-hours-group",
+    "hook": "Deadline in 3 hours. You've opened TikTok 11 times. Since lunch.",
+    "clips": [
+      "onboarding-dark",
+      "unlock_reason_focus-dark"
+    ],
+    "hashtags": [
+      "#productivityapp",
+      "#focusapp",
+      "#appblocker",
+      "#screentime",
+      "#stopscrolling"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-20T21:30:00+01:00",
+    "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "2026-12-21-first-pickup-707",
+    "format": "silent-number",
+    "beat": "08-boom-bap",
+    "clip_type": "C",
+    "hook": "7:07 am. Still in bed. Phone already in my hand.",
+    "clips": [
+      "insights_day_week-dark"
+    ],
+    "hashtags": [
+      "#screentime",
+      "#phonehabits",
+      "#digitalwellbeing",
+      "#appblocker"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-21T08:30:00+01:00",
+    "note": "Buffer scheduled"
+  }
 ]
