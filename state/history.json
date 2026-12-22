@@ -986,5 +986,32 @@
     ],
     "post_time": "2026-12-22T18:30:00+01:00",
     "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "2026-12-22-thumb-opens-work-chat",
+    "format": "still-exploring",
+    "clip_type": "E",
+    "hook": "Finally focused on one task. Then my thumb opens work chat. Again.",
+    "clips": [
+      "block_now-dark"
+    ],
+    "screens": [
+      "4-hardblock-dark.png"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#digitalwellbeing",
+      "#phonehabits",
+      "#iphoneapps",
+      "#productivityapp"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-22T21:30:00+01:00",
+    "note": "Buffer scheduled"
   }
 ]

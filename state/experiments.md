@@ -3,6 +3,28 @@
 Started 17/18 Dec 2026. Since 17 Dec (Jorrit): the 08:30 and 18:30 videos use the silent format; the 21:30 video stays voiced.
 Question: does the silent format hold viewers longer and get more views than the voiced one?
 
+## Week up to 22 Dec 2026 (posts sent 16 to 22 Dec, Buffer metrics as of 21 Dec ~23:30, YouTube 22 Dec ~12:00)
+
+Today's three silent posts (22 Dec 08:30 silent-give-up B, 13:30 silent-number C, 18:30 silent-reason B) had no metrics yet: counted as posts, not in the averages (number of measured posts in brackets). The 21 Dec posts were measured within a day, so they can still grow.
+Clip types before 21 Dec are inferred from the main (payoff) clip. YouTube gives no watch time through Buffer.
+
+| Format / clip type | Posts (TikTok / IG / YT) | Avg views TikTok | Avg watch TikTok | Avg views IG | Avg watch IG | Avg views YT |
+|---|---|---|---|---|---|---|
+| voiced (all voiced formats) | 10 / 10 / 4 | 106.5 (10) | 2.57 s | 27.3 (10) | 3.18 s | 75.8 |
+| silent-reason | 5 / 5 / 0 | 129.8 (4) | 2.18 s | 31.5 (4) | 3.55 s | - |
+| silent-give-up | 3 / 3 / 0 | 227.5 (2) | 2.44 s | 57.5 (2) | 3.04 s | - |
+| silent-number | 2 / 2 / 0 | 68.0 (1) | 3.07 s | 52.0 (1) | 3.32 s | - |
+| silent-other | 3 / 3 / 0 | 116.3 (3) | 2.17 s | 53.0 (3) | 2.83 s | - |
+| A unlock / typing | 8 / 8 / 2 | 117.2 (8) | 2.43 s | 32.8 (8) | 3.52 s | 99.0 |
+| B cheating your own block | 10 / 10 / 1 | 156.4 (8) | 2.45 s | 47.2 (8) | 2.78 s | 90.0 |
+| C insights | 3 / 3 / 0 | 66.5 (2) | 2.79 s | 40.0 (2) | 3.93 s | - |
+| D schedules | 1 / 1 / 1 | 61.0 (1) | 2.78 s | 2.0 (1) | 3.48 s | 15.0 |
+| E block now | 1 / 1 / 0 | 73.0 (1) | 1.41 s | 3.0 (1) | 2.19 s | - |
+
+Notes: B still leads on views (TikTok 156, IG 47); silent-give-up is the best sub-format (TikTok 228, IG 58). Silent beats voiced on Instagram again (every silent sub-format 32-58 views vs 27 voiced). The first measured C post (21 Dec "7:07 am", insights_day_week) had low TikTok views (68) but the longest TikTok watch of the week (3.07 s), the best TikTok engagement (5.9%) and 52 IG views; the C counts include the 17 Dec voiced post that ended on insights. The first D (21 Dec voiced couch/work mail) and E (21 Dec silent coffee break) posts were weak, E especially (1.41 s TikTok watch, 3 IG views), and both were about work mail. Tonight's 21:30 is type E again (forced by the 6-video rule), voiced, with a new angle: Block now on work chat to finish one focused task.
+
+What to try next: keep B in at least one slot a day; try type C as silent-number with a pickups hook (the 7:07 am one held viewers longest); for D and E move away from work mail (e.g. Block now for a book, a walk or dinner) to see whether the theme or the clip type is what viewers skip.
+
 ## Week up to 21 Dec 2026 (posts sent 15 to 21 Dec, Buffer metrics as of 21 Dec ~01:00 to 08:30)
 
 Today's three silent posts (21 Dec 08:30 silent-number C, 13:30 silent-other E, 18:30 silent-reason A) had no metrics yet: counted as posts, not in the averages (number of measured posts in brackets).
