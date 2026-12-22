@@ -917,5 +917,28 @@
     ],
     "post_time": "2026-12-21T21:30:00+01:00",
     "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "2026-12-22-slept-five-hours",
+    "format": "silent-give-up",
+    "beat": "08-boom-bap",
+    "clip_type": "B",
+    "hook": "Slept 5 hours because of Instagram. Woke up. Opened it again.",
+    "clips": [
+      "unlock_give_up-dark"
+    ],
+    "hashtags": [
+      "#doomscrolling",
+      "#stopscrolling",
+      "#appblocker",
+      "#phonehabits"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-22T08:30:00+01:00",
+    "note": "Buffer scheduled"
   }
 ]
