@@ -3,6 +3,28 @@
 Started 17/18 Dec 2026. Since 17 Dec (Jorrit): the 08:30 and 18:30 videos use the silent format; the 21:30 video stays voiced.
 Question: does the silent format hold viewers longer and get more views than the voiced one?
 
+## Week up to 23 Dec 2026 (posts sent 17 to 23 Dec, Buffer metrics as of 22 Dec ~22:30, YouTube 23 Dec ~15:00)
+
+Today's three silent posts (23 Dec 08:30 silent-other A, 13:30 silent-number D, 18:30 silent-give-up B) had no metrics yet: counted as posts, not in the averages (number of measured posts in brackets). The 22 Dec posts were measured only a few hours after posting, so their numbers will still grow.
+Clip types before 21 Dec are inferred from the main (payoff) clip. YouTube gives no watch time through Buffer.
+
+| Format / clip type | Posts (TikTok / IG / YT) | Avg views TikTok | Avg watch TikTok | Avg views IG | Avg watch IG | Avg views YT |
+|---|---|---|---|---|---|---|
+| voiced (all voiced formats) | 8 / 8 / 5 | 112.0 (8) | 2.71 s | 16.8 (8) | 3.02 s | 69.6 (5) |
+| silent-reason | 5 / 5 / 0 | 118.2 (5) | 2.10 s | 27.8 (5) | 3.23 s | - |
+| silent-give-up | 4 / 4 / 0 | 176.3 (3) | 2.26 s | 40.3 (3) | 2.61 s | - |
+| silent-number | 3 / 3 / 0 | 65.5 (2) | 2.52 s | 29.0 (2) | 2.40 s | - |
+| silent-other | 4 / 4 / 0 | 116.7 (3) | 2.17 s | 53.0 (3) | 2.83 s | - |
+| A unlock / typing | 7 / 7 / 2 | 132.0 (6) | 2.42 s | 24.8 (6) | 3.46 s | 105.5 (2) |
+| B cheating your own block | 10 / 10 / 1 | 147.6 (9) | 2.37 s | 40.8 (9) | 2.58 s | 93.0 (1) |
+| C insights | 3 / 3 / 0 | 65.3 (3) | 2.52 s | 28.7 (3) | 3.11 s | - |
+| D schedules | 2 / 2 / 1 | 70.0 (1) | 3.14 s | 5.0 (1) | 4.57 s | 23.0 (1) |
+| E block now | 2 / 2 / 1 | 55.5 (2) | 1.97 s | 2.0 (2) | 1.81 s | 21.0 (1) |
+
+Notes: B still leads on TikTok (148) and IG (41), silent-give-up remains the best sub-format (TikTok 176, IG 40). Silent still beats voiced on Instagram (28-53 vs 17). Voiced holds the longest TikTok watch (2.71 s). Since 21 Dec every TikTok post sits at 63-74 views (before: up to 254) and TikTok reach reads 0 in Buffer for all of them; the 22 Dec IG posts are at 1-6 views, but they were measured within hours. Watch whether this is a stale metrics refresh or a real drop. D and E stay weakest (YT 21-23 views on the last two voiced posts vs 93-110 before). C keeps longer watch than average but low views. Tonight's 21:30 is voiced type C (question format, "guess how many times you picked up your phone"), forced by the 6-video rule.
+
+What to try next: give your-own-reason (Jorrit's favourite, not used since 18 Dec) the next voiced slot; keep B in at least one silent slot a day; if TikTok views stay flat around 70 tomorrow with fresh metrics, test a different first frame (a person-style text hook over the clip instead of a plain colour background).
+
 ## Week up to 22 Dec 2026 (posts sent 16 to 22 Dec, Buffer metrics as of 21 Dec ~23:30, YouTube 22 Dec ~12:00)
 
 Today's three silent posts (22 Dec 08:30 silent-give-up B, 13:30 silent-number C, 18:30 silent-reason B) had no metrics yet: counted as posts, not in the averages (number of measured posts in brackets). The 21 Dec posts were measured within a day, so they can still grow.

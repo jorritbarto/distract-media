@@ -1083,5 +1083,30 @@
     ],
     "post_time": "2026-12-23T18:30:00+01:00",
     "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "2026-12-23-guess-your-pickups",
+    "format": "question",
+    "clip_type": "C",
+    "hook": "Guess how many times you picked up your phone today. Twenty? Fifty?",
+    "clips": [
+      "insights_day_week-dark",
+      "insights_group-dark"
+    ],
+    "hashtags": [
+      "#screentime",
+      "#phonehabits",
+      "#digitalwellbeing",
+      "#iphoneapps",
+      "#appblocker"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-23T21:30:00+01:00",
+    "note": "Buffer scheduled"
   }
 ]
