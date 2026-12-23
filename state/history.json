@@ -1013,5 +1013,28 @@
     ],
     "post_time": "2026-12-22T21:30:00+01:00",
     "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "2026-12-23-before-im-awake",
+    "format": "silent-other",
+    "beat": "09-bright-pop",
+    "clip_type": "A",
+    "hook": "I open TikTok before I'm even fully awake.",
+    "clips": [
+      "pick_difficulty-dark"
+    ],
+    "hashtags": [
+      "#doomscrolling",
+      "#appblocker",
+      "#screentime",
+      "#digitalminimalism"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-23T08:30:00+01:00",
+    "note": "Buffer scheduled"
   }
 ]
