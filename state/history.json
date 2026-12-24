@@ -1187,5 +1187,30 @@
     ],
     "post_time": "2026-12-24T18:30:00+01:00",
     "note": "Buffer scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "2026-12-24-deleted-it-four-times",
+    "format": "work-hours-group",
+    "clip_type": "D",
+    "hook": "I deleted Instagram four times this year. It always came back. Every time.",
+    "clips": [
+      "create_schedule-dark",
+      "custom_reason-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#screentime",
+      "#productivityapp",
+      "#phoneaddiction",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-24T21:30:00+01:00",
+    "note": "Buffer scheduled. Voiced; type D forced by the 6-video rule (no D in the last 5); your-own-reason angle in scene 3."
   }
 ]
