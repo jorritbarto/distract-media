@@ -1264,5 +1264,34 @@
     ],
     "post_time": "2026-12-25T13:30:00+01:00",
     "note": "Buffer scheduled. Type C forced by the 6-video rule (no C in the last 5)."
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "2026-12-25-work-chat-on-holiday",
+    "format": "silent-other",
+    "beat": "08-boom-bap",
+    "clip_type": "D",
+    "hook": "Christmas break. Still opening work chat \"just to check\".",
+    "texts": [
+      "Christmas break.\nStill opening work chat\n\"just to check\".",
+      "So it gets a daily\nlimit now. 15 min? 30?",
+      "1 hour a day.\nThen it's blocked."
+    ],
+    "clips": [
+      "daily_limit-dark"
+    ],
+    "hashtags": [
+      "#digitalwellbeing",
+      "#productivityapp",
+      "#screentime",
+      "#appblocker",
+      "#focusapp"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-25T18:30:00+01:00",
+    "note": "Buffer scheduled. Type D chosen for variety (previous was C); first use of the daily_limit clip, which had never been used."
   }
 ]
