@@ -1212,5 +1212,29 @@
     ],
     "post_time": "2026-12-24T21:30:00+01:00",
     "note": "Buffer scheduled. Voiced; type D forced by the 6-video rule (no D in the last 5); your-own-reason angle in scene 3."
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "2026-12-25-presents-still-wrapped",
+    "format": "silent-give-up",
+    "beat": "01-late-night-lofi",
+    "clip_type": "B",
+    "hook": "Christmas morning. Presents still wrapped. My thumb: Instagram.",
+    "clips": [
+      "unlock_give_up-dark"
+    ],
+    "hashtags": [
+      "#phonehabits",
+      "#doomscrolling",
+      "#screentime",
+      "#appblocker",
+      "#digitalwellbeing"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-25T08:30:00+01:00",
+    "note": "Buffer scheduled"
   }
 ]
