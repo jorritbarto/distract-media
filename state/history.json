@@ -1293,5 +1293,29 @@
     ],
     "post_time": "2026-12-25T18:30:00+01:00",
     "note": "Buffer scheduled. Type D chosen for variety (previous was C); first use of the daily_limit clip, which had never been used."
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "2026-12-25-chat-has-other-plans",
+    "format": "pov",
+    "clip_type": "E",
+    "hook": "POV: you need thirty quiet minutes to finish one thing. Your work chat has other plans.",
+    "clips": [
+      "block_now-dark"
+    ],
+    "hashtags": [
+      "#focusapp",
+      "#appblocker",
+      "#productivityapp",
+      "#iphoneapps",
+      "#digitalminimalism"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-25T21:30:00+01:00",
+    "note": "Buffer scheduled. Voiced; type E forced by the 6-video rule (no E in the last 5). YouTube uses #focusapp #appblocker #productivityapp."
   }
 ]
