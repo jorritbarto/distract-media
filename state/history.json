@@ -1345,5 +1345,34 @@
     ],
     "post_time": "2026-12-26T08:30:00+01:00",
     "note": "Buffer scheduled. Type A forced by the variety rule (no A in the last 5 entries); unlock_reason_focus is the least used type A clip; lo-fi beat for a study moment (boom-bap was the previous silent beat)."
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "2026-12-26-hardly-open-instagram",
+    "format": "silent-number",
+    "beat": "09-bright-pop",
+    "clip_type": "C",
+    "hook": "\"I hardly open Instagram.\" Then I checked my Social apps:",
+    "texts": [
+      "\"I hardly open Instagram.\"\nThen I checked\nmy Social apps:",
+      "21 pickups a day.\n58 minutes a day.",
+      "Which app group\nwould surprise you?"
+    ],
+    "clips": [
+      "insights_group-dark"
+    ],
+    "hashtags": [
+      "#screentime",
+      "#phonehabits",
+      "#iphoneapps",
+      "#doomscrolling",
+      "#appblocker"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-26T13:30:00+01:00",
+    "note": "Buffer scheduled. Free choice (all types in the last 5, previous was A): C because the last C silent-number (25 Dec 13:30) had the best recent IG reach (22) and insights_group was one of the least used clips; no typing, so no key clicks after this morning's typing video. Bright-pop beat (lo-fi was the previous silent beat)."
   }
 ]
