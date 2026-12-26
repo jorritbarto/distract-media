@@ -1317,5 +1317,33 @@
     ],
     "post_time": "2026-12-25T21:30:00+01:00",
     "note": "Buffer scheduled. Voiced; type E forced by the 6-video rule (no E in the last 5). YouTube uses #focusapp #appblocker #productivityapp."
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "2026-12-26-thesis-for-a-minute",
+    "format": "silent-reason",
+    "beat": "01-late-night-lofi",
+    "clip_type": "A",
+    "hook": "Day off. Thesis due in January. Opened TikTok \"for a minute\".",
+    "texts": [
+      "Day off. Thesis due in January.\nOpened TikTok \"for a minute\".",
+      "My own reason\nwas waiting for me:",
+      "Would you still\nhit Continue?"
+    ],
+    "clips": [
+      "unlock_reason_focus-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#stopscrolling",
+      "#focusapp",
+      "#phonehabits"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-26T08:30:00+01:00",
+    "note": "Buffer scheduled. Type A forced by the variety rule (no A in the last 5 entries); unlock_reason_focus is the least used type A clip; lo-fi beat for a study moment (boom-bap was the previous silent beat)."
   }
 ]
