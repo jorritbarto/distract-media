@@ -3,6 +3,27 @@
 Started 17/18 Dec 2026. Since 17 Dec (Jorrit): the 08:30 and 18:30 videos use the silent format; the 21:30 video stays voiced.
 Question: does the silent format hold viewers longer and get more views than the voiced one?
 
+## Week up to 26 Dec 2026 (posts sent 20 to 26 Dec, Buffer metrics: TikTok and IG as of 26 Dec ~19:30, YouTube 26 Dec ~00:40)
+
+Posts measured within 3 hours of going out (26 Dec 18:30 on TikTok and IG) are counted as posts but left out of the averages (number of measured posts in brackets). The 25 Dec 21:30 YouTube post was measured only 3 hours after going out (3 views), which pulls the voiced and E YouTube averages down. Clip types for 20 Dec are inferred from the main (payoff) clip. YouTube gives no watch time through Buffer.
+
+| Format / clip type | Posts (TikTok / IG / YT) | Avg views TikTok | Avg watch TikTok | Avg views IG | Avg watch IG | Avg views YT |
+|---|---|---|---|---|---|---|
+| voiced (all voiced formats) | 6 / 6 / 6 | 66.2 (6) | 2.30 s | 8.2 (6) | 3.60 s | 53.3 (6) |
+| silent-reason | 5 / 5 / 0 | 69.8 (4) | 1.70 s | 16.0 (4) | 3.50 s | - |
+| silent-give-up | 4 / 4 / 0 | 114.8 (4) | 2.00 s | 25.2 (4) | 2.80 s | - |
+| silent-number | 6 / 6 / 0 | 66.5 (6) | 2.10 s | 23.2 (6) | 2.30 s | - |
+| silent-other | 5 / 5 / 0 | 66.8 (5) | 1.70 s | 9.4 (5) | 1.90 s | - |
+| A unlock / typing | 5 / 5 / 1 | 67.2 (5) | 2.10 s | 17.2 (5) | 3.80 s | 116.0 (1) |
+| B cheating your own block | 8 / 8 / 0 | 93.6 (7) | 1.90 s | 18.3 (7) | 2.60 s | - |
+| C insights | 5 / 5 / 1 | 63.8 (5) | 2.40 s | 24.0 (5) | 2.60 s | 56.0 (1) |
+| D schedules | 4 / 4 / 2 | 69.2 (4) | 1.90 s | 9.0 (4) | 2.40 s | 44.0 (2) |
+| E block now | 4 / 4 / 2 | 70.2 (4) | 1.80 s | 7.5 (4) | 2.70 s | 30.0 (2) |
+
+Notes: with 19 Dec out of the window, the TikTok plateau is clearer still: every post since 20 Dec 17:30 sits at 59-74 views. Only the 20 Dec 08:30 silent-give-up (254) broke out, and it alone carries the B and silent-give-up TikTok averages. On Instagram, C (insights) now leads (24, from 54 and 47 on the 21 and 25 Dec silent-numbers) ahead of B (18), whose IG lead faded after the early posts. silent-other dropped to 9 on IG, now that the 19 Dec B post is out of the window. Voiced still trails on IG reach (8) but holds the longest IG watch (3.6 s); type A has the longest IG watch of all clip types (3.8 s). Tonight's 21:30 is voiced type A, your-own-reason (first time since 18 Dec): "Day off. You just wanted to rest. Three hours of reels later", ending on the 15-minute unlock ("fifteen minutes, not three hours").
+
+What to try next: give the free silent slots tomorrow to C (silent-number with a pickups or first-pickup hook, the two best IG posts this week) and B (silent-give-up); stop counting on silent-other; keep watching whether tonight's your-own-reason voiced video beats the ~55 YouTube views of the last voiced posts; the TikTok ceiling of ~70 does not follow the hook, so judge hooks on IG views and watch time.
+
 ## Week up to 25 Dec 2026 (posts sent 19 to 25 Dec, Buffer metrics: TikTok and IG as of 25 Dec ~20:30, YouTube 24 Dec ~20:00)
 
 Metrics refreshed today, so the 23 and 24 Dec posts are now measured properly. Posts measured within 3 hours of going out (25 Dec 18:30 on TikTok/IG, 24 Dec 21:30 on YouTube) are counted as posts but left out of the averages (number of measured posts in brackets). Clip types for 19 and 20 Dec are inferred from the main (payoff) clip. YouTube gives no watch time through Buffer.

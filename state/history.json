@@ -1402,5 +1402,30 @@
     ],
     "post_time": "2026-12-26T18:30:00+01:00",
     "note": "Buffer scheduled. Forced B (no B in the last 5 entries; also the best type on IG). turn_off_schedule was the least recently used B clip (last 22 Dec); silent-reason because the previous silent was silent-number. Boom-bap for a study moment (bright-pop was the previous silent beat)."
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "2026-12-26-tired-after-day-off",
+    "format": "your-own-reason",
+    "clip_type": "A",
+    "hook": "Day off. You just wanted to rest. Three hours of reels later.",
+    "clips": [
+      "custom_reason-dark",
+      "unlock_reason_break-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#doomscrolling",
+      "#digitalwellbeing",
+      "#phonehabits",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-26T21:30:00+01:00",
+    "note": "Buffer scheduled. Voiced; free choice (all types in the last 5, previous was B so not B): type A with the your-own-reason format, which had not run since 18 Dec (Jorrit wants it twice a week) and was the experiments log's pick for the next free voiced slot. Second A in 4 (allowed). Scene 3 line rewritten after the first render so it matches the footage (ends on 15m and the 14:59 countdown: 'fifteen minutes, not three hours'). YouTube uses #appblocker #doomscrolling #digitalwellbeing."
   }
 ]
