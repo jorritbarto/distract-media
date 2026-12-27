@@ -1512,5 +1512,30 @@
     ],
     "post_time": "2026-12-27T18:30:00+01:00",
     "note": "Buffer scheduled. First hook-experiment video (H3 number first; today's 08:30 and 13:30 were made before the experiment, so no H1/H2 today). Free choice (all types in the last 5, previous was E): B, the best performer. silent-other because the previous silent was silent-number; limit_reached (last used 24 Dec) shows the 15m limit and 30-word text on screen, which fits H3. Clip is 6.2 s, so played at 0.85 speed (no typing in it) for 7.2 s; crop [236, 1074] hides the 09:41 status bar. Lo-fi beat for an evening post (boom-bap was the previous silent beat). No typing, no key clicks."
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "2026-12-27-where-did-your-week-go",
+    "format": "still-exploring",
+    "clip_type": "C",
+    "hook_style": "H2",
+    "hook": "Where did your week actually go? I stopped guessing.",
+    "clips": [
+      "insights_day_week-dark",
+      "insights_group-dark"
+    ],
+    "hashtags": [
+      "#screentime",
+      "#digitalwellbeing",
+      "#phonehabits",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-27T21:30:00+01:00",
+    "note": "Buffer scheduled. Voiced 21:30, first voiced hook-experiment video: H2 (question; the 18:30 used H3, so the voiced slot starts the H2/H3 alternation with H2). Type C forced by the 6-video rule (no C in the last 5). still-exploring format (the last 2 voiced were pov and your-own-reason), personal tone instead of a pitch: insights week (8h 15m so far, 2h 15m less), Social group (3h 52m, mostly Instagram), then the Social schedule (blocked until 18:00, then 15 min). Scene 2 clip played at 1x so 8h 15m and 2h 15m stay on screen while spoken. 24.4 s. YouTube uses #screentime #phonehabits #digitalwellbeing."
   }
 ]

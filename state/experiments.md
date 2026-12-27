@@ -3,6 +3,37 @@
 Started 17/18 Dec 2026. Since 17 Dec (Jorrit): the 08:30 and 18:30 videos use the silent format; the 21:30 video stays voiced.
 Question: does the silent format hold viewers longer and get more views than the voiced one?
 
+## Week up to 27 Dec 2026 (posts sent 21 to 27 Dec, Buffer metrics: TikTok and IG as of 27 Dec ~18:30, YouTube 27 Dec ~05:30)
+
+Hook experiment started today (Jorrit, 27 Dec): every video now gets a hook_style (H1 payoff first, H2 question, H3 number first, H0 control). No hook decision yet; the first decision can come from 3 Jan 2027 with at least 6 measured posts per style. Posts measured within 3 hours of going out (27 Dec 18:30 on TikTok and IG) are counted as posts but left out of the averages (number of measured posts in brackets). The 26 Dec 21:30 YouTube post was measured 8 hours after going out (9 views). YouTube gives no watch time through Buffer.
+
+| Format / clip type | Posts (TikTok / IG / YT) | Avg views TikTok | Avg watch TikTok | Avg views IG | Avg watch IG | Avg views YT |
+|---|---|---|---|---|---|---|
+| voiced (all voiced formats) | 6 / 6 / 6 | 66.7 (6) | 2.20 s | 8.0 (6) | 3.40 s | 47.2 (6) |
+| silent-reason | 5 / 5 / 0 | 70.0 (5) | 1.74 s | 14.6 (5) | 3.14 s | - |
+| silent-give-up | 3 / 3 / 0 | 68.3 (3) | 1.83 s | 9.7 (3) | 2.74 s | - |
+| silent-number | 7 / 7 / 0 | 68.9 (7) | 2.01 s | 20.1 (7) | 2.31 s | - |
+| silent-other | 6 / 6 / 0 | 67.4 (5) | 1.66 s | 8.8 (5) | 2.09 s | - |
+| A unlock / typing | 5 / 5 / 1 | 67.8 (5) | 1.91 s | 17.6 (5) | 3.47 s | 9.0 (1) |
+| B cheating your own block | 7 / 7 / 0 | 67.8 (6) | 1.72 s | 7.8 (6) | 2.55 s | - |
+| C insights | 5 / 5 / 1 | 65.4 (5) | 2.35 s | 24.0 (5) | 2.60 s | 56.0 (1) |
+| D schedules | 5 / 5 / 2 | 69.0 (5) | 1.89 s | 9.6 (5) | 2.46 s | 54.0 (2) |
+| E block now | 5 / 5 / 2 | 71.2 (5) | 1.73 s | 6.4 (5) | 2.60 s | 55.0 (2) |
+
+Per hook style (posts since 27 Dec 2026 with a hook_style):
+
+| Hook style | Posts (TikTok / IG / YT) | Avg views TikTok | Avg watch TikTok | Avg views IG | Avg watch IG | Avg views YT |
+|---|---|---|---|---|---|---|
+| H0 control | 0 / 0 / 0 | - | - | - | - | - |
+| H1 payoff first | 0 / 0 / 0 | - | - | - | - | - |
+| H2 question | 1 / 1 / 1 (tonight, not yet sent) | - | - | - | - | - |
+| H3 number first | 1 / 1 / 0 | - (0) | - | - (0) | - | - |
+| no style (before 27 Dec 18:30, mostly scene-setting, like H0) | 26 / 26 / 6 | 68.2 (26) | 1.91 s | 12.9 (26) | 2.73 s | 47.2 (6) |
+
+Notes: the TikTok plateau holds for the whole week: every measured TikTok post from 21 to 27 Dec sits at 59-75 views, and average watch is 1.0-3.1 s. That is why the hook experiment judges on TikTok watch time and IG views. On Instagram, C (insights) still leads (24, carried by the 21 and 25 Dec silent-numbers at 54 and 47), and silent-number is the best sub-format on IG reach (20). B fell to 8 on IG this week, now that its early breakout posts are out of the window. Voiced keeps the longest IG watch (3.4 s), but YouTube dropped to 9 views on the 26 Dec your-own-reason video (still young). Tonight's 21:30 is the first voiced H2: type C (forced: no C in the last 5), still-exploring, "Where did your week actually go? I stopped guessing.", insights week and Social group clips, ending on the Social schedule with its 15-minute limit.
+
+What to try next: tomorrow's three silent slots get H1, H2 and H3 in a new order (today's 18:30 was H3, so put H3 earlier in the day, e.g. 08:30 H3, 13:30 H1, 18:30 H2); give one silent slot to C (silent-number, best on IG) and one to B (it can come back on IG with a payoff-first opening on the block screen); the next voiced (28 Dec) uses H3; keep H0 to one video every 3 days as the control.
+
 ## Week up to 26 Dec 2026 (posts sent 20 to 26 Dec, Buffer metrics: TikTok and IG as of 26 Dec ~19:30, YouTube 26 Dec ~00:40)
 
 Posts measured within 3 hours of going out (26 Dec 18:30 on TikTok and IG) are counted as posts but left out of the averages (number of measured posts in brackets). The 25 Dec 21:30 YouTube post was measured only 3 hours after going out (3 views), which pulls the voiced and E YouTube averages down. Clip types for 20 Dec are inferred from the main (payoff) clip. YouTube gives no watch time through Buffer.
