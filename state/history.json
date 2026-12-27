@@ -1456,5 +1456,33 @@
     ],
     "post_time": "2026-12-27T08:30:00+01:00",
     "note": "Buffer scheduled. Type D was required (missing from the last 5 entries: E, A, C, B, A). per_day_times had never been used in a silent video; no typing, so no key clicks. silent-other (previous silent was silent-reason), bright-pop (previous silent beat was boom-bap). Sunday-morning planning hook to match the post day."
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "2026-12-27-coat-still-on",
+    "format": "silent-number",
+    "beat": "08-boom-bap",
+    "clip_type": "E",
+    "hook": "I check work chat before my coat is even off.",
+    "texts": [
+      "I check work chat\nbefore my coat\nis even off.",
+      "New rule: the first\n30 minutes, no chat.\nOne tap.",
+      "29:59 to go.\nCould you last 30?"
+    ],
+    "clips": [
+      "block_now-dark"
+    ],
+    "hashtags": [
+      "#focusapp",
+      "#appblocker",
+      "#phonehabits",
+      "#productivityapp"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-27T13:30:00+01:00",
+    "note": "Buffer scheduled. Type E forced by the 6-video rule (last 5: A, C, B, A, D). silent-number (previous silent was silent-other) on the 29:59 countdown; boom-bap (previous silent beat was bright-pop). Clip 2.5-10.2 s, crop [630, 1468] so the docked 29:59 bar is in view; ends before the scroll back up. No typing, no key clicks."
   }
 ]
