@@ -1484,5 +1484,33 @@
     ],
     "post_time": "2026-12-27T13:30:00+01:00",
     "note": "Buffer scheduled. Type E forced by the 6-video rule (last 5: A, C, B, A, D). silent-number (previous silent was silent-other) on the 29:59 countdown; boom-bap (previous silent beat was bright-pop). Clip 2.5-10.2 s, crop [630, 1468] so the docked 29:59 bar is in view; ends before the scroll back up. No typing, no key clicks."
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "2026-12-27-all-used-up",
+    "format": "silent-other",
+    "beat": "01-late-night-lofi",
+    "clip_type": "B",
+    "hook_style": "H3",
+    "hook": "15 minutes of social media. All used up.",
+    "texts": [
+      "15 minutes of social media.\nAll used up.",
+      "Now it wants 30 words\nbefore I get more.\nWould you type them?"
+    ],
+    "clips": [
+      "limit_reached-dark"
+    ],
+    "hashtags": [
+      "#screentime",
+      "#appblocker",
+      "#phonehabits",
+      "#stopscrolling"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-27T18:30:00+01:00",
+    "note": "Buffer scheduled. First hook-experiment video (H3 number first; today's 08:30 and 13:30 were made before the experiment, so no H1/H2 today). Free choice (all types in the last 5, previous was E): B, the best performer. silent-other because the previous silent was silent-number; limit_reached (last used 24 Dec) shows the 15m limit and 30-word text on screen, which fits H3. Clip is 6.2 s, so played at 0.85 speed (no typing in it) for 7.2 s; crop [236, 1074] hides the 09:41 status bar. Lo-fi beat for an evening post (boom-bap was the previous silent beat). No typing, no key clicks."
   }
 ]
