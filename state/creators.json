@@ -404,5 +404,27 @@
   "found": "2026-12-21",
   "status": "draft ready",
   "note": "video ~155 days old (sponsorradar data stops at 2026-07-24, newer uploads unknown); YouTube could not be fetched this run (rate limit/bot check), so video content verified only by title; channel is mainly art/creative vlogs with a doomscrolling/dopamine angle; first name 'Frankii' taken from channel name"
+ },
+ {
+  "name": "Tom (@tomhurls)",
+  "platform": "youtube",
+  "channel": "https://www.youtube.com/@tomhurls",
+  "channel_id": "unverified",
+  "handle": "@tomhurls",
+  "subscribers": "75.7k (sponsorradar, updated 2026-10-15)",
+  "recent_video": {
+   "title": "How Your Phone Killed Boredom (and How To Get It Back)",
+   "url": "https://www.youtube.com/watch?v=SLcnnFEPEK8",
+   "published": "2026-06-16"
+  },
+  "also_referenced": {
+   "title": "Stop Doomscrolling, Get Some Hobbies",
+   "url": "https://www.youtube.com/watch?v=UUO3ZFS8jVY",
+   "published": "2026-06-23"
+  },
+  "contact_route": "Instagram DM (@tom.hu23, linked in channel bio via sponsorradar copy); no business email found",
+  "found": "2026-12-28",
+  "status": "draft ready",
+  "note": "closest fit, misses criteria: relevant video ~6 months old (sponsorradar list stops at 2026-10-15, newer uploads unknown); YouTube blocked all fetches this run, so video content verified only by title and channel ID unverified; Oct 2026 video 'I Built Myself the Ultimate Self Improvement App' (youtube.com/watch?v=YUfGU5A3TbQ) suggests he built his own app, type unknown, check it is not an app blocker before sending; draft addressed to Jorrit"
  }
 ]
