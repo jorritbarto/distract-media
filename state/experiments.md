@@ -3,6 +3,37 @@
 Started 17/18 Dec 2026. Since 17 Dec (Jorrit): the 08:30 and 18:30 videos use the silent format; the 21:30 video stays voiced.
 Question: does the silent format hold viewers longer and get more views than the voiced one?
 
+## Week up to 28 Dec 2026 (posts sent 22 to 28 Dec, Buffer metrics: TikTok and IG as of 28 Dec ~17:30, YouTube 28 Dec ~10:40)
+
+Hook experiment day 2. No hook decision yet (first possible from 3 Jan 2027, at least 6 measured posts per style). Today's 18:30 post was not yet measured (counted as a post, left out of the averages; number of measured posts in brackets). Today's 13:30 post was measured about 4 hours after going out, so its numbers can still grow. YouTube gives no watch time through Buffer.
+
+| Format / clip type | Posts (TikTok / IG / YT) | Avg views TikTok | Avg watch TikTok | Avg views IG | Avg watch IG | Avg views YT |
+|---|---|---|---|---|---|---|
+| voiced (all voiced formats) | 6 / 6 / 6 | 64.8 (6) | 2.07 s | 7.7 (6) | 2.82 s | 53.5 (6) |
+| silent-reason | 5 / 5 / 0 | 70.4 (5) | 1.80 s | 10.2 (5) | 2.78 s | - |
+| silent-give-up | 3 / 3 / 0 | 68.3 (3) | 1.83 s | 9.7 (3) | 2.74 s | - |
+| silent-number | 7 / 7 / 0 | 69.0 (6) | 1.83 s | 14.7 (6) | 2.20 s | - |
+| silent-other | 6 / 6 / 0 | 63.0 (6) | 2.02 s | 20.5 (6) | 2.39 s | - |
+| A unlock / typing | 5 / 5 / 1 | 62.4 (5) | 2.27 s | 27.4 (5) | 3.23 s | 29.0 (1) |
+| B cheating your own block | 8 / 8 / 0 | 68.9 (8) | 1.76 s | 7.5 (8) | 2.46 s | - |
+| C insights | 5 / 5 / 2 | 63.6 (5) | 2.21 s | 13.4 (5) | 2.39 s | 42.5 (2) |
+| D schedules | 5 / 5 / 1 | 68.8 (4) | 1.58 s | 10.8 (4) | 1.93 s | 84.0 (1) |
+| E block now | 4 / 4 / 2 | 70.5 (4) | 1.80 s | 7.5 (4) | 2.78 s | 61.5 (2) |
+
+Per hook style (posts since 27 Dec 2026 with a hook_style; tonight's 21:30 H3 is not yet sent and not counted):
+
+| Hook style | Posts (TikTok / IG / YT) | Avg views TikTok | Avg watch TikTok | Avg views IG | Avg watch IG | Avg views YT |
+|---|---|---|---|---|---|---|
+| H0 control | 0 / 0 / 0 | - | - | - | - | - |
+| H1 payoff first | 1 / 1 / 0 | 41.0 (1) | 3.75 s | 72.0 (1) | 3.05 s | - |
+| H2 question | 2 / 2 / 1 | 59.0 (1) | 2.37 s | 1.0 (1) | 2.23 s | 29.0 (1) |
+| H3 number first | 2 / 2 / 0 | 72.0 (2) | 1.89 s | 6.5 (2) | 2.19 s | - |
+| no style (22 to 27 Dec, mostly scene-setting, like H0) | 22 / 22 / 5 | 67.9 (22) | 1.82 s | 11.4 (22) | 2.59 s | 58.4 (5) |
+
+Notes: the first H1 (13:30 today, "Making my apps harder to open.", pick_difficulty, opening on the unlock-level sheet) is the best early result of the experiment: 3.75 s average watch on TikTok, about twice the plateau of 1.8 s, and 72 IG views, the most of any post this week, after only 4 hours. One post is not a trend, but it is exactly what the experiment looks for. H3 so far behaves like the old hooks (TikTok 1.9 s, IG 6.5); the voiced H2 of 27 Dec got 1 IG view and 29 on YouTube. YouTube views for voiced dropped from ~55 to 29 on the last two voiced posts. Type A now leads on IG (27, carried by today's H1 at 72 and the 26 Dec silent-reason at 29); B is weakest on IG (7.5) despite being the most-posted type. Tonight's 21:30 is voiced H3, type E (forced: no E in the last 5), feature-demo: "30 minutes. One tap. Work chat? Gone.", block_now and the Schedules screen.
+
+What to try next: tomorrow's silent slots get H1, H2 and H3 in yet another order (today 08:30 H3, 13:30 H1, 18:30 H2, so e.g. 08:30 H2, 13:30 H3, 18:30 H1); give H1 a clip with a strong first frame (the block screen of limit_reached or the Block now sheet); the next voiced (29 Dec) uses H2 and should be your-own-reason (only once in the last 7 days, Jorrit wants it twice a week); one H0 control in the next 3 days.
+
 ## Week up to 27 Dec 2026 (posts sent 21 to 27 Dec, Buffer metrics: TikTok and IG as of 27 Dec ~18:30, YouTube 27 Dec ~05:30)
 
 Hook experiment started today (Jorrit, 27 Dec): every video now gets a hook_style (H1 payoff first, H2 question, H3 number first, H0 control). No hook decision yet; the first decision can come from 3 Jan 2027 with at least 6 measured posts per style. Posts measured within 3 hours of going out (27 Dec 18:30 on TikTok and IG) are counted as posts but left out of the averages (number of measured posts in brackets). The 26 Dec 21:30 YouTube post was measured 8 hours after going out (9 views). YouTube gives no watch time through Buffer.
