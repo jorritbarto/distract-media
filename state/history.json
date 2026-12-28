@@ -1537,5 +1537,33 @@
     ],
     "post_time": "2026-12-27T21:30:00+01:00",
     "note": "Buffer scheduled. Voiced 21:30, first voiced hook-experiment video: H2 (question; the 18:30 used H3, so the voiced slot starts the H2/H3 alternation with H2). Type C forced by the 6-video rule (no C in the last 5). still-exploring format (the last 2 voiced were pov and your-own-reason), personal tone instead of a pitch: insights week (8h 15m so far, 2h 15m less), Social group (3h 52m, mostly Instagram), then the Social schedule (blocked until 18:00, then 15 min). Scene 2 clip played at 1x so 8h 15m and 2h 15m stay on screen while spoken. 24.4 s. YouTube uses #screentime #phonehabits #digitalwellbeing."
+  },
+  {
+    "date": "2026-12-28",
+    "slug": "2026-12-28-ten-words-to-turn-off",
+    "format": "silent-reason",
+    "beat": "08-boom-bap",
+    "clip_type": "B",
+    "hook_style": "H3",
+    "hook": "10 words to turn off my own block.",
+    "texts": [
+      "10 words to turn off\nmy own block.",
+      "My thesis excuse,\ntyped back word for word.\nStill turning it off?"
+    ],
+    "clips": [
+      "turn_off_schedule-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#doomscrolling",
+      "#focusapp",
+      "#screentime"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-28T08:30:00+01:00",
+    "note": "Buffer scheduled. Hook experiment day 2: 08:30 H3 (yesterday's H3 was 18:30), 13:30 and 18:30 get H1 and H2. Previous entry was C, all types in the last 5, so free choice: B (best performer, experiments.md suggested one B slot today). silent-reason because the previous silent was silent-other. turn_off_schedule 4.5-12.9 s at 1.1x (7.6 s): opens on the Turn off Social sheet with '0 of 10 words', the 10-word count is on screen, ends on the full reason with Turn off lit, before the screen change at 13.1 s. Crop [258, 1060], typing [600, 705]. Boom-bap for a study moment (lo-fi was the previous silent beat)."
   }
 ]
