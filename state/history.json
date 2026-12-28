@@ -1565,5 +1565,34 @@
     ],
     "post_time": "2026-12-28T08:30:00+01:00",
     "note": "Buffer scheduled. Hook experiment day 2: 08:30 H3 (yesterday's H3 was 18:30), 13:30 and 18:30 get H1 and H2. Previous entry was C, all types in the last 5, so free choice: B (best performer, experiments.md suggested one B slot today). silent-reason because the previous silent was silent-other. turn_off_schedule 4.5-12.9 s at 1.1x (7.6 s): opens on the Turn off Social sheet with '0 of 10 words', the 10-word count is on screen, ends on the full reason with Turn off lit, before the screen change at 13.1 s. Crop [258, 1060], typing [600, 705]. Boom-bap for a study moment (lo-fi was the previous silent beat)."
+  },
+  {
+    "date": "2026-12-28",
+    "slug": "2026-12-28-harder-to-open",
+    "format": "silent-other",
+    "beat": "09-bright-pop",
+    "clip_type": "A",
+    "hook_style": "H1",
+    "hook": "Making my apps harder to open.",
+    "texts": [
+      "Making my apps\nharder to open.",
+      "Easy: type 15 words.\nHard: type 60 words.",
+      "Lunch-break me\ncan't be trusted.\nWhich would you pick?"
+    ],
+    "clips": [
+      "pick_difficulty-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#phonehabits",
+      "#digitalminimalism",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-28T13:30:00+01:00",
+    "note": "Buffer scheduled. Hook experiment day 2: 08:30 H3, 13:30 H1 (payoff first), 18:30 left for H2. Type A forced (no A in the last 5 entries; no A in the last 3, so the max-2-in-4 rule holds). silent-other because the previous silent was silent-reason; bright-pop because the previous silent beat was boom-bap. pick_difficulty 3.0-10.2 s at 1.0x (7.2 s): frame 0 already shows the Unlock early sheet with Easy 15, Medium 30, Hard 60 words; Easy, Medium, then Hard picked; ends on Hard selected, before the sheet slides away at 10.4 s. Crop [490, 1210] (sheet handle down to the Hard row, status bar cropped out), no typing. Buffer metrics had not refreshed since 27 Dec evening, so no hook-style post was measured yet."
   }
 ]
