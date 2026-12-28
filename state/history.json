@@ -1681,10 +1681,9 @@
     ],
     "platforms": [
       "tiktok",
-      "instagram",
-      "youtube"
+      "instagram"
     ],
     "post_time": "2026-12-28T21:30:00+01:00",
-    "note": "Buffer scheduled. Voiced 21:30, hook H3 (previous voiced was H2). Type E forced by the 6-video rule (last 5: B, C, B, A, D; no E). feature-demo (last 2 voiced: still-exploring, your-own-reason; feature-demo not used since 1 Dec): hook '30 minutes. One tap.' on screen from frame 0, then Meet Distract, block_now-dark from 3.0 s (sheet with 30 min, then Work under Active now and 29:57 left), then the 1-schedules-dark screen (plan it ahead, blocked at set times). 22.5 s, first render was 27.5 s so voice lines were shortened."
+    "note": "Buffer scheduled. Voiced 21:30, hook H3 (previous voiced was H2). Type E forced by the 6-video rule (last 5: B, C, B, A, D; no E). feature-demo (last 2 voiced: still-exploring, your-own-reason; feature-demo not used since 1 Dec): hook '30 minutes. One tap.' on screen from frame 0, then Meet Distract, block_now-dark from 3.0 s (sheet with 30 min, then Work under Active now and 29:57 left), then the 1-schedules-dark screen (plan it ahead, blocked at set times). 22.5 s, first render was 27.5 s so voice lines were shortened. YouTube skipped: Buffer refused create_post with 'Limit reached: the maximum number of posts YouTube allows in a day (0)', although no YouTube post was sent or scheduled since 27 Dec 21:30. Buffer IDs: TikTok 6b32bc2e26472f34b87c9433, Instagram 6b32bc3a342c77b8814c62a7."
   }
 ]
