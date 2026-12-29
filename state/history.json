@@ -1772,5 +1772,77 @@
     ],
     "post_time": "2026-12-29T18:30:00+01:00",
     "note": "Buffer scheduled. Hook experiment day 3: 08:30 H2, 13:30 H3, 18:30 H1. Previous entry C; last 5 (A, D, E, B, C) hold every type, so free choice. Picked A instead of B: every B clip was used in the last 3 days (turn_off_schedule with the same H1 opening on 28 Dec, unlock_give_up this morning, limit_reached 4 times), and the only earlier H1 (type A, pick_difficulty) is the best post of the experiment (TikTok 2.96 s, IG 122 views). Your-own-reason angle (Jorrit's favourite). silent-reason (previous silent was silent-number); bright-pop for a light 'future me' tone (previous silent beat was boom-bap). custom_reason 4.6-12.6 s at 1.0x (8.0 s): frame 0 is already the Your reason sheet ('Why do you block these apps? To unlock early, you type this text.'), typing 5.5-7.5 s, ends on the full 10-word reason with Save reason lit. Crop [290, 960], typing [560, 650], 33 clicks."
+  },
+  {
+    "date": "2026-12-29",
+    "slug": "2026-12-29-own-words-to-switch-off",
+    "format": "your-own-reason",
+    "clip_type": "B",
+    "hook_style": "H2",
+    "hook": "Ever tried switching off your own block? I did. For TikTok.",
+    "scenes": [
+      {
+        "type": "hook",
+        "bg": "accent",
+        "vo": "Ever tried switching off your own block? I did. For TikTok.",
+        "top": "Ever tried switching off your own block?",
+        "pop1": "I did.",
+        "pop2": "For TikTok."
+      },
+      {
+        "type": "clip",
+        "vo": "So I held down my Social schedule and tapped Turn off.",
+        "title": "Turn it off?",
+        "subtitle": "Not that fast.",
+        "clip": "turn_off_schedule-dark",
+        "start": 1.8,
+        "focus": 0.5,
+        "extra": 0.3,
+        "speed": 1.0,
+        "fit": false
+      },
+      {
+        "type": "clip",
+        "vo": "First, my own reason. I blocked TikTok because this time is for my thesis.",
+        "title": "Type your own reason.",
+        "subtitle": "Word for word.",
+        "clip": "turn_off_schedule-dark",
+        "start": 5.6,
+        "focus": 0.35,
+        "extra": 0.5,
+        "speed": 1.1,
+        "fit": false
+      },
+      {
+        "type": "feature",
+        "vo": "Stricter is instant. Weaker takes your own words.",
+        "title": "Stricter: instant.",
+        "subtitle": "Weaker: your own words.",
+        "screen": "3-unlock-dark.png"
+      },
+      {
+        "type": "end"
+      }
+    ],
+    "clips": [
+      "turn_off_schedule-dark"
+    ],
+    "screens": [
+      "3-unlock-dark.png"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#screentime",
+      "#productivityapp",
+      "#stopscrolling",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ],
+    "post_time": "2026-12-29T21:30:00+01:00",
+    "note": "Buffer scheduled. Voiced 21:30, hook H2 (previous voiced was H3). Previous entry was A and the last 5 (D, E, B, C, A) hold every type, so free choice: B (lean B/C) with the your-own-reason angle (only once in the last 7 days, Jorrit wants it twice a week; experiments.md asked for it tonight). Format your-own-reason (last 2 voiced: feature-demo, still-exploring). turn_off_schedule-dark twice with fit off: 1.8 s at 1x (long press, menu, Turn off Social sheet), then 5.6 s at 1.1x (own reason typed, ends on 10 of 10 words with Turn off lit, before Social moves to Off), then the 3-unlock-dark screen (stricter is instant, weaker takes your own words). First render was 25.0 s and the clips ran ahead of the voice (auto-fit sped them to the end of the clip), so fit was switched off and the last two lines shortened: 22.9 s. YouTube hashtags #appblocker #screentime #productivityapp."
   }
 ]
