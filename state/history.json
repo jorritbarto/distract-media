@@ -1839,10 +1839,9 @@
     ],
     "platforms": [
       "tiktok",
-      "instagram",
-      "youtube"
+      "instagram"
     ],
     "post_time": "2026-12-29T21:30:00+01:00",
-    "note": "Buffer scheduled. Voiced 21:30, hook H2 (previous voiced was H3). Previous entry was A and the last 5 (D, E, B, C, A) hold every type, so free choice: B (lean B/C) with the your-own-reason angle (only once in the last 7 days, Jorrit wants it twice a week; experiments.md asked for it tonight). Format your-own-reason (last 2 voiced: feature-demo, still-exploring). turn_off_schedule-dark twice with fit off: 1.8 s at 1x (long press, menu, Turn off Social sheet), then 5.6 s at 1.1x (own reason typed, ends on 10 of 10 words with Turn off lit, before Social moves to Off), then the 3-unlock-dark screen (stricter is instant, weaker takes your own words). First render was 25.0 s and the clips ran ahead of the voice (auto-fit sped them to the end of the clip), so fit was switched off and the last two lines shortened: 22.9 s. YouTube hashtags #appblocker #screentime #productivityapp."
+    "note": "Buffer scheduled. Voiced 21:30, hook H2 (previous voiced was H3). Previous entry was A and the last 5 (D, E, B, C, A) hold every type, so free choice: B (lean B/C) with the your-own-reason angle (only once in the last 7 days, Jorrit wants it twice a week; experiments.md asked for it tonight). Format your-own-reason (last 2 voiced: feature-demo, still-exploring). turn_off_schedule-dark twice with fit off: 1.8 s at 1x (long press, menu, Turn off Social sheet), then 5.6 s at 1.1x (own reason typed, ends on 10 of 10 words with Turn off lit, before Social moves to Off), then the 3-unlock-dark screen (stricter is instant, weaker takes your own words). First render was 25.0 s and the clips ran ahead of the voice (auto-fit sped them to the end of the clip), so fit was switched off and the last two lines shortened: 22.9 s. YouTube hashtags #appblocker #screentime #productivityapp. YouTube skipped: Buffer refused create_post with 'Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.' (no YouTube post sent or scheduled since 27 Dec 21:30; second refusal in a row after 28 Dec's 'daily limit (0)'). Buffer IDs: TikTok 6b340dc883506ddadde489f7, Instagram 6b340dd32a68e87cc67e1055."
   }
 ]
