@@ -1743,5 +1743,34 @@
     ],
     "post_time": "2026-12-29T13:30:00+01:00",
     "note": "Buffer scheduled. Hook experiment day 3: 08:30 H2, 13:30 H3, 18:30 H1. Type C forced by the 6-video rule (last 5: B, A, D, E, B; no C). silent-number (previous silent was silent-give-up; suits C), boom-bap (previous silent beat was bright-pop). insights_day_week 0.0-5.95 s at 0.75x (7.9 s): frame 0 shows Day view with 3h 52m, 69 pickups and first pickup 07:07, then the switch to Week (8h 15m, 49 pickups a day, 9 fewer than last week); ends before the scroll at 6.0 s. Crop [528, 1366] (screen time number down to the pickup cards, status bar with 09:41 cropped out). No typing, no key clicks. YouTube skipped (13:30 slot). Buffer metrics last refreshed 28 Dec evening, so no new data since the 21:30 run."
+  },
+  {
+    "date": "2026-12-29",
+    "slug": "2026-12-29-future-me-types-this",
+    "format": "silent-reason",
+    "beat": "09-bright-pop",
+    "clip_type": "A",
+    "hook_style": "H1",
+    "hook": "Future me has to type this.",
+    "texts": [
+      "Future me has\nto type this.",
+      "Mornings are for work.\nTo open these apps early,\nI type it back first.",
+      "What would you\nmake yourself type?"
+    ],
+    "clips": [
+      "custom_reason-dark"
+    ],
+    "hashtags": [
+      "#appblocker",
+      "#focusapp",
+      "#digitalwellbeing",
+      "#stopscrolling"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-29T18:30:00+01:00",
+    "note": "Buffer scheduled. Hook experiment day 3: 08:30 H2, 13:30 H3, 18:30 H1. Previous entry C; last 5 (A, D, E, B, C) hold every type, so free choice. Picked A instead of B: every B clip was used in the last 3 days (turn_off_schedule with the same H1 opening on 28 Dec, unlock_give_up this morning, limit_reached 4 times), and the only earlier H1 (type A, pick_difficulty) is the best post of the experiment (TikTok 2.96 s, IG 122 views). Your-own-reason angle (Jorrit's favourite). silent-reason (previous silent was silent-number); bright-pop for a light 'future me' tone (previous silent beat was boom-bap). custom_reason 4.6-12.6 s at 1.0x (8.0 s): frame 0 is already the Your reason sheet ('Why do you block these apps? To unlock early, you type this text.'), typing 5.5-7.5 s, ends on the full 10-word reason with Save reason lit. Crop [290, 960], typing [560, 650], 33 clicks."
   }
 ]
