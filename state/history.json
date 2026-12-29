@@ -1714,5 +1714,34 @@
     ],
     "post_time": "2026-12-29T08:30:00+01:00",
     "note": "Buffer scheduled. Hook experiment day 3: 08:30 H2, 13:30 H3, 18:30 H1 (shifted from 28 Dec: H3, H1, H2). Type B (previous was E; all types in the last 5; B and C preferred). silent-give-up (previous silent was silent-number), bright-pop (previous silent beat was boom-bap). unlock_give_up 2.0-9.6 s at 1.0x (7.6 s), crop [258, 1060], typing [600, 705]: frame 0 already shows the Type this text sheet, typing 'I blocked Instagram because I want', Cancel, ends on Social still blocked. YouTube skipped (08:30 slot)."
+  },
+  {
+    "date": "2026-12-29",
+    "slug": "2026-12-29-sixty-nine-pickups",
+    "format": "silent-number",
+    "beat": "08-boom-bap",
+    "clip_type": "C",
+    "hook_style": "H3",
+    "hook": "69 pickups today. First one at 07:07.",
+    "texts": [
+      "69 pickups today.\nFirst one at 07:07.",
+      "My week: 49 a day.\n9 fewer than last week.",
+      "How many would\nyours say?"
+    ],
+    "clips": [
+      "insights_day_week-dark"
+    ],
+    "hashtags": [
+      "#screentime",
+      "#phonehabits",
+      "#digitalminimalism",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-29T13:30:00+01:00",
+    "note": "Buffer scheduled. Hook experiment day 3: 08:30 H2, 13:30 H3, 18:30 H1. Type C forced by the 6-video rule (last 5: B, A, D, E, B; no C). silent-number (previous silent was silent-give-up; suits C), boom-bap (previous silent beat was bright-pop). insights_day_week 0.0-5.95 s at 0.75x (7.9 s): frame 0 shows Day view with 3h 52m, 69 pickups and first pickup 07:07, then the switch to Week (8h 15m, 49 pickups a day, 9 fewer than last week); ends before the scroll at 6.0 s. Crop [528, 1366] (screen time number down to the pickup cards, status bar with 09:41 cropped out). No typing, no key clicks. YouTube skipped (13:30 slot). Buffer metrics last refreshed 28 Dec evening, so no new data since the 21:30 run."
   }
 ]
