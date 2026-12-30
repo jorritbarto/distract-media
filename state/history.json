@@ -1983,6 +1983,11 @@
       "instagram"
     ],
     "post_time": "2026-12-30T21:30:00+01:00",
-    "note": "Buffer scheduled. Type B (previous C; last 5 D,A,E,C + B 29 Dec cover all types). H2 after sofa-pickups H1. No hit yet: no animated post was 24 h old. YouTube tried once (see Buffer IDs)."
+    "note": "Buffer scheduled. Type B (previous C; last 5 D,A,E,C + B 29 Dec cover all types). H2 after sofa-pickups H1. No hit yet: no animated post was 24 h old. YouTube tried once and refused by Buffer (automatic YouTube publishing not on the Free plan).",
+    "buffer": {
+      "tiktok": "6b355fc72d966fc1e3cb1091",
+      "instagram": "6b355fc81ce30ac4b7154c2c",
+      "asset": "6b355fba35c3e84956550ba0"
+    }
   }
 ]
