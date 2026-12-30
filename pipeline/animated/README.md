@@ -17,3 +17,8 @@ Write `stories/<slug>.js`, copying the shape of `stories/2026-12-30-thumb-door.j
   a bouncer checks the clock at 09:00; the thumb tries to sneak past at night with a torch; two thumbs, one types its reason, one gives up;
   Block now as a big red button that makes all tiles drop off the screen; the thumb writes a letter to its future self.
 Commands: `--stills` first and look at the sheet, fix, then the full render, then look at the sheet again.
+
+## Four a day (Jorrit, 30 Dec 2026)
+All daily videos use this format, so they must not feel like the same video. Change the setting and the situation every time, not only the words:
+inside the phone, on a desk at work, in bed at night, on the sofa, on a train, at the dinner table, in a lecture. Draw simple props in the
+same flat style and colours. The phone may be small, lying down or half in view. The character, caption style and end card stay the same.
