@@ -1953,6 +1953,12 @@
       "instagram"
     ],
     "post_time": "2026-12-30T18:30:00+01:00",
-    "note": "Buffer scheduled. Type C forced by the 6-video rule (last 5: A, B, D, A, E; previous entry E). H3 skipped (no fitting product number for insights; the pickup count belongs to the cartoon), so H1. 01-late-night-lofi (previous beat boom-bap). Sofa for the after-work slot (last 3: no setting, in the phone, desk at work). Insights screen shows Pickups 47, First pickup 07:12, By hour bars, then Screen time Last week 19h vs This week 26h (all the cartoon's numbers). No hit: thumb-door has TikTok 197 views but was posted under 24 h ago. 2 full renders (2nd moved line 4 to 7.25 s so it no longer touches the end-card line)."
+    "note": "Buffer scheduled. Type C forced by the 6-video rule (last 5: A, B, D, A, E; previous entry E). H3 skipped (no fitting product number for insights; the pickup count belongs to the cartoon), so H1. 01-late-night-lofi (previous beat boom-bap). Sofa for the after-work slot (last 3: no setting, in the phone, desk at work). Insights screen shows Pickups 47, First pickup 07:12, By hour bars, then Screen time Last week 19h vs This week 26h (all the cartoon's numbers). No hit: thumb-door has TikTok 197 views but was posted under 24 h ago. 2 full renders (2nd moved line 4 to 7.25 s so it no longer touches the end-card line).",
+    "buffer": {
+      "asset": "6b3535a42a84d7a2711f850b",
+      "tiktok": "6b3535b1bb0f54f22d64fa2b",
+      "instagram": "6b3535b2bb0f54f22d64fa2e"
+    },
+    "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@41a617373022af336343f78deb2a0d21c0001d13/public/videos/2026-12-30-sofa-pickups.mp4"
   }
 ]
