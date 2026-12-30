@@ -85,3 +85,7 @@ lo-fi for night and bed moments, boom-bap for work and study, bright-pop for lig
 ## Experiment log: `state/experiments.md`
 One table, newest week on top: per format (voiced vs each silent sub-format) the number of posts, average views and average watch
 time per platform over the last 7 days, and one line "what to try next". The 21:30 run updates it.
+
+## Animated format (since 30 Dec 2026): `pipeline/make_animated.py`
+The thumb character in a short cartoon story, with voice, beat and sound effects. Used for the 18:30 slot. Read `pipeline/animated/README.md`.
+Needs playwright with chromium (`pip install --break-system-packages playwright`; if no browser is found: `playwright install chromium`).
