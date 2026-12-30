@@ -1871,6 +1871,11 @@
       "instagram"
     ],
     "post_time": "2026-12-30T08:30:00+01:00",
-    "note": "Buffer scheduled. Hook experiment day 4: 08:30 H1 (yesterday 08:30 H2, 13:30 H3, 18:30 H1; today planned 08:30 H1, 13:30 H2, 18:30 H3). Type D forced: last 5 entries (E, B, C, A, B) had no D; previous entry B. silent-other (previous silent was silent-reason), boom-bap for a workday mood (previous silent beat bright-pop). schedules_overview 0-7.2 s at 1.0x: frame 0 is the Social card 'Blocked until 18:00, then daily limit of 15 min', 2-6 s scroll to Work 'Next block today 18:00' (evenings, Fri from 12:00, weekend all day), ends on the Work card. Crop [360, 1198], no typing. YouTube skipped (08:30 slot)."
+    "note": "Buffer scheduled. Hook experiment day 4: 08:30 H1 (yesterday 08:30 H2, 13:30 H3, 18:30 H1; today planned 08:30 H1, 13:30 H2, 18:30 H3). Type D forced: last 5 entries (E, B, C, A, B) had no D; previous entry B. silent-other (previous silent was silent-reason), boom-bap for a workday mood (previous silent beat bright-pop). schedules_overview 0-7.2 s at 1.0x: frame 0 is the Social card 'Blocked until 18:00, then daily limit of 15 min', 2-6 s scroll to Work 'Next block today 18:00' (evenings, Fri from 12:00, weekend all day), ends on the Work card. Crop [360, 1198], no typing. YouTube skipped (08:30 slot).",
+    "buffer_post_ids": {
+      "tiktok": "6b34a7ea131484acae5d35a6",
+      "instagram": "6b34a7f257756705bfa22256"
+    },
+    "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@7a53a3d603880b3088f8ff6f208f4131c0cb177f/public/videos/2026-12-30-locked-until-six.mp4"
   }
 ]
