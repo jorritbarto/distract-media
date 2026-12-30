@@ -1960,5 +1960,29 @@
       "instagram": "6b3535b2bb0f54f22d64fa2e"
     },
     "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@41a617373022af336343f78deb2a0d21c0001d13/public/videos/2026-12-30-sofa-pickups.mp4"
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "2026-12-30-torch-in-bed",
+    "format": "animated",
+    "beat": "08-boom-bap",
+    "clip_type": "B",
+    "hook_style": "H2",
+    "hook": "Who else sneaks one last scroll?",
+    "gag": "the thumb tiptoes over its blanket at night with a torch to the phone on the nightstand, the app is blocked until 07:00, it starts typing its own reason back, yawns halfway and crawls back under the blanket",
+    "setting": "bed at night",
+    "clips": [],
+    "hashtags": [
+      "#nightroutine",
+      "#doomscrolling",
+      "#appblocker",
+      "#stopscrolling"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-30T21:30:00+01:00",
+    "note": "Buffer scheduled. Type B (previous C; last 5 D,A,E,C + B 29 Dec cover all types). H2 after sofa-pickups H1. No hit yet: no animated post was 24 h old. YouTube tried once (see Buffer IDs)."
   }
 ]

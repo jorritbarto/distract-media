@@ -3,6 +3,25 @@
 Started 17/18 Dec 2026. Since 17 Dec (Jorrit): the 08:30 and 18:30 videos use the silent format; the 21:30 video stays voiced.
 Question: does the silent format hold viewers longer and get more views than the voiced one?
 
+## Animated format, day 1 (30 Dec 2026; Buffer metrics: TikTok as of 30 Dec ~15:30, IG as of 30 Dec ~15:40)
+
+Since 30 Dec all four daily videos are animated thumb stories. Day 1 only: every animated post is younger than 24 hours, so no hit check is possible yet and the numbers are early. Instagram still showed 0 views for every post from today (also the 08:30 screen recording), so the IG numbers below are not real yet. YouTube gives no watch time through Buffer, and no YouTube post has gone out since 27 Dec (Buffer refuses automatic YouTube posts on the Free plan).
+
+| Video (post time) | Type | Hook | Setting | Length | TikTok views | TikTok avg watch | IG views | IG avg watch |
+|---|---|---|---|---|---|---|---|---|
+| thumb-door (30 Dec 11:15) | A | H1 | in the phone | 11.8 s | 197 | 3.18 s (27%) | 0 (not refreshed) | - |
+| desk-button (30 Dec 13:30) | E | H2 | desk at work | 12.3 s | 75 | 2.19 s (18%) | 0 (not refreshed) | - |
+| sofa-pickups (30 Dec 18:30) | C | H1 | sofa after work | 12.4 s | not measured yet | - | not measured yet | - |
+| torch-in-bed (30 Dec 21:30) | B | H2 | bed at night | 12.4 s | scheduled | - | scheduled | - |
+
+Averages (measured TikTok posts only): H1 197 views / 3.18 s (1 post), H2 75 / 2.19 s (1 post); type A 197 / 3.18 s, type E 75 / 2.19 s; settings: in the phone 197, desk at work 75. Too few posts for any conclusion.
+
+Old screen-recording baseline (posts sent 16 to 29 Dec, 52 per platform; Buffer's 14-day window starts 16 Dec, so 13 to 15 Dec is not in it): TikTok 88.7 views on average (median 68.5), 2.04 s average watch, 19% of a 13.2 s video; IG 22.5 views (median 10), 2.86 s, 27%. The first animated story beat the TikTok median about 3 times and its watch share (27%) is well above the old 19%; the second one sat at the old level. Note: today's 08:30 screen recording (locked-until-six) also got 210 TikTok views, so TikTok may simply have pushed everything harder today.
+
+Hits: none yet (the hit rule needs 24 hours; thumb-door at 197 TikTok views is just under 3x the 69 median and under 200). Check it on the 31 Dec 13:30 run: if it stays at or above 207 and 200, the 13:30 video becomes its first variation.
+
+What to try next: keep the strong frame-0 action of thumb-door (the thumb already moving inside the phone) in every story, and measure on 31 Dec whether H1 (payoff first) keeps beating H2 on TikTok watch time.
+
 ## Week up to 29 Dec 2026 (posts sent 23 to 29 Dec, Buffer metrics: TikTok, IG and YouTube as of 29 Dec ~16:30)
 
 Hook experiment day 3. No hook decision yet (first possible from 3 Jan 2027, at least 6 measured posts per style). Today's 18:30 post (H1, type A) was not yet measured (counted as a post, left out of the averages; number of measured posts in brackets). Today's 13:30 post was measured just over 3 hours after going out (IG 1 view), so its numbers can still grow. YouTube gives no watch time through Buffer.
