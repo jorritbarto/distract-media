@@ -2018,5 +2018,29 @@
       "instagram": "6b35fa7e897ea29066eb886e",
       "asset": "6b35fa7135c3e84956560ce6"
     }
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "2026-12-31-dinner-cloche",
+    "format": "animated",
+    "beat": "01-late-night-lofi",
+    "clip_type": "E",
+    "hook_style": "H1",
+    "hook": "Dinner is served. So is your phone.",
+    "gag": "a waiter thumb with a moustache lifts a cloche and serves the phone for dinner, the thumb alternates bites and scrolls until it forks an app tile, Block now for 1 hour, the cloche goes back over the phone and the thumb slurps its pasta",
+    "setting": "dinner table",
+    "clips": [],
+    "hashtags": [
+      "#appblocker",
+      "#digitalminimalism",
+      "#phonehabits",
+      "#stopscrolling"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-31T18:30:00+01:00",
+    "note": "Buffer scheduled. Type E: previous D, last 5 hold every type, so free choice. H1 after train-jar H3. lofi (previous beat bright-pop). Dinner table for the evening slot. Not posted at 13:30 today: lecture-receipt (type A, lecture) is still unused and ready to render. Stats 31 Dec ~14:35: train-jar has the best TikTok watch time so far (5.37 s, 204 views), torch-in-bed the best IG (139 views, 5.89 s); all animated TikToks sit at 191-204 views. No hit yet: thumb-door 197 TikTok views, under 200 and under 3x the median. The voice check stopped the first full render (line 2 too long), so the timings were moved."
   }
 ]
