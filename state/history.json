@@ -2041,6 +2041,8 @@
       "instagram"
     ],
     "post_time": "2026-12-31T18:30:00+01:00",
-    "note": "Buffer scheduled. Type E: previous D, last 5 hold every type, so free choice. H1 after train-jar H3. lofi (previous beat bright-pop). Dinner table for the evening slot. Not posted at 13:30 today: lecture-receipt (type A, lecture) is still unused and ready to render. Stats 31 Dec ~14:35: train-jar has the best TikTok watch time so far (5.37 s, 204 views), torch-in-bed the best IG (139 views, 5.89 s); all animated TikToks sit at 191-204 views. No hit yet: thumb-door 197 TikTok views, under 200 and under 3x the median. The voice check stopped the first full render (line 2 too long), so the timings were moved."
+    "note": "Buffer scheduled. Type E: previous D, last 5 hold every type, so free choice. H1 after train-jar H3. lofi (previous beat bright-pop). Dinner table for the evening slot. Not posted at 13:30 today: lecture-receipt (type A, lecture) is still unused and ready to render. Stats 31 Dec ~14:35: train-jar has the best TikTok watch time so far (5.37 s, 204 views), torch-in-bed the best IG (139 views, 5.89 s); all animated TikToks sit at 191-204 views. No hit yet: thumb-door 197 TikTok views, under 200 and under 3x the median. The voice check stopped the first full render (line 2 too long), so the timings were moved.",
+    "buffer": {"asset": "6b36867d9f76bf9ccc560ab0", "tiktok": "6b36868a2d966fc1e3497e1c", "instagram": "6b36868a5871fb99d5f5bd38"},
+    "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@dd7109d75fdce29b6ffa13c3cc37a09923cc2694/public/videos/2026-12-31-dinner-cloche.mp4"
   }
 ]
