@@ -1989,5 +1989,29 @@
       "instagram": "6b355fc81ce30ac4b7154c2c",
       "asset": "6b355fba35c3e84956550ba0"
     }
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "2026-12-31-train-jar",
+    "format": "animated",
+    "beat": "09-bright-pop",
+    "clip_type": "D",
+    "hook_style": "H3",
+    "hook": "Fifteen minutes a day. That's the deal.",
+    "gag": "on the morning train a jar of 15 minutes empties token by token into the phone while a min-left badge counts down, the daily limit locks the phone, the same schedule shows blocked 09:00 to 17:00, and the thumb climbs the seat to watch the window scroll by (a cow, a heart)",
+    "setting": "train, morning commute",
+    "clips": [],
+    "hashtags": [
+      "#screentime",
+      "#doomscrolling",
+      "#productivityapp",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2026-12-31T08:30:00+01:00",
+    "note": "Buffer scheduled. Type D: previous entry B, and without D now the next 6-video window would miss it (last D was 30 Dec 08:30). H3 after torch-in-bed H2, product number = a 15 minute daily limit. bright-pop (previous beat boom-bap), train commute for the 08:30 slot (last 3 settings desk, sofa, bed). No hit check possible: no animated post was 24 h old at 07:40 (thumb-door 197 TikTok views at the last refresh, 30 Dec ~15:30), and variations only go in the 13:30 slot. Metrics in Buffer last refreshed 30 Dec afternoon."
   }
 ]
