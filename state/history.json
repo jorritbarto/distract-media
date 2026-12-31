@@ -2012,6 +2012,11 @@
       "instagram"
     ],
     "post_time": "2026-12-31T08:30:00+01:00",
-    "note": "Buffer scheduled. Type D: previous entry B, and without D now the next 6-video window would miss it (last D was 30 Dec 08:30). H3 after torch-in-bed H2, product number = a 15 minute daily limit. bright-pop (previous beat boom-bap), train commute for the 08:30 slot (last 3 settings desk, sofa, bed). No hit check possible: no animated post was 24 h old at 07:40 (thumb-door 197 TikTok views at the last refresh, 30 Dec ~15:30), and variations only go in the 13:30 slot. Metrics in Buffer last refreshed 30 Dec afternoon."
+    "note": "Buffer scheduled. Type D: previous entry B, and without D now the next 6-video window would miss it (last D was 30 Dec 08:30). H3 after torch-in-bed H2, product number = a 15 minute daily limit. bright-pop (previous beat boom-bap), train commute for the 08:30 slot (last 3 settings desk, sofa, bed). No hit check possible: no animated post was 24 h old at 07:40 (thumb-door 197 TikTok views at the last refresh, 30 Dec ~15:30), and variations only go in the 13:30 slot. Metrics in Buffer last refreshed 30 Dec afternoon.",
+    "buffer": {
+      "tiktok": "6b35fa7e066df54c82ebde03",
+      "instagram": "6b35fa7e897ea29066eb886e",
+      "asset": "6b35fa7135c3e84956560ce6"
+    }
   }
 ]
