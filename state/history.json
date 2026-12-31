@@ -2071,6 +2071,12 @@
       "instagram"
     ],
     "post_time": "2026-12-31T21:30:00+01:00",
-    "note": "Buffer scheduled. Type A forced by the 6-video rule (last 5: E, C, B, D, E). H2 after dinner-cloche H1. boom-bap (previous beat lofi). New setting, timed for New Year's Eve. No hit: thumb-door is at 197 TikTok views (needs 200). 1 full render."
+    "note": "Buffer scheduled. Type A forced by the 6-video rule (last 5: E, C, B, D, E). H2 after dinner-cloche H1. boom-bap (previous beat lofi). New setting, timed for New Year's Eve. No hit: thumb-door is at 197 TikTok views (needs 200). 1 full render. YouTube tried once and refused by Buffer (automatic YouTube publishing not on the Free plan).",
+    "buffer": {
+      "asset": "6b36b07c9f76bf9ccc565f91",
+      "tiktok": "6b36b08f897ea290663f3ff5",
+      "instagram": "6b36b090bb0f54f22d0d47c7"
+    },
+    "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@e1a8de5f49f5c717b73c2da71f61be6ffdd57f40/public/videos/2026-12-31-same-resolution.mp4"
   }
 ]
