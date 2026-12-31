@@ -3,6 +3,34 @@
 Started 17/18 Dec 2026. Since 17 Dec (Jorrit): the 08:30 and 18:30 videos use the silent format; the 21:30 video stays voiced.
 Question: does the silent format hold viewers longer and get more views than the voiced one?
 
+## Animated format, day 2 (31 Dec 2026; Buffer metrics as of 31 Dec ~14:35, not refreshed since)
+
+Five animated videos are measured. All were 6 to 28 hours old at that moment, so numbers can still grow. Nothing went out at 13:30 today (lecture-receipt failed the voice check).
+
+| Video (post time) | Type | Hook | Setting | Length | TikTok views | TikTok avg watch | IG views | IG avg watch |
+|---|---|---|---|---|---|---|---|---|
+| thumb-door (30 Dec 11:15) | A | H1 | in the phone | 11.8 s | 197 | 3.22 s (27%) | 9 | 5.30 s (45%) |
+| desk-button (30 Dec 13:30) | E | H2 | desk at work | 12.3 s | 195 | 2.15 s (17%) | 2 | 3.62 s (29%) |
+| sofa-pickups (30 Dec 18:30) | C | H1 | sofa after work | 12.4 s | 191 | 2.96 s (24%) | 3 | 2.22 s (18%) |
+| torch-in-bed (30 Dec 21:30) | B | H2 | bed at night | 12.4 s | 194 | 4.23 s (34%) | 139 | 5.89 s (48%) |
+| train-jar (31 Dec 08:30) | D | H3 | train, morning commute | 12.4 s | 204 | 5.37 s (43%) | 5 | 2.67 s (22%) |
+| dinner-cloche (31 Dec 18:30) | E | H1 | dinner table | 12.4 s | not measured yet | - | not measured yet | - |
+| same-resolution (31 Dec 21:30) | A | H2 | New Year's Eve party | 12.4 s | scheduled | - | scheduled | - |
+
+| Hook style | Measured posts | TikTok views | TikTok watch | IG views | IG watch |
+|---|---|---|---|---|---|
+| H1 | 2 | 194.0 | 3.09 s | 6.0 | 3.76 s |
+| H2 | 2 | 194.5 | 3.19 s | 70.5 | 4.76 s |
+| H3 | 1 | 204.0 | 5.37 s | 5.0 | 2.67 s |
+
+Clip types and settings have one measured post each, so their averages are the rows of the first table: D/train and B/bed hold viewers longest on TikTok, E/desk shortest.
+
+Against the old screen recordings (16 to 29 Dec, 52 per platform, see day 1): TikTok 196.2 views on average against 88.7, average watch 3.59 s (29% of the length) against 2.04 s (19%). IG 31.6 views on average against 22.5, but the median is 5 against 10, because torch-in-bed (139) carries the average; IG watch 3.94 s (32%) against 2.86 s (27%). Careful: the last screen recording (locked-until-six, 30 Dec 08:30) also got 210 TikTok views, so the higher views may come from TikTok and not from the format. Its watch time was 1.79 s, so the longer watch time does look like the format.
+
+Hits: none, so no variations. thumb-door (over 24 hours old) has 197 TikTok views and needs at least 200. torch-in-bed (139 on IG) needs 200 there.
+
+What to try next: more stories built on one physical object that visibly changes (the emptying jar, the torch), in a recognisable place, because those two held viewers longest.
+
 ## Animated format, day 1 (30 Dec 2026; Buffer metrics: TikTok as of 30 Dec ~15:30, IG as of 30 Dec ~15:40)
 
 Since 30 Dec all four daily videos are animated thumb stories. Day 1 only: every animated post is younger than 24 hours, so no hit check is possible yet and the numbers are early. Instagram still showed 0 views for every post from today (also the 08:30 screen recording), so the IG numbers below are not real yet. YouTube gives no watch time through Buffer, and no YouTube post has gone out since 27 Dec (Buffer refuses automatic YouTube posts on the Free plan).
