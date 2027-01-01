@@ -2157,10 +2157,14 @@
       "#digitalwellbeing"
     ],
     "platforms": [
-      "tiktok",
       "instagram"
     ],
     "post_time": "2027-01-01T18:30:00+01:00",
-    "note": "Buffer scheduled. Type D: previous B, D was the oldest of the last 5 (D, E, A, C, B). H3 after gym-words H2, number = the 09:00 to 17:00 block. bright-pop (previous beat boom-bap). No hit: train-jar still 204 TikTok views (TikTok metrics last refreshed 31 Dec ~14:35). IG refreshed 1 Jan 13:39: dinner-cloche 139 views / 4.98 s, rooster-pickup 122 / 5.42 s, torch-in-bed 139 / 5.89 s. 1 full render."
+    "note": "Buffer scheduled. Type D: previous B, D was the oldest of the last 5 (D, E, A, C, B). H3 after gym-words H2, number = the 09:00 to 17:00 block. bright-pop (previous beat boom-bap). No hit: train-jar still 204 TikTok views (TikTok metrics last refreshed 31 Dec ~14:35). IG refreshed 1 Jan 13:39: dinner-cloche 139 views / 4.98 s, rooster-pickup 122 / 5.42 s, torch-in-bed 139 / 5.89 s. 1 full render. TikTok NOT posted: Buffer refused create_post because the TikTok channel is disconnected (isDisconnected true; the 13:30 post still went out). Jorrit has to reconnect it in Buffer.",
+    "buffer": {
+      "asset": "6b37d7988396a525d2ad54ae",
+      "instagram": "6b37d7a6392b2fb2d3ca03c6"
+    },
+    "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@0f98c9d078c9513506285b7e21f0156a1e714279/public/videos/2027-01-01-app-bouncer.mp4"
   }
 ]
