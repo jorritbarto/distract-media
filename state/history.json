@@ -2188,6 +2188,11 @@
       "instagram"
     ],
     "post_time": "2027-01-01T21:30:00+01:00",
-    "note": "Buffer scheduled. Type E: previous D, E was the oldest of the last 5 (E, A, C, B, D). H1 after app-bouncer H3. lofi (previous beat bright-pop). No hit. 1 full render. TikTok NOT posted: channel still disconnected in Buffer."
+    "note": "Buffer scheduled. Type E: previous D, E was the oldest of the last 5 (E, A, C, B, D). H1 after app-bouncer H3. lofi (previous beat bright-pop). No hit. 1 full render. TikTok NOT posted: channel still disconnected in Buffer. YouTube tried once and refused (Free plan).",
+    "buffer": {
+      "asset": "6b380226ab26feef8bb4cd07",
+      "instagram": "6b38023485d68a419c6131c1"
+    },
+    "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@cd54d9297dc3d8f9d24cbfca3179de0e42d8435a/public/videos/2027-01-01-movie-dragon.mp4"
   }
 ]
