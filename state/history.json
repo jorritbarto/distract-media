@@ -2138,5 +2138,29 @@
       "instagram": "6b3791574ded4d9c91e879ce"
     },
     "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@b53ca52036261c9a1c55a4e4c38ac3f89f965a33/public/videos/2027-01-01-gym-words.mp4"
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "2027-01-01-app-bouncer",
+    "format": "animated",
+    "beat": "09-bright-pop",
+    "clip_type": "D",
+    "hook_style": "H3",
+    "hook": "Nine to five? You're not on the list.",
+    "gag": "the phone is a nightclub with a bouncer thumb in sunglasses: from nine to five the thumb is not let in, after five it dances inside for 15 minutes, then the bouncer carries it out, and the schedule shows the thumb's own fingerprint under 'Hired by'",
+    "setting": "street at night, club door",
+    "clips": [],
+    "hashtags": [
+      "#appblocker",
+      "#doomscrolling",
+      "#productivityapp",
+      "#digitalwellbeing"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2027-01-01T18:30:00+01:00",
+    "note": "Buffer scheduled. Type D: previous B, D was the oldest of the last 5 (D, E, A, C, B). H3 after gym-words H2, number = the 09:00 to 17:00 block. bright-pop (previous beat boom-bap). No hit: train-jar still 204 TikTok views (TikTok metrics last refreshed 31 Dec ~14:35). IG refreshed 1 Jan 13:39: dinner-cloche 139 views / 4.98 s, rooster-pickup 122 / 5.42 s, torch-in-bed 139 / 5.89 s. 1 full render."
   }
 ]
