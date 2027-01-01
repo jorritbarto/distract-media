@@ -3,6 +3,45 @@
 Started 17/18 Dec 2026. Since 17 Dec (Jorrit): the 08:30 and 18:30 videos use the silent format; the 21:30 video stays voiced.
 Question: does the silent format hold viewers longer and get more views than the voiced one?
 
+## Animated format, day 3 (1 Jan 2027; Buffer metrics: IG as of 1 Jan 13:39, TikTok still as of 31 Dec ~14:35)
+
+TikTok's numbers in Buffer have not refreshed since yesterday, and the TikTok channel has been disconnected in Buffer since this afternoon (the 13:30 post still went out). So the TikTok columns are the same as on day 2, and the 18:30 and 21:30 videos went to Instagram only. All videos below are from the last 7 days; the animated format started on 30 Dec.
+
+| Video (post time) | Type | Hook | Setting | TikTok views | TikTok avg watch | IG views | IG avg watch |
+|---|---|---|---|---|---|---|---|
+| thumb-door (30 Dec 11:15) | A | H1 | in the phone | 197 | 3.22 s | 9 | 5.30 s |
+| desk-button (30 Dec 13:30) | E | H2 | desk at work | 195 | 2.15 s | 2 | 3.62 s |
+| sofa-pickups (30 Dec 18:30) | C | H1 | sofa after work | 191 | 2.96 s | 3 | 2.22 s |
+| torch-in-bed (30 Dec 21:30) | B | H2 | bed at night | 194 | 4.23 s | 139 | 5.89 s |
+| train-jar (31 Dec 08:30) | D | H3 | train, morning commute | 204 | 5.37 s | 6 | 4.76 s |
+| dinner-cloche (31 Dec 18:30) | E | H1 | dinner table | not measured | - | 139 | 4.98 s |
+| same-resolution (31 Dec 21:30) | A | H2 | New Year's Eve party | not measured | - | 11 | 3.82 s |
+| rooster-pickup (1 Jan 08:30) | C | H1 | bedroom at sunrise | not measured | - | 122 | 5.42 s |
+| gym-words (1 Jan 13:30) | B | H2 | gym | not measured | - | not measured | - |
+| app-bouncer (1 Jan 18:30) | D | H3 | street at night, club door | not posted | - | not measured | - |
+| movie-dragon (1 Jan 21:30) | E | H1 | movie night on the sofa | not posted | - | scheduled | - |
+
+Averages (number of measured posts in brackets):
+
+| Group | TikTok views | TikTok watch | IG views | IG watch |
+|---|---|---|---|---|
+| H1 | 194.0 (2) | 3.09 s | 68.3 (4) | 4.48 s |
+| H2 | 194.5 (2) | 3.19 s | 50.7 (3) | 4.44 s |
+| H3 | 204.0 (1) | 5.37 s | 6.0 (1) | 4.76 s |
+| Type A | 197.0 (1) | 3.22 s | 10.0 (2) | 4.56 s |
+| Type B | 194.0 (1) | 4.23 s | 139.0 (1) | 5.89 s |
+| Type C | 191.0 (1) | 2.96 s | 62.5 (2) | 3.82 s |
+| Type D | 204.0 (1) | 5.37 s | 6.0 (1) | 4.76 s |
+| Type E | 195.0 (1) | 2.15 s | 70.5 (2) | 4.30 s |
+
+Every setting has one measured post, so the setting averages are the rows of the first table. Best on IG: bed at night, dinner table and bedroom at sunrise.
+
+Against the old screen recordings (16 to 29 Dec, 52 per platform, see day 1): TikTok unchanged from day 2 (196.2 views against 88.7, watch 3.59 s against 2.04 s, 5 posts). IG now has 8 measured posts: 53.9 views on average against 22.5, but the median is the same (10 against 10), because three videos got 122 to 139 and the other five 11 or fewer. IG watch is 4.50 s (about 36% of the length) against 2.86 s (27%), and 7 of the 8 are above the old average.
+
+Hits: none, so no variations. train-jar is closest on TikTok (204, needs 207). torch-in-bed and dinner-cloche (139 on IG) need 200.
+
+What to try next: keep stories at home around a recognisable moment of the day (bed, dinner, waking up), because the three IG videos above 100 views are all of that kind.
+
 ## Animated format, day 2 (31 Dec 2026; Buffer metrics as of 31 Dec ~14:35, not refreshed since)
 
 Five animated videos are measured. All were 6 to 28 hours old at that moment, so numbers can still grow. Nothing went out at 13:30 today (lecture-receipt failed the voice check).

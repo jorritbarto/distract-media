@@ -2166,5 +2166,28 @@
       "instagram": "6b37d7a6392b2fb2d3ca03c6"
     },
     "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@0f98c9d078c9513506285b7e21f0156a1e714279/public/videos/2027-01-01-app-bouncer.mp4"
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "2027-01-01-movie-dragon",
+    "format": "animated",
+    "beat": "01-late-night-lofi",
+    "clip_type": "E",
+    "hook_style": "H1",
+    "hook": "You saw the movie. Your thumb didn't.",
+    "gag": "movie night: the thumb scrolls through the whole film, asks to rewind and still misses the dragon, who stares at it on pause; after Block now for 2 hours the dragon leans out of the film, breathes fire on the bare kernels and the popcorn bursts",
+    "setting": "movie night on the sofa, projector screen",
+    "clips": [],
+    "hashtags": [
+      "#nightroutine",
+      "#screentime",
+      "#stopscrolling",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "instagram"
+    ],
+    "post_time": "2027-01-01T21:30:00+01:00",
+    "note": "Buffer scheduled. Type E: previous D, E was the oldest of the last 5 (E, A, C, B, D). H1 after app-bouncer H3. lofi (previous beat bright-pop). No hit. 1 full render. TikTok NOT posted: channel still disconnected in Buffer."
   }
 ]
