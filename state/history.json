@@ -2101,6 +2101,12 @@
       "instagram"
     ],
     "post_time": "2027-01-01T08:30:00+01:00",
-    "note": "Buffer scheduled. Type C: previous A, last 5 (C, B, D, E, A) hold every type, C is the oldest. H3 skipped (no product number fits insights; the times belong to the cartoon), so H1. bright-pop (previous beat boom-bap). No hit: thumb-door 197 TikTok views (TikTok metrics last refreshed 31 Dec ~14:35). IG (refreshed 31 Dec 21:53): dinner-cloche 12 views / 3.91 s after about 3 hours. 1 full render."
+    "note": "Buffer scheduled. Type C: previous A, last 5 (C, B, D, E, A) hold every type, C is the oldest. H3 skipped (no product number fits insights; the times belong to the cartoon), so H1. bright-pop (previous beat boom-bap). No hit: thumb-door 197 TikTok views (TikTok metrics last refreshed 31 Dec ~14:35). IG (refreshed 31 Dec 21:53): dinner-cloche 12 views / 3.91 s after about 3 hours. 1 full render.",
+    "buffer": {
+      "asset": "6b374b1eab26feef8bb39d39",
+      "tiktok": "6b374b2bbb0f54f22d4831a8",
+      "instagram": "6b374b2c85d68a419c0ed205"
+    },
+    "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@9f60d7d54cb6282403d09de7bc161ce3ea175c50/public/videos/2027-01-01-rooster-pickup.mp4"
   }
 ]
