@@ -2108,5 +2108,29 @@
       "instagram": "6b374b2c85d68a419c0ed205"
     },
     "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@9f60d7d54cb6282403d09de7bc161ce3ea175c50/public/videos/2027-01-01-rooster-pickup.mp4"
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gym-words",
+    "format": "animated",
+    "beat": "08-boom-bap",
+    "clip_type": "B",
+    "hook_style": "H2",
+    "hook": "Resting between sets, or just scrolling?",
+    "gag": "the rest between sets at the gym turns into scrolling while a spider moves onto the dumbbell, turning the block off asks for 60 words and every typed word is a plate on the bar, at word twelve the thumb drops it and lifts the dumbbell instead",
+    "setting": "gym",
+    "clips": [],
+    "hashtags": [
+      "#appblocker",
+      "#screentime",
+      "#stopscrolling",
+      "#focusapp"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2027-01-01T13:30:00+01:00",
+    "note": "Buffer scheduled. Type B: previous C, and B was the oldest of the last 5 (B, D, E, A, C). H2 after rooster-pickup H1. boom-bap (previous beat bright-pop). Gym instead of work or study because it is New Year's Day. Hit check: train-jar has 204 TikTok views and is over 24 hours old; the median of the measured posts is 69 (3x = 207), so just not a hit. With the 3 posts that Buffer has not measured yet counted as 0 the median is 68 (3x = 204), exactly on the line. Check it again when TikTok metrics refresh (last refresh 31 Dec ~14:35). 1 full render."
   }
 ]
