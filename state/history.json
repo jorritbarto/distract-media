@@ -2131,6 +2131,12 @@
       "instagram"
     ],
     "post_time": "2027-01-01T13:30:00+01:00",
-    "note": "Buffer scheduled. Type B: previous C, and B was the oldest of the last 5 (B, D, E, A, C). H2 after rooster-pickup H1. boom-bap (previous beat bright-pop). Gym instead of work or study because it is New Year's Day. Hit check: train-jar has 204 TikTok views and is over 24 hours old; the median of the measured posts is 69 (3x = 207), so just not a hit. With the 3 posts that Buffer has not measured yet counted as 0 the median is 68 (3x = 204), exactly on the line. Check it again when TikTok metrics refresh (last refresh 31 Dec ~14:35). 1 full render."
+    "note": "Buffer scheduled. Type B: previous C, and B was the oldest of the last 5 (B, D, E, A, C). H2 after rooster-pickup H1. boom-bap (previous beat bright-pop). Gym instead of work or study because it is New Year's Day. Hit check: train-jar has 204 TikTok views and is over 24 hours old; the median of the measured posts is 69 (3x = 207), so just not a hit. With the 3 posts that Buffer has not measured yet counted as 0 the median is 68 (3x = 204), exactly on the line. Check it again when TikTok metrics refresh (last refresh 31 Dec ~14:35). 1 full render.",
+    "buffer": {
+      "asset": "6b37914a3334fdbea48db5b8",
+      "tiktok": "6b3791574ded4d9c91e879cd",
+      "instagram": "6b3791574ded4d9c91e879ce"
+    },
+    "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@b53ca52036261c9a1c55a4e4c38ac3f89f965a33/public/videos/2027-01-01-gym-words.mp4"
   }
 ]
