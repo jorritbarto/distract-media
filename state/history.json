@@ -2194,5 +2194,29 @@
       "instagram": "6b38023485d68a419c6131c1"
     },
     "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@cd54d9297dc3d8f9d24cbfca3179de0e42d8435a/public/videos/2027-01-01-movie-dragon.mp4"
+  },
+  {
+    "date": "2027-01-02",
+    "slug": "2027-01-02-burnt-toast",
+    "format": "animated",
+    "beat": "09-bright-pop",
+    "clip_type": "A",
+    "hook_style": "H2",
+    "hook": "Did your phone burn the toast again?",
+    "gag": "a toaster with a face burns slice after slice while the thumb scrolls; now unlocking means typing its own reason back, 'I would rather eat charcoal.', the thumb stops halfway and the next slice pops out golden onto its head",
+    "setting": "kitchen at breakfast",
+    "clips": [],
+    "hashtags": [
+      "#doomscrolling",
+      "#appblocker",
+      "#phonehabits",
+      "#iphoneapps"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2027-01-02T08:30:00+01:00",
+    "note": "Buffer scheduled. Type A: previous E, A was the oldest of the last 5 (A, C, B, D, E). H2 after movie-dragon H1. bright-pop (previous beat lofi). TikTok is connected again. Hit check: train-jar 204 TikTok views, 14-day median now 68.0 (x3 = 204), so it reaches the hit rule: check again on the 13:30 run. 1 full render."
   }
 ]
