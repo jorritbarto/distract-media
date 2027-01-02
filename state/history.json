@@ -2230,5 +2230,30 @@
       "instagram": "6b389c6b4ded4d9c915e5dda"
     },
     "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@9eedb0453e3157d3b549bce7257a37a7cda00480/public/videos/2027-01-02-burnt-toast.mp4"
+  },
+  {
+    "date": "2027-01-02",
+    "slug": "2027-01-02-lunch-jar",
+    "format": "animated",
+    "beat": "08-boom-bap",
+    "clip_type": "D",
+    "hook_style": "H3",
+    "hook": "One jar, fifteen minutes. Gone by lunch.",
+    "gag": "variation of train-jar: the jar of 15 minutes empties into the phone again, now at a picnic table; the thumb tries to pour in 15 smuggled minutes, the lid snaps shut and raising the limit takes 60 typed words; meanwhile a pigeon eats its whole lunch",
+    "setting": "picnic table in the park at lunch",
+    "clips": [],
+    "hashtags": [
+      "#screentime",
+      "#phonehabits",
+      "#focusapp",
+      "#digitalminimalism"
+    ],
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "post_time": "2027-01-02T13:30:00+01:00",
+    "variation_of": "2026-12-31-train-jar",
+    "note": "Buffer scheduled. Variation 1 of train-jar, the first hit: 204 TikTok views, 14-day median 68 (x3 = 204), over 200 views and older than 24 hours. New hook, setting, obstacle (refill refused) and ending (pigeon). Exempt from variety rules and hook rotation. 2 full renders (the second only to give voice line 4 more room)."
   }
 ]
