@@ -2157,15 +2157,18 @@
       "#digitalwellbeing"
     ],
     "platforms": [
+      "tiktok",
       "instagram"
     ],
     "post_time": "2027-01-01T18:30:00+01:00",
-    "note": "Buffer scheduled. Type D: previous B, D was the oldest of the last 5 (D, E, A, C, B). H3 after gym-words H2, number = the 09:00 to 17:00 block. bright-pop (previous beat boom-bap). No hit: train-jar still 204 TikTok views (TikTok metrics last refreshed 31 Dec ~14:35). IG refreshed 1 Jan 13:39: dinner-cloche 139 views / 4.98 s, rooster-pickup 122 / 5.42 s, torch-in-bed 139 / 5.89 s. 1 full render. TikTok NOT posted: Buffer refused create_post because the TikTok channel is disconnected (isDisconnected true; the 13:30 post still went out). Jorrit has to reconnect it in Buffer.",
+    "note": "Buffer scheduled. Type D: previous B, D was the oldest of the last 5 (D, E, A, C, B). H3 after gym-words H2, number = the 09:00 to 17:00 block. bright-pop (previous beat boom-bap). No hit: train-jar still 204 TikTok views (TikTok metrics last refreshed 31 Dec ~14:35). IG refreshed 1 Jan 13:39: dinner-cloche 139 views / 4.98 s, rooster-pickup 122 / 5.42 s, torch-in-bed 139 / 5.89 s. 1 full render. TikTok NOT posted: Buffer refused create_post because the TikTok channel is disconnected (isDisconnected true; the 13:30 post still went out). Jorrit has to reconnect it in Buffer. Update 2 Jan: Jorrit asked to post it on TikTok after all, scheduled there for 2027-01-02T16:00:00+01:00.",
     "buffer": {
       "asset": "6b37d7988396a525d2ad54ae",
-      "instagram": "6b37d7a6392b2fb2d3ca03c6"
+      "instagram": "6b37d7a6392b2fb2d3ca03c6",
+      "tiktok": "6b38e0eb7dc5efb273c553d0"
     },
-    "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@0f98c9d078c9513506285b7e21f0156a1e714279/public/videos/2027-01-01-app-bouncer.mp4"
+    "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@0f98c9d078c9513506285b7e21f0156a1e714279/public/videos/2027-01-01-app-bouncer.mp4",
+    "tiktok_post_time": "2027-01-02T16:00:00+01:00"
   },
   {
     "date": "2027-01-01",
@@ -2185,15 +2188,18 @@
       "#iphoneapps"
     ],
     "platforms": [
+      "tiktok",
       "instagram"
     ],
     "post_time": "2027-01-01T21:30:00+01:00",
-    "note": "Buffer scheduled. Type E: previous D, E was the oldest of the last 5 (E, A, C, B, D). H1 after app-bouncer H3. lofi (previous beat bright-pop). No hit. 1 full render. TikTok NOT posted: channel still disconnected in Buffer. YouTube tried once and refused (Free plan).",
+    "note": "Buffer scheduled. Type E: previous D, E was the oldest of the last 5 (E, A, C, B, D). H1 after app-bouncer H3. lofi (previous beat bright-pop). No hit. 1 full render. TikTok NOT posted: channel still disconnected in Buffer. YouTube tried once and refused (Free plan). Update 2 Jan: Jorrit asked to post it on TikTok after all, scheduled there for 2027-01-03T16:00:00+01:00.",
     "buffer": {
       "asset": "6b380226ab26feef8bb4cd07",
-      "instagram": "6b38023485d68a419c6131c1"
+      "instagram": "6b38023485d68a419c6131c1",
+      "tiktok": "6b38e0eb5871fb99d5f5388d"
     },
-    "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@cd54d9297dc3d8f9d24cbfca3179de0e42d8435a/public/videos/2027-01-01-movie-dragon.mp4"
+    "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@cd54d9297dc3d8f9d24cbfca3179de0e42d8435a/public/videos/2027-01-01-movie-dragon.mp4",
+    "tiktok_post_time": "2027-01-03T16:00:00+01:00"
   },
   {
     "date": "2027-01-02",
