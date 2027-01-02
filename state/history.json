@@ -2217,6 +2217,12 @@
       "instagram"
     ],
     "post_time": "2027-01-02T08:30:00+01:00",
-    "note": "Buffer scheduled. Type A: previous E, A was the oldest of the last 5 (A, C, B, D, E). H2 after movie-dragon H1. bright-pop (previous beat lofi). TikTok is connected again. Hit check: train-jar 204 TikTok views, 14-day median now 68.0 (x3 = 204), so it reaches the hit rule: check again on the 13:30 run. 1 full render."
+    "note": "Buffer scheduled. Type A: previous E, A was the oldest of the last 5 (A, C, B, D, E). H2 after movie-dragon H1. bright-pop (previous beat lofi). TikTok is connected again. Hit check: train-jar 204 TikTok views, 14-day median now 68.0 (x3 = 204), so it reaches the hit rule: check again on the 13:30 run. 1 full render.",
+    "buffer": {
+      "asset": "6b389c604d8747557a1d60e8",
+      "tiktok": "6b389c6a5871fb99d5d735ac",
+      "instagram": "6b389c6b4ded4d9c915e5dda"
+    },
+    "video_url": "https://cdn.jsdelivr.net/gh/jorritbarto/distract-media@9eedb0453e3157d3b549bce7257a37a7cda00480/public/videos/2027-01-02-burnt-toast.mp4"
   }
 ]
